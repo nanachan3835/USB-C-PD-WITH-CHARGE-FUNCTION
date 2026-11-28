@@ -4313,6 +4313,12 @@
 		(uuid "ac97d781-ce79-4d15-80d7-de6377f69f4c")
 	)
 	(junction
+		(at 95.25 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce1d41f1-b499-439d-abf2-a67562653c2a")
+	)
+	(junction
 		(at 313.69 179.07)
 		(diameter 0)
 		(color 0 0 0 0)

@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20261025)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "2169311a-0c12-4276-8a54-934c7ed8f8fb")
 	(paper "A3")
 	(title_block
@@ -2463,7 +2463,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "mach-nguon-tich-hop:R"
@@ -4048,7 +4047,7 @@
 	)
 	(text "Output Connector"
 		(exclude_from_sim no)
-		(at 355 48.26 0)
+		(at 344.84 52.07 0)
 		(effects
 			(font
 				(size 3 3)
@@ -4221,7 +4220,7 @@
 	)
 	(text "IMPORTANT!\nThe maximum output current and voltage\ndepend on the power adapter, cable\nand selected voltage."
 		(exclude_from_sim no)
-		(at 355 100 0)
+		(at 344.84 103.81 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -4281,6 +4280,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09c58673-eba1-4f04-b724-ee2f7a702b36")
+	)
+	(junction
+		(at 355.6 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e14c4ff-372f-4126-960f-0f57be7b8137")
 	)
 	(junction
 		(at 313.69 186.69)
@@ -4364,7 +4369,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 69.85) (xy 365.76 69.85)
+			(xy 368.3 73.66) (xy 355.6 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4394,7 +4399,7 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 81.28) (xy 378.46 81.28)
+			(xy 373.38 85.09) (xy 368.3 85.09)
 		)
 		(stroke
 			(width 0)
@@ -4454,7 +4459,7 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 83.82) (xy 381 83.82)
+			(xy 373.38 87.63) (xy 370.84 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4794,7 +4799,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 81.28) (xy 378.46 69.85)
+			(xy 368.3 85.09) (xy 368.3 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4804,7 +4809,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 80.01) (xy 365.76 82.55)
+			(xy 355.6 83.82) (xy 355.6 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5214,7 +5219,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 72.39) (xy 365.76 69.85)
+			(xy 355.6 76.2) (xy 355.6 73.66)
 		)
 		(stroke
 			(width 0)
@@ -7941,7 +7946,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:GND")
-		(at 381 83.82 0)
+		(at 370.84 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7951,7 +7956,7 @@
 		(dnp no)
 		(uuid "42be0cff-d0e4-427e-9135-c1e9f1ba10f5")
 		(property "Reference" "#PWR43"
-			(at 381 90.17 0)
+			(at 370.84 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,7 +7967,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 381 87.63 0)
+			(at 370.84 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7972,7 +7977,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 381 83.82 0)
+			(at 370.84 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7983,7 +7988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 381 83.82 0)
+			(at 370.84 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7994,7 +7999,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 381 83.82 0)
+			(at 370.84 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9368,7 +9373,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:Screw_Terminal_01x02")
-		(at 388.62 83.82 0)
+		(at 378.46 87.63 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9379,7 +9384,7 @@
 		(dnp no)
 		(uuid "74d2af44-39c1-498f-8a40-041503e2e085")
 		(property "Reference" "J2"
-			(at 388.62 81.28 0)
+			(at 378.46 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9389,7 +9394,7 @@
 			)
 		)
 		(property "Value" "MKDSN 1,5/ 2-5,08"
-			(at 391.16 86.36 0)
+			(at 381 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9400,7 +9405,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 388.62 83.82 0)
+			(at 378.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9411,7 +9416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 83.82 0)
+			(at 378.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9422,7 +9427,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 388.62 83.82 0)
+			(at 378.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9433,7 +9438,7 @@
 			)
 		)
 		(property "MPN" "1729128"
-			(at 388.62 83.82 0)
+			(at 378.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9444,7 +9449,7 @@
 			)
 		)
 		(property "Manufacturer" "Phoenix Contact"
-			(at 388.62 83.82 0)
+			(at 378.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9455,7 +9460,7 @@
 			)
 		)
 		(property "LCSC" "C5183989"
-			(at 388.62 83.82 0)
+			(at 378.46 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11815,7 +11820,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:+V_USB")
-		(at 365.76 69.85 0)
+		(at 355.6 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11825,7 +11830,7 @@
 		(dnp no)
 		(uuid "b357ecd4-c14f-4050-9cb1-c2995f15e263")
 		(property "Reference" "#PWR41"
-			(at 365.76 73.66 0)
+			(at 355.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11836,7 +11841,7 @@
 			)
 		)
 		(property "Value" "+V_USB"
-			(at 365.76 66.294 0)
+			(at 355.6 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11846,7 +11851,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 365.76 69.85 0)
+			(at 355.6 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11857,7 +11862,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 69.85 0)
+			(at 355.6 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11868,7 +11873,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 365.76 69.85 0)
+			(at 355.6 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12787,7 +12792,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:GND")
-		(at 365.76 82.55 0)
+		(at 355.6 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12797,7 +12802,7 @@
 		(dnp no)
 		(uuid "d2a47472-0889-4c23-8a0d-bb1ddce7df34")
 		(property "Reference" "#PWR42"
-			(at 365.76 88.9 0)
+			(at 355.6 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12808,7 +12813,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 365.76 86.36 0)
+			(at 355.6 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12818,7 +12823,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 365.76 82.55 0)
+			(at 355.6 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12829,7 +12834,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 82.55 0)
+			(at 355.6 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12840,7 +12845,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 365.76 82.55 0)
+			(at 355.6 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13474,7 +13479,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:C")
-		(at 365.76 76.2 0)
+		(at 355.6 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13484,7 +13489,7 @@
 		(dnp no)
 		(uuid "e0dc661c-1483-4cc9-8192-3c8384168edc")
 		(property "Reference" "C4"
-			(at 366.395 73.66 0)
+			(at 356.235 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13495,7 +13500,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 366.395 78.74 0)
+			(at 356.235 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13506,7 +13511,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 366.7252 80.01 0)
+			(at 356.5652 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13517,7 +13522,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 76.2 0)
+			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13528,7 +13533,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 365.76 76.2 0)
+			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13539,7 +13544,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 365.76 76.2 0)
+			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13550,7 +13555,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG"
-			(at 365.76 76.2 0)
+			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13561,7 +13566,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 365.76 76.2 0)
+			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
