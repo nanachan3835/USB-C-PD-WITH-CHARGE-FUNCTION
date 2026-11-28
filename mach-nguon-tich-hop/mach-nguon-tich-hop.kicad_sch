@@ -4135,6 +4135,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 106.68) (xy 68.58 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0956bd77-b44f-42b9-8b3d-b98d4cc079fe")
+	)
+	(wire
+		(pts
 			(xy 383.54 81.28) (xy 378.46 81.28)
 		)
 		(stroke
@@ -4795,6 +4805,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 101.6) (xy 68.58 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c3532a2-12ac-4f1a-9253-0c85421e5ef4")
+	)
+	(wire
+		(pts
 			(xy 220.98 125.73) (xy 220.98 128.27)
 		)
 		(stroke
@@ -4935,6 +4955,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 106.68) (xy 68.58 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e627840-5b3d-4efc-b00f-0174adadda90")
+	)
+	(wire
+		(pts
 			(xy 88.9 233.68) (xy 88.9 236.22)
 		)
 		(stroke
@@ -4992,6 +5022,16 @@
 			(type default)
 		)
 		(uuid "ad51c88f-e06c-40c4-8514-633b7319c617")
+	)
+	(wire
+		(pts
+			(xy 66.04 101.6) (xy 68.58 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad6765dc-06e2-4325-9d8b-a101e01bf49c")
 	)
 	(wire
 		(pts
@@ -5394,32 +5434,32 @@
 		(uuid "282d1647-28cb-4233-ad34-0758385c09c0")
 	)
 	(label "CFG2_SCL"
-		(at 180.34 104.14 180)
+		(at 180.34 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "28b70b63-5f16-42d2-b337-c4f749759a84")
 	)
 	(label "USB_N"
-		(at 68.58 99.06 180)
+		(at 68.58 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "31e64524-925f-43c0-8c0c-c60525111697")
 	)
 	(label "CFG1"
-		(at 180.34 101.6 180)
+		(at 180.34 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "35df33dc-66ac-47d2-ad0b-4246596ff6a8")
 	)
@@ -5474,12 +5514,12 @@
 		(uuid "569bea81-0df5-4754-a754-669e5b2ab5ff")
 	)
 	(label "CC2"
-		(at 68.58 93.98 180)
+		(at 68.58 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "5cb12674-277f-40ab-a749-589a826b52cd")
 	)
@@ -5524,22 +5564,22 @@
 		(uuid "7c3cea60-1b07-4303-9593-24c842efd3c2")
 	)
 	(label "CC1"
-		(at 68.58 91.44 180)
+		(at 68.58 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "82d9e7f0-4947-412e-9007-cd7dcc1b327f")
 	)
 	(label "USB_P"
-		(at 68.58 104.14 180)
+		(at 68.58 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "ada70e6b-7e82-42bc-b69f-563f1e33f2d2")
 	)
@@ -5554,22 +5594,22 @@
 		(uuid "b23d9762-3131-4210-a787-164d0ac64a25")
 	)
 	(label "PG"
-		(at 180.34 96.52 180)
+		(at 180.34 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "baf61ef2-f8bd-45ba-9773-80737fecaad2")
 	)
 	(label "CFG3_SDA"
-		(at 180.34 106.68 180)
+		(at 180.34 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "cb0ca75b-ddba-4baf-b9c8-7bdf3df87fc2")
 	)
