@@ -3794,6 +3794,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "USB-C Connector"
+		(exclude_from_sim no)
+		(at 38.1 48.26 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9a717824-2eb6-4821-a276-d4459a7ca64c")
+	)
 	(junction
 		(at 355.6 195.58)
 		(diameter 0)
