@@ -3,7 +3,16 @@
 	(generator "eeschema")
 	(generator_version "10.99")
 	(uuid "2169311a-0c12-4276-8a54-934c7ed8f8fb")
-	(paper "A4")
+	(paper "A3")
+	(title_block
+		(title "USB-C Advanced Power Supply (5V-28V)")
+		(date "2026-05-06")
+		(rev "V1.0")
+		(company "FEDEVEL")
+		(comment 1 "Drawn: Robert Feranec")
+		(comment 2 "Ve lai trong KiCad tu SCH_Schematic_2026-11-26.pdf")
+		(comment 3 "CC BY-NC-SA 4.0")
+	)
 	(lib_symbols
 		(symbol "mach-nguon-tich-hop:+3V3"
 			(power global)
@@ -3794,6 +3803,167 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "I2C Header"
+		(exclude_from_sim no)
+		(at 38.1 220 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "11a16b69-443e-4cd8-86e3-4e2e2cf0b25c")
+	)
+	(text "Output Connector"
+		(exclude_from_sim no)
+		(at 355 48.26 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1fe5c8a0-a5a0-448d-8643-1c26d9ac1c9d")
+	)
+	(text "Design note:\nCC2 pull down resistor should not be needed if the right cable is used.\nBefore fitting this resistor, be sure you know what you are doing."
+		(exclude_from_sim no)
+		(at 62 138 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22dad1c7-2400-47d7-b6dc-29d41ca1959c")
+	)
+	(text "+3V3 Power"
+		(exclude_from_sim no)
+		(at 38.1 152.4 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "230201ba-cebd-4497-9ffd-2666799e9773")
+	)
+	(text "Design note:\nFor experimenting"
+		(exclude_from_sim no)
+		(at 40 252 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e67677d-2bbb-4f13-910a-f580886bfda0")
+	)
+	(text "20V"
+		(exclude_from_sim no)
+		(at 304.8 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d987db9-175f-4191-a6bd-9e3896f210f8")
+	)
+	(text "USB-C Advanced Power Supply 5 / 9 / 12 / 20 / 28V"
+		(exclude_from_sim no)
+		(at 120 30 0)
+		(effects
+			(font
+				(size 5 5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3e9e930d-145d-454a-8372-15c0d5b78202")
+	)
+	(text "Error LED"
+		(exclude_from_sim no)
+		(at 285 48.26 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "422a0f93-38a9-4494-b27c-e538abcc8a9d")
+	)
+	(text "Output Voltage Selection Switches"
+		(exclude_from_sim no)
+		(at 180 152.4 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "53b61b86-c7c7-471f-9619-2d06ff3c3e20")
+	)
+	(text "12V"
+		(exclude_from_sim no)
+		(at 304.8 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "658eb91d-e8bf-4bf3-aec2-eeb1fb936bd6")
+	)
+	(text "Design note:\nThe unfitted resistors on CFG1 are for experimenting"
+		(exclude_from_sim no)
+		(at 196 138 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "691c1149-247c-47b1-b5ce-441490e3cc99")
+	)
+	(text "9V"
+		(exclude_from_sim no)
+		(at 304.8 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b706f6f-8aac-4987-94e9-b07effddb936")
+	)
+	(text "Voltage LED Indicators"
+		(exclude_from_sim no)
+		(at 310 152.4 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6d88c2db-52a3-4d81-a19e-34b6e7853aa0")
+	)
+	(text "5V"
+		(exclude_from_sim no)
+		(at 304.8 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b882c8f-bae7-42e8-9e7d-cc3c49c7671d")
+	)
 	(text "USB-C Connector"
 		(exclude_from_sim no)
 		(at 38.1 48.26 0)
@@ -3805,6 +3975,75 @@
 			(justify left)
 		)
 		(uuid "9a717824-2eb6-4821-a276-d4459a7ca64c")
+	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 85 220 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a039046a-32e7-4b4a-86cb-57f02594d644")
+	)
+	(text "IMPORTANT!\nThe maximum output current and voltage\ndepend on the power adapter, cable\nand selected voltage."
+		(exclude_from_sim no)
+		(at 355 100 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b656c909-8905-4d69-b4f0-2e61c8d04ea3")
+	)
+	(text "USB PD Controller"
+		(exclude_from_sim no)
+		(at 160 48.26 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b8f99fe0-859b-437e-a05d-289f47560842")
+	)
+	(text "CFG1   CFG2   CFG3    Output Voltage\n   1        X        X           5V\n   0        0        0           9V\n   0        0        1          12V\n   0        1        1          20V\n   0        1        0          28V\n(SW1 ON = 0, OFF = 1)"
+		(exclude_from_sim no)
+		(at 190 192 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "ba2a15f0-6c99-4aed-869b-4c7347bee47b")
+	)
+	(text "28V"
+		(exclude_from_sim no)
+		(at 304.8 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d57be497-c3a6-442d-820b-632656618f22")
+	)
+	(text "USB-C Advanced Power Supply (c) 2026 by FEDEVEL\nis licensed under Creative Commons\nAttribution-NonCommercial-ShareAlike 4.0 International\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/"
+		(exclude_from_sim no)
+		(at 38.1 268 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "f2f51f15-b032-46f2-995c-4de8be4e6973")
 	)
 	(junction
 		(at 355.6 195.58)
@@ -5474,18 +5713,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "KENTO"
 			(at 322.58 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2297"
 			(at 322.58 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "29f8f720-c2ea-4908-95d8-43848878724e")
@@ -5573,18 +5827,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "WCH"
 			(at 167.64 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C46061833"
 			(at 167.64 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "9"
 			(uuid "f708e3ae-afdf-4105-8923-a6fa2346fe66")
@@ -5697,18 +5966,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 241.3 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C25744"
 			(at 241.3 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "57b5b9c3-af98-40c9-89e0-d77bc59ff9f8")
@@ -5805,18 +6089,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "KENTO"
 			(at 322.58 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2297"
 			(at 322.58 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9773ca14-eede-4340-8929-847f03a12828")
@@ -5902,18 +6201,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 299.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 299.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "19b43ba9-a004-423f-a568-438ee1601136")
@@ -6318,18 +6632,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "KENTO"
 			(at 322.58 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2297"
 			(at 322.58 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8af2a423-e1ac-4154-8c70-4ee324cb2840")
@@ -6494,18 +6823,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 78.74 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C307331"
 			(at 78.74 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "83c3399b-ae75-4802-8e5e-a0b4f3037366")
@@ -6670,18 +7014,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 40.64 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C5199872"
 			(at 40.64 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a7783358-a431-4bbf-a635-4c2e11cccb7e")
@@ -6767,18 +7126,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 337.82 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 337.82 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "340cc6ee-844e-4571-bf10-01cdcc62d998")
@@ -7029,18 +7403,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "KENTO"
 			(at 322.58 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2297"
 			(at 322.58 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "8c8a7234-75d5-44bc-9a1e-599362d3293b")
@@ -7433,18 +7822,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 337.82 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 337.82 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "b5508e4a-1b29-4b9c-86cf-7daf5d3065e7")
@@ -7685,18 +8089,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C5199872"
 			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "92bc06f5-2fd1-4622-914a-4c76e6412884")
@@ -8565,18 +8984,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "KENTO"
 			(at 322.58 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2297"
 			(at 322.58 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7d11bdf1-4f84-4ab2-97dd-f2be0800191a")
@@ -8663,18 +9097,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Phoenix Contact"
 			(at 388.62 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C5183989"
 			(at 388.62 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "8425f88e-51aa-4b52-917a-9a7363fd437e")
@@ -8991,18 +9440,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 337.82 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 337.82 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a39b13fa-79be-470a-be54-b98ce98065d0")
@@ -9552,18 +10016,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 91.44 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C307331"
 			(at 91.44 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a48610ad-66c1-4b34-8490-e4a7655a7b0a")
@@ -9651,18 +10130,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C5199872"
 			(at 109.22 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "4c66e6b8-3abb-478d-8bdb-2f305ec2ad02")
@@ -9825,18 +10319,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 231.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C25744"
 			(at 231.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "c58baed9-9199-4f7b-bf64-aa329941feb8")
@@ -9922,18 +10431,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 337.82 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 337.82 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "3c89cad9-ee5d-4dba-ac3e-3571025cd405")
@@ -10096,18 +10620,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "onsemi"
 			(at 370.84 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C7284"
 			(at 370.84 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "8"
 			(uuid "81b916db-364c-4a7a-9a9d-c2f074696b4e")
@@ -10389,18 +10928,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Kyocera AVX"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C1973257"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "73b2a9d1-2e7d-41f8-972f-9aca559936d3")
@@ -10488,18 +11042,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 383.54 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C307331"
 			(at 383.54 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "cc66e965-68e6-4478-bfe1-8d293d39e9c2")
@@ -10897,18 +11466,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 88.9 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C5199872"
 			(at 88.9 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8b151535-16af-43f6-906d-18e97c1d8f73")
@@ -11230,18 +11814,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 200.66 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C25744"
 			(at 200.66 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "19e3a473-e7de-4b4c-bb43-426bb97b8dd4")
@@ -11329,18 +11928,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "TI"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C89347"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "4"
 			(uuid "e2b3263f-2adc-4053-9d7d-ce4d743ab871")
@@ -11516,18 +12130,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "DIODES"
 			(at 297.18 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C139445"
 			(at 297.18 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "eb26a8ec-d0fb-462b-a043-f3e6fb5870f1")
@@ -11618,18 +12247,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C5199872"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "997821fb-ef13-4fe9-93ff-296ade9d01c7")
@@ -11869,18 +12513,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 220.98 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C25744"
 			(at 220.98 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "104122b2-621b-4d70-b707-f76955f3ddef")
@@ -12273,18 +12932,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Kyocera AVX"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C1973257"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "1448f2b6-d27d-47f2-8b72-c7e36b473eb8")
@@ -12451,18 +13125,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SAMSUNG"
 			(at 365.76 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C307331"
 			(at 365.76 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "9b015f6a-763a-4c1b-8d15-a476a516641d")
@@ -12625,18 +13314,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "SHOU HAN"
 			(at 50.8 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2765186"
 			(at 50.8 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "B8"
 			(uuid "92b819f1-72fc-4c47-9d0a-dbc788c7c5fb")
@@ -12921,18 +13625,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 337.82 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 337.82 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ae662c97-c2d5-4b34-aa73-5e0b871c161c")
@@ -13029,18 +13748,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "KENTO"
 			(at 299.72 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2295"
 			(at 299.72 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "2c0ada17-19d9-4d7d-9373-f47d02fc511a")
@@ -13279,18 +14013,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 208.28 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C319051"
 			(at 208.28 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "4"
 			(uuid "19ccc6b3-9f0b-4191-8ffc-c2988e270208")
