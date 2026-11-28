@@ -8041,7 +8041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+		(property "Footprint" "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm"
 			(at 101.6 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -8306,7 +8306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+		(property "Footprint" "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm"
 			(at 127 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -12183,7 +12183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "mach-nguon-tich-hop:PinHeader_1x03_P2.54mm_Horizontal_SMD"
 			(at 55.88 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -13230,7 +13230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+		(property "Footprint" "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm"
 			(at 114.3 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -14234,7 +14234,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+		(property "Footprint" "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm"
 			(at 88.9 231.14 0)
 			(hide yes)
 			(show_name no)
