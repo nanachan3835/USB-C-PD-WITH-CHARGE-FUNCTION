@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "mach-nguon-tich-hop")(type "KiCad")(uri "${KIPRJMOD}/mach-nguon-tich-hop.pretty")(options "")(descr "Footprint rieng cua project"))
+)
