@@ -5178,7 +5178,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 172.72) (xy 81.28 172.72)
+			(xy 73.66 172.72) (xy 83.82 172.72)
 		)
 		(stroke
 			(width 0)
@@ -9008,7 +9008,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:+3V3")
-		(at 81.28 172.72 0)
+		(at 83.82 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9018,7 +9018,7 @@
 		(dnp no)
 		(uuid "672cc898-35e3-4657-8c69-1e1c815d6f2e")
 		(property "Reference" "#PWR10"
-			(at 81.28 176.53 0)
+			(at 83.82 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9029,7 +9029,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 81.28 169.164 0)
+			(at 83.82 169.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9039,7 +9039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 172.72 0)
+			(at 83.82 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9050,7 +9050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 172.72 0)
+			(at 83.82 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9061,7 +9061,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 81.28 172.72 0)
+			(at 83.82 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11265,83 +11265,6 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "#PWR0101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mach-nguon-tich-hop:GND")
-		(at 88.9 236.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "abc36875-20e9-4d1f-a310-7897dfdc3626")
-		(property "Reference" "#PWR22"
-			(at 88.9 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dccf1acb-8f03-4fee-ace8-0a931896cac9")
-		)
-		(instances
-			(project "mach-nguon-tich-hop"
-				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
-					(reference "#PWR22")
 					(unit 1)
 				)
 			)
@@ -13886,83 +13809,6 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mach-nguon-tich-hop:GND")
-		(at 101.6 236.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eb24db20-5cbc-4278-9038-faefb180a4d3")
-		(property "Reference" "#PWR21"
-			(at 101.6 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 101.6 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13198090-8cd5-453c-a898-71261c866be1")
-		)
-		(instances
-			(project "mach-nguon-tich-hop"
-				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
-					(reference "#PWR21")
 					(unit 1)
 				)
 			)
