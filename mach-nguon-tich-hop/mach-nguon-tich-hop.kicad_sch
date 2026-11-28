@@ -4285,6 +4285,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 233.68) (xy 40.64 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "253084cb-a55f-4d6f-98e8-c344a02e30fb")
+	)
+	(wire
+		(pts
 			(xy 91.44 72.39) (xy 91.44 74.93)
 		)
 		(stroke
@@ -4535,6 +4545,16 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 81.28) (xy 378.46 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58c74de0-2caa-4519-9344-d10c4282da14")
+	)
+	(wire
+		(pts
 			(xy 365.76 80.01) (xy 365.76 82.55)
 		)
 		(stroke
@@ -4685,16 +4705,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 181.61) (xy 50.8 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74443d68-db06-4100-b00e-b1275ad79511")
-	)
-	(wire
-		(pts
 			(xy 167.64 88.9) (xy 170.18 88.9)
 		)
 		(stroke
@@ -4702,6 +4712,16 @@
 			(type default)
 		)
 		(uuid "74d4a2ea-ce08-4695-9fc6-059543d13965")
+	)
+	(wire
+		(pts
+			(xy 50.8 238.76) (xy 40.64 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7621759d-6308-4366-9626-9b5b83a64adb")
 	)
 	(wire
 		(pts
@@ -4855,16 +4875,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 233.68) (xy 48.26 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "971279d5-4598-4efa-b503-d826f046c84d")
-	)
-	(wire
-		(pts
 			(xy 344.17 171.45) (xy 344.17 187.96)
 		)
 		(stroke
@@ -4922,16 +4932,6 @@
 			(type default)
 		)
 		(uuid "9a5ea321-259d-4279-a24d-0c8a031722e0")
-	)
-	(wire
-		(pts
-			(xy 58.42 175.26) (xy 55.88 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9baa0f3e-4e30-44a8-8aca-43b65cb714ef")
 	)
 	(wire
 		(pts
@@ -5055,6 +5055,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 175.26) (xy 58.42 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d43c39-c226-40a9-8176-e3ffecac2e09")
+	)
+	(wire
+		(pts
 			(xy 299.72 72.39) (xy 299.72 77.47)
 		)
 		(stroke
@@ -5072,16 +5082,6 @@
 			(type default)
 		)
 		(uuid "b49c4643-aba5-48ea-98a8-ea53b2248966")
-	)
-	(wire
-		(pts
-			(xy 50.8 238.76) (xy 48.26 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b666ce0d-0d9e-4d25-aca8-ce94284c2f4d")
 	)
 	(wire
 		(pts
@@ -5145,13 +5145,13 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 236.22) (xy 48.26 236.22)
+			(xy 50.8 175.26) (xy 50.8 181.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c3c2963c-8922-4866-bd24-e1b26b213328")
+		(uuid "c0f2f16a-9e8c-49d2-af82-5d0bd7365057")
 	)
 	(wire
 		(pts
@@ -5472,16 +5472,6 @@
 			(justify right bottom)
 		)
 		(uuid "3752664f-ca5f-4e2a-b613-7dae4fae95db")
-	)
-	(label "EN_3V3"
-		(at 50.8 179.07 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "40fef853-1e7f-4f5a-9482-606f05310586")
 	)
 	(label "CC2"
 		(at 154.94 99.06 180)
@@ -12325,83 +12315,6 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mach-nguon-tich-hop:GND")
-		(at 48.26 236.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce5cabbe-c235-4621-9bdf-ebd21ca20701")
-		(property "Reference" "#PWR08"
-			(at 48.26 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 48.26 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a8f7259-328c-4c73-842d-42801014dd8e")
-		)
-		(instances
-			(project "mach-nguon-tich-hop"
-				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
-					(reference "#PWR08")
 					(unit 1)
 				)
 			)
