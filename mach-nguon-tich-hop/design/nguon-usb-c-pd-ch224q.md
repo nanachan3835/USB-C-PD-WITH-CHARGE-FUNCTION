@@ -15,7 +15,7 @@
 | Cổng USB-C | J1 (16 pin), C1, C2 100 nF, D1/D2 GG0402052R542P | VBUS → +V_USB; CC1/CC2 → CH224Q; D+/D− (gộp 2 hướng cắm) → DP/DM; D1/D2 chống ESD cho D+/D− |
 | Bộ điều khiển PD | U1 CH224Q, C3 1 µF (VHV) | Thương lượng PD/EPR trên CC; đọc CFG1..3 để chọn áp; PG open-drain |
 | Chọn áp | SW1 DIP 3 vị trí, R4/R5/R6 10 kΩ kéo lên +3V3 | Gạt ON = kéo CFG xuống 0 |
-| Nguồn 3,3 V | U2 TPS70933 (Vin tới 30 V, 150 mA), C6..C9 1 µF | EN nối thẳng IN (R9 NF) |
+| Nguồn 3,3 V | U2 TPS70933 (Vin tới 30 V, 150 mA), C6..C9 1 µF | EN chỉ nối tới R9 10 kΩ (NF) xuống GND, **không** nối IN |
 | LED lỗi | R2 10 kΩ (pull-up PG), Q1 2N7002, LED1 đỏ + R1 1 kΩ | PG cao (chưa đạt/ lỗi) → Q1 dẫn → LED đỏ sáng |
 | LED báo áp | U3 MC14051 (mux 8:1), LED2..6 xanh + R10..R14 1 kΩ | Chân chung X = +3V3; A/B/C = CFG3/CFG2/CFG1; INH = PG |
 | Ngõ ra | J2 Phoenix MKDSN 1,5/2-5,08, C4 100 nF | Chân 2 = +V_USB, chân 1 = GND |
@@ -55,4 +55,5 @@ P = (Vin − 3,3 V) · I. Với Vin = 28 V, I ≈ 5 mA: P ≈ 0,12 W, SOT-23-5 (
 ## Cần kiểm tra thêm
 - ❓ Mức chịu áp tối đa chân VHV/VBUS/CC của CH224Q và bảng giá trị điện trở cho chế độ cấu hình một điện trở trên CFG1 (R3/R7) — đối chiếu datasheet CH224Q.
 - ❓ Mục đích chính xác của R8 1 kΩ trên CC2 (giống Ra – tải VCONN của cáp) — tác giả ghi chỉ lắp khi biết rõ.
-- ❓ Kết nối X0..X3 tới từng LED trên bản vẽ cần dò lại trong file .kicad_sch.
+- Kết nối mux đã dò lại khi vẽ KiCad: X0→9 V, X1→12 V, X2→28 V, X3→20 V, X4..X7→5 V (khớp bảng chọn áp).
+- ❓ Khi R9 không lắp, chân EN của TPS70933 để hở: cần xác nhận trong datasheet TPS709 rằng EN có pull-up nội (nếu không, LDO có thể không bật hoặc bật không ổn định).
