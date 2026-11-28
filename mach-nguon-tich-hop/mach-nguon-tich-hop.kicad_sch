@@ -7898,7 +7898,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:GND")
-		(at 311.15 207.01 0)
+		(at 313.69 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7908,7 +7908,7 @@
 		(dnp no)
 		(uuid "aaa46a20-cfc0-43be-b44a-6620902375a3")
 		(property "Reference" "#PWR0101"
-			(at 311.15 213.36 0)
+			(at 313.69 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7919,7 +7919,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 311.15 210.82 0)
+			(at 313.69 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7929,7 +7929,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 311.15 207.01 0)
+			(at 313.69 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7940,7 +7940,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 207.01 0)
+			(at 313.69 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,7 +7951,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 311.15 207.01 0)
+			(at 313.69 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
