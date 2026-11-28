@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "D:\\PROTEUS AND ALTIUM AND MATLAB\\DO-AN-TOT-NGHIEP\\air-quality-sensor\\hardware\\pcb\\mach-nguon-tich-hop\\mach-nguon-tich-hop\\mach-nguon-tich-hop.kicad_sch")
-		(date "2026-11-28T14:09:38")
+		(date "2026-11-28T14:14:57")
 		(tool "Eeschema 10.99.0-unknown-bp.10")
 		(sheet
 			(number "1")
@@ -1038,11 +1038,11 @@
 		(comp
 			(ref "J3")
 			(value "HX PZ2.54-1x3P WT")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+			(footprint "mach-nguon-tich-hop:PinHeader_1x03_P2.54mm_Horizontal_SMD")
 			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+					(name "Footprint") "mach-nguon-tich-hop:PinHeader_1x03_P2.54mm_Horizontal_SMD")
 				(field
 					(name "Datasheet")
 				)
@@ -1566,11 +1566,11 @@
 		(comp
 			(ref "MH1")
 			(value "MountingHole")
-			(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+			(footprint "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 			(description "Mounting Hole with connection")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+					(name "Footprint") "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -1620,11 +1620,11 @@
 		(comp
 			(ref "MH2")
 			(value "MountingHole")
-			(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+			(footprint "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 			(description "Mounting Hole with connection")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+					(name "Footprint") "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -1674,11 +1674,11 @@
 		(comp
 			(ref "MH3")
 			(value "MountingHole")
-			(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+			(footprint "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 			(description "Mounting Hole with connection")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+					(name "Footprint") "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -1728,11 +1728,11 @@
 		(comp
 			(ref "MH4")
 			(value "MountingHole")
-			(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+			(footprint "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 			(description "Mounting Hole with connection")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad_Via")
+					(name "Footprint") "mach-nguon-tich-hop:MountingHole_2.7mm_Pad_7.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -3866,7 +3866,7 @@
 		(net
 			(code "1")
 			(name "+3V3")
-			(class "Default")
+			(class "PWR_3V3,Default")
 			(node
 				(ref "C5")
 				(pin "1")
@@ -3934,7 +3934,7 @@
 		(net
 			(code "2")
 			(name "+V_USB")
-			(class "Default")
+			(class "PWR_VBUS,Default")
 			(node
 				(ref "C1")
 				(pin "1")
@@ -4261,7 +4261,7 @@
 		(net
 			(code "12")
 			(name "GND")
-			(class "Default")
+			(class "PWR_GND,Default")
 			(node
 				(ref "C1")
 				(pin "2")
