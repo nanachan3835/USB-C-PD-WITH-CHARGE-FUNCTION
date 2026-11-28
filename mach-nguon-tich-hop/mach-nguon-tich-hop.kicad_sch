@@ -8691,7 +8691,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6587774e-7272-4db2-bfca-a7d1bf8f6fff")
 		(property "Reference" "R8"
 			(at 83.312 121.92 90)
@@ -11330,7 +11330,7 @@
 	(symbol
 		(lib_name "GND_1")
 		(lib_id "mach-nguon-tich-hop:GND")
-		(at 43.18 243.84 0)
+		(at 45.72 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11340,7 +11340,7 @@
 		(dnp no)
 		(uuid "aff611c9-64c2-48ea-9d14-be05e9ad0c13")
 		(property "Reference" "#PWR08"
-			(at 43.18 250.19 0)
+			(at 45.72 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11351,7 +11351,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 247.65 0)
+			(at 45.72 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11361,7 +11361,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 243.84 0)
+			(at 45.72 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11372,7 +11372,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 243.84 0)
+			(at 45.72 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11383,7 +11383,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 243.84 0)
+			(at 45.72 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11491,7 +11491,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b1855862-10c5-448a-80a6-7de4f179ee5b")
 		(property "Reference" "R3"
 			(at 212.852 78.74 90)
@@ -11915,7 +11915,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c2643b09-42ac-4ba2-b475-1268b3e69148")
 		(property "Reference" "J3"
 			(at 55.88 231.14 0)
@@ -12232,7 +12232,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c861d260-2e16-4ff6-a15f-f74f063f2cac")
 		(property "Reference" "R9"
 			(at 52.832 185.42 90)
@@ -13150,7 +13150,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d968b138-d87a-4f09-9b33-e5db467896f8")
 		(property "Reference" "R7"
 			(at 223.012 121.92 90)
