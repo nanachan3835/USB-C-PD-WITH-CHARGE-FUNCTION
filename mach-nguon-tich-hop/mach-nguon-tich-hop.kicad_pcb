@@ -5239,14 +5239,14 @@
 		(layer "F.Cu")
 		(uuid "987a29a3-510c-4244-b415-00a5d1381f8d")
 		(transform
-			(translate 137.592 116.51)
+			(translate 136.892 116.51)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.16 90)
+			(at 0 -0.46 90)
 			(layer "F.SilkS")
 			(uuid "70e4733c-1542-4138-92c7-62f3efc05fdd")
 			(effects
@@ -5257,7 +5257,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 1.16 90)
+			(at 0 1.86 90)
 			(layer "F.Fab")
 			(uuid "b4aa96df-4f7a-4bda-8111-0d3350e361bb")
 			(effects
@@ -5268,7 +5268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ccaeefec-fb0a-477f-8404-b5cf099fa43c")
@@ -5279,7 +5279,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ce2cccaf-d116-472e-812d-f3b41b5056d3")
@@ -5293,7 +5293,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c0eb7b5c-620a-4a3b-b94c-32df718632cd")
+			(uuid "80e8edaa-6285-46e2-804e-f51b8ccaa1e7")
 			(effects
 				(font
 					(size 1 1)
