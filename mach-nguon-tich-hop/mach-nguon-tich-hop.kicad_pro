@@ -635,6 +635,39 @@
         "via_diameter": 0.61,
         "via_drill": 0.305,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.1524,
+        "name": "PWR_3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.61,
+        "via_drill": 0.305
+      },
+      {
+        "clearance": 0.1524,
+        "name": "PWR_GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.61,
+        "via_drill": 0.305
+      },
+      {
+        "clearance": 0.2,
+        "name": "PWR_VBUS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
       }
     ],
     "meta": {
@@ -644,7 +677,20 @@
     "net_chain_netclasses": {},
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "PWR_VBUS",
+        "pattern": "+V_USB"
+      },
+      {
+        "netclass": "PWR_GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "PWR_3V3",
+        "pattern": "+3V3"
+      }
+    ]
   },
   "pcbnew": {
     "find_by_properties": {
