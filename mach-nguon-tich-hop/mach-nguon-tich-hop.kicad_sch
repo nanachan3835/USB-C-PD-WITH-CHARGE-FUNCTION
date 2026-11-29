@@ -15833,6 +15833,45 @@
 		)
 	)
 	(rectangle
+		(start 27 147)
+		(end 150 212)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 217 115 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0ce16a28-b589-446b-85c6-f66096dc03b1")
+	)
+	(rectangle
+		(start 27 41)
+		(end 150 145)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0d68797e-223f-4c24-91ba-65b58aab40a8")
+	)
+	(rectangle
+		(start 425 170)
+		(end 582 220)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 33 140 33 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b70442a-ae45-4373-81fb-335195f61b7c")
+	)
+	(rectangle
 		(start 425 33)
 		(end 582 168)
 		(stroke
@@ -15845,6 +15884,201 @@
 		)
 		(uuid "1f411305-4b51-4119-aa3f-6a93504fe6e4")
 	)
+	(rectangle
+		(start 294 363)
+		(end 396 392)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2751d08b-8d02-4ff0-a113-7e449098518f")
+	)
+	(rectangle
+		(start 258 301)
+		(end 396 330)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "495d8e72-8528-4601-9363-7475b02c0e24")
+	)
+	(rectangle
+		(start 425 224)
+		(end 582 296)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 128 51 166 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "54c76f5c-0377-48fb-b0b4-b4dfc9118c1c")
+	)
+	(rectangle
+		(start 335 41)
+		(end 415 145)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5e7ebb06-85af-4375-a131-9856e3af3cfc")
+	)
+	(rectangle
+		(start 293 147)
+		(end 415 230)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "67adc4af-547b-4f73-889b-9261263c897b")
+	)
+	(rectangle
+		(start 152 41)
+		(end 260 145)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7052369c-0667-4e77-b959-fe947109f89c")
+	)
+	(rectangle
+		(start 132 322)
+		(end 199 377)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7ff98e7d-a3ee-4cc4-9a9f-2b3fee54b0ae")
+	)
+	(rectangle
+		(start 201 334)
+		(end 300 361)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "acaf1029-8a4b-42aa-b8fe-8eac4eee78d0")
+	)
+	(rectangle
+		(start 201 304)
+		(end 224 330)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "afacd57f-647e-42b7-915d-416a4793d74b")
+	)
+	(rectangle
+		(start 70 306)
+		(end 130 357)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bd9437aa-0275-4aed-b330-576d7c65dde8")
+	)
+	(rectangle
+		(start 18 293)
+		(end 410 406)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c0956f0c-b438-4deb-888d-32222f4d01f7")
+	)
+	(rectangle
+		(start 152 147)
+		(end 290 212)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c97da017-875f-44cb-837a-418a2f74e1b1")
+	)
+	(rectangle
+		(start 20 311)
+		(end 68 390)
+		(stroke
+			(width 0.15)
+			(type dot)
+			(color 191 26 26 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dc1c2f46-eb08-41df-9bca-80c0568410f3")
+	)
+	(rectangle
+		(start 262 41)
+		(end 333 145)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f3b8b9fb-410b-4657-ada4-8199930c0c86")
+	)
+	(rectangle
+		(start 27 214)
+		(end 150 262)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 115 115 115 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fdd679b1-423b-4530-8e98-bdb81d5f5a7a")
+	)
 	(text "I2C Header"
 		(exclude_from_sim no)
 		(at 38.1 220 0)
@@ -15856,6 +16090,34 @@
 			(justify left)
 		)
 		(uuid "11a16b69-443e-4cd8-86e3-4e2e2cf0b25c")
+	)
+	(text "Delay caps, NTC, VM / CO / DO"
+		(exclude_from_sim no)
+		(at 202 336 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "19d23268-640a-4f98-96de-31a87ed96495")
+	)
+	(text "ZONE 2 - CHARGING + POWER PATH"
+		(exclude_from_sim no)
+		(at 426 30.5 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(italic yes)
+				(color 33 140 33 1)
+			)
+			(justify left)
+		)
+		(uuid "1a6bc83a-b509-4b90-9dfc-2bb5e0474f78")
 	)
 	(text "Output Connector"
 		(exclude_from_sim no)
@@ -15938,6 +16200,20 @@
 		)
 		(uuid "422a0f93-38a9-4494-b27c-e538abcc8a9d")
 	)
+	(text "Cell balancing (bleed ~41 mA/cell)"
+		(exclude_from_sim no)
+		(at 259 303 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "4fc42c4e-9ab2-4f27-92ee-fe8185cbf1ff")
+	)
 	(text "Output Voltage Selection Switches"
 		(exclude_from_sim no)
 		(at 180 152.4 0)
@@ -15960,6 +16236,20 @@
 			(justify left)
 		)
 		(uuid "57017e37-3d58-4926-8224-2a11b4a29ce7")
+	)
+	(text "DOIN/COIN"
+		(exclude_from_sim no)
+		(at 202 306 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "64a19f59-3acb-4eae-a788-ff88be565dc1")
 	)
 	(text "12V"
 		(exclude_from_sim no)
@@ -16006,6 +16296,62 @@
 		)
 		(uuid "6d88c2db-52a3-4d81-a19e-34b6e7853aa0")
 	)
+	(text "ZONE 1 - USB-C PD INPUT (original design)"
+		(exclude_from_sim no)
+		(at 28 38.5 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(italic yes)
+				(color 26 77 191 1)
+			)
+			(justify left)
+		)
+		(uuid "72af5de2-7410-4c5f-aa35-17ffb005792e")
+	)
+	(text "Cell sense RC filter"
+		(exclude_from_sim no)
+		(at 71 308 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "730380c3-a11f-46e4-85d4-fb7ff51c4794")
+	)
+	(text "ZONE 4 - 3S BATTERY PROTECTION"
+		(exclude_from_sim no)
+		(at 19 290.5 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "778a0701-6107-48f9-b2b4-7c384f51de9a")
+	)
+	(text "BM3451 (3-cell)"
+		(exclude_from_sim no)
+		(at 133 324 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "78be4a0c-36d1-4c42-bbca-f3774216cddc")
+	)
 	(text "5V"
 		(exclude_from_sim no)
 		(at 304.8 201.93 0)
@@ -16016,6 +16362,20 @@
 			(justify left)
 		)
 		(uuid "7b882c8f-bae7-42e8-9e7d-cc3c49c7671d")
+	)
+	(text "Cell connectors + fuse"
+		(exclude_from_sim no)
+		(at 21 313 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "7ee2e923-8038-4c3d-87f5-2a282f71f1b9")
 	)
 	(text "Battery Charger 3S (CN3703, CC/CV 12.6V, ICH 1.54A)"
 		(exclude_from_sim no)
@@ -16123,6 +16483,20 @@
 		)
 		(uuid "ba2a15f0-6c99-4aed-869b-4c7347bee47b")
 	)
+	(text "Protection FETs + Rsense (P- = GND)"
+		(exclude_from_sim no)
+		(at 295 365 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "bf3e4253-12fb-4353-86ca-c079b25329bc")
+	)
 	(text "Design note:\nSystem GND = P- (after Q7/Q8). B- exists only inside this block: never tie B- to GND elsewhere.\nBM3451 GND pin must never float: plug the B- wire first. Rsense R37 and VC3..VC5 are Kelvin-routed.\nThresholds (VJDC): OV 4.30V / 4.20V, UV 2.50V / 2.70V, balance 4.12V, OC1 4A (0.2s), short 32A (300us)."
 		(exclude_from_sim no)
 		(at 30 392 0)
@@ -16156,6 +16530,20 @@
 			(justify left)
 		)
 		(uuid "df78fcf7-cd22-4411-a13b-b0688d1da53a")
+	)
+	(text "ZONE 3 - 5V OUTPUT"
+		(exclude_from_sim no)
+		(at 426 222 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(italic yes)
+				(color 128 51 166 1)
+			)
+			(justify left)
+		)
+		(uuid "f01b1cb4-09ae-42dd-ad46-df317cc4d1a2")
 	)
 	(text "USB-C Advanced Power Supply (c) 2026 by FEDEVEL\nis licensed under Creative Commons\nAttribution-NonCommercial-ShareAlike 4.0 International\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/"
 		(exclude_from_sim no)
