@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "2169311a-0c12-4276-8a54-934c7ed8f8fb")
 	(paper "A2")
 	(title_block
@@ -15831,6 +15831,19 @@
 			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
+	)
+	(rectangle
+		(start 425 33)
+		(end 582 168)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 33 140 33 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1f411305-4b51-4119-aa3f-6a93504fe6e4")
 	)
 	(text "I2C Header"
 		(exclude_from_sim no)
