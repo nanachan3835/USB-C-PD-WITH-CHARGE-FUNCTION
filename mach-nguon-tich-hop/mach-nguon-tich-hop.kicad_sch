@@ -18727,6 +18727,19 @@
 		)
 	)
 	(rectangle
+		(start 27 214)
+		(end 162 262)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 115 115 115 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "06688300-5b8e-4b32-85c0-be50a1e7f612")
+	)
+	(rectangle
 		(start 27 147)
 		(end 150 212)
 		(stroke
@@ -18777,6 +18790,19 @@
 			(type none)
 		)
 		(uuid "2751d08b-8d02-4ff0-a113-7e449098518f")
+	)
+	(rectangle
+		(start 425 224)
+		(end 582 332)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 128 51 166 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "381e6506-5931-4ba1-95f1-b62cdb3ae80b")
 	)
 	(rectangle
 		(start 143 41)
@@ -19055,6 +19081,17 @@
 		)
 		(uuid "422a0f93-38a9-4494-b27c-e538abcc8a9d")
 	)
+	(text "Post LC filter (outside the FB loop): fc = 1/(2*pi*sqrt(2.2uH * ~110uF)) ~ 10 kHz -> about -47 dB at 150 kHz. Z0 ~ 0.14R; polymer ESR damps the peak.\nUSB-C 5V source: Rp 22k on CC1/CC2 = 1.5A advertisement. VBUS is always on: connect only to a sink (the sensor board)."
+		(exclude_from_sim no)
+		(at 430 323 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a3ed277-eaeb-4ef7-8a90-78ae52df482e")
+	)
 	(text "Cell balancing (bleed ~41 mA/cell)"
 		(exclude_from_sim no)
 		(at 259 303 0)
@@ -19138,6 +19175,17 @@
 			(justify left)
 		)
 		(uuid "6b706f6f-8aac-4987-94e9-b07effddb936")
+	)
+	(text "MH1-MH4: M2.5, pattern 42.128 x 36.304 mm = AIR_QUALITY_SENSOR board (stacking). MH5/MH6: far-end support."
+		(exclude_from_sim no)
+		(at 28 258.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d5e8ff9-1720-46df-b0c0-d35125650d6b")
 	)
 	(text "Voltage LED Indicators"
 		(exclude_from_sim no)
