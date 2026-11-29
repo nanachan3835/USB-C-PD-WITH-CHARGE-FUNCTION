@@ -15846,19 +15846,6 @@
 		(uuid "0ce16a28-b589-446b-85c6-f66096dc03b1")
 	)
 	(rectangle
-		(start 27 41)
-		(end 150 145)
-		(stroke
-			(width 0.35)
-			(type dash)
-			(color 26 77 191 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "0d68797e-223f-4c24-91ba-65b58aab40a8")
-	)
-	(rectangle
 		(start 425 170)
 		(end 582 220)
 		(stroke
@@ -15896,6 +15883,19 @@
 			(type none)
 		)
 		(uuid "2751d08b-8d02-4ff0-a113-7e449098518f")
+	)
+	(rectangle
+		(start 143 41)
+		(end 260 145)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "401e4b3b-abef-4437-8262-df329314c85d")
 	)
 	(rectangle
 		(start 258 301)
@@ -15950,19 +15950,6 @@
 		(uuid "67adc4af-547b-4f73-889b-9261263c897b")
 	)
 	(rectangle
-		(start 152 41)
-		(end 260 145)
-		(stroke
-			(width 0.35)
-			(type dash)
-			(color 26 77 191 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "7052369c-0667-4e77-b959-fe947109f89c")
-	)
-	(rectangle
 		(start 132 322)
 		(end 199 377)
 		(stroke
@@ -15974,19 +15961,6 @@
 			(type none)
 		)
 		(uuid "7ff98e7d-a3ee-4cc4-9a9f-2b3fee54b0ae")
-	)
-	(rectangle
-		(start 201 334)
-		(end 300 361)
-		(stroke
-			(width 0.15)
-			(type dot)
-			(color 191 26 26 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "acaf1029-8a4b-42aa-b8fe-8eac4eee78d0")
 	)
 	(rectangle
 		(start 201 304)
@@ -16052,6 +16026,19 @@
 			(type none)
 		)
 		(uuid "dc1c2f46-eb08-41df-9bca-80c0568410f3")
+	)
+	(rectangle
+		(start 27 41)
+		(end 141 145)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 26 77 191 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e4225222-dea3-4c68-b8ca-87fdcbfb5d71")
 	)
 	(rectangle
 		(start 262 41)
@@ -16507,6 +16494,20 @@
 			(justify left)
 		)
 		(uuid "c5a91f2f-0e61-4530-8607-8fad785e90a2")
+	)
+	(text "Cell balancing (bleed ~41 mA/cell)"
+		(exclude_from_sim no)
+		(at 259 299.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(italic yes)
+				(color 191 26 26 1)
+			)
+			(justify left)
+		)
+		(uuid "c5abfdf3-c987-48ee-a0d5-aea8cb4f7594")
 	)
 	(text "28V"
 		(exclude_from_sim no)
