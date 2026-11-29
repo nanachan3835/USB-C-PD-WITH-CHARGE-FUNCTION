@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "D:\\PROTEUS AND ALTIUM AND MATLAB\\DO-AN-TOT-NGHIEP\\air-quality-sensor\\hardware\\pcb\\mach-nguon-tich-hop\\mach-nguon-tich-hop\\mach-nguon-tich-hop.kicad_sch")
-		(date "2026-11-29T21:56:46")
+		(date "2026-11-29T22:07:35")
 		(tool "Eeschema 10.0.7")
 		(sheet
 			(number "1")
@@ -2396,13 +2396,15 @@
 		)
 		(comp
 			(ref "D7")
-			(value "SMAJ5.0A")
+			(value "SMAJ6.0A")
 			(footprint "Diode_SMD:D_SMA")
 			(datasheet "https://www.st.com/resource/en/datasheet/sm6t.pdf")
 			(description "400W unidirectional TVS, Vrwm 5.0V, SMA")
 			(fields
 				(field
-					(name "MPN") "SMAJ5.0A")
+					(name "MPN") "SMAJ6.0A")
+				(field
+					(name "Note") "Vrwm 6.0V >= USB VBUS max 5.5V")
 				(field
 					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
@@ -2417,7 +2419,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "SMAJ5.0A")
+				(value "SMAJ6.0A")
+			)
+			(property
+				(name "Note")
+				(value "Vrwm 6.0V >= USB VBUS max 5.5V")
 			)
 			(property
 				(name "Sheetname")
@@ -5568,14 +5574,14 @@
 		)
 		(comp
 			(ref "R15")
-			(value "0.13R 1%")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "0.13R 1% 0.75W")
+			(footprint "Resistor_SMD:R_2010_5025Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Note") "RCS: ICH = 0.2V/RCS = 1.54A")
+					(name "Note") "RCS: ICH = 0.2V/RCS = 1.54A; P = 0.31W -> 2010 (0.75W)")
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2010_5025Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -5589,7 +5595,7 @@
 			)
 			(property
 				(name "Note")
-				(value "RCS: ICH = 0.2V/RCS = 1.54A")
+				(value "RCS: ICH = 0.2V/RCS = 1.54A; P = 0.31W -> 2010 (0.75W)")
 			)
 			(property
 				(name "Sheetname")
@@ -6966,7 +6972,7 @@
 		)
 		(comp
 			(ref "R40")
-			(value "22k")
+			(value "22k 1%")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(description "Resistor")
 			(fields
@@ -7026,7 +7032,7 @@
 		)
 		(comp
 			(ref "R41")
-			(value "22k")
+			(value "22k 1%")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(description "Resistor")
 			(fields
