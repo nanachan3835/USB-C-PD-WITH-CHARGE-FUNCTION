@@ -19055,6 +19055,16 @@
 	)
 	(wire
 		(pts
+			(xy 561.34 241.3) (xy 561.34 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d787bce8-acae-452d-b5e1-298999f69a5d")
+	)
+	(wire
+		(pts
 			(xy 474.98 105.41) (xy 472.44 105.41)
 		)
 		(stroke
@@ -22485,6 +22495,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 561.34 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d7d45bc-c05d-4095-8508-262a83948437")
+		(property "Reference" "#PWR144"
+			(at 561.34 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 561.34 240.284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 561.34 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 561.34 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 561.34 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5d6e2fb-5d3d-4a28-a89d-8fdbfc664b8b")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#PWR144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "R_25")
 		(lib_id "mach-nguon-tich-hop:R")
 		(at 386.08 312.42 0)
@@ -25429,6 +25516,83 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 561.34 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "431c721a-310d-4989-8782-25bed0fc7316")
+		(property "Reference" "#FLG06"
+			(at 561.34 239.395 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 561.34 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 561.34 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 561.34 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 561.34 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f0aea95-274d-426d-8588-d9e947e77aa3")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
