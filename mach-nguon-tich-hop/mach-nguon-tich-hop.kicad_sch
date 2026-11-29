@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "2169311a-0c12-4276-8a54-934c7ed8f8fb")
 	(paper "A2")
 	(title_block
@@ -19516,6 +19516,12 @@
 		(uuid "95d47612-c98b-4923-97d7-add690d66330")
 	)
 	(junction
+		(at 548.64 320.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0da999e-5dcd-41ce-942a-3809b6f29eb0")
+	)
+	(junction
 		(at 127 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -37611,7 +37617,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22k 1%"
 			(at 513.08 299.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41571,7 +41577,7 @@
 				)
 			)
 		)
-		(property "Value" "0.13R 1%"
+		(property "Value" "0.13R 1% 0.75W"
 			(at 533.4 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41581,7 +41587,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
 			(at 531.622 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -41614,7 +41620,7 @@
 				)
 			)
 		)
-		(property "Note" "RCS: ICH = 0.2V/RCS = 1.54A"
+		(property "Note" "RCS: ICH = 0.2V/RCS = 1.54A; P = 0.31W -> 2010 (0.75W)"
 			(at 533.4 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -42466,7 +42472,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22k 1%"
 			(at 523.24 299.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44190,7 +44196,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
+		(property "Value" "SMAJ6.0A"
 			(at 497.84 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44233,7 +44239,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ5.0A"
+		(property "MPN" "SMAJ6.0A"
 			(at 500.38 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -44243,6 +44249,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Note" "Vrwm 6.0V >= USB VBUS max 5.5V"
+			(at 500.38 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "2"
 			(uuid "b8357634-6476-4c77-b55c-2aa8b0a9c207")
