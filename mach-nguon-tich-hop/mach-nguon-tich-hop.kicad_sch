@@ -16385,16 +16385,6 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 53.34) (xy 492.71 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09a4bf8c-a306-4962-ba3c-11222e5af4e9")
-	)
-	(wire
-		(pts
 			(xy 373.38 85.09) (xy 368.3 85.09)
 		)
 		(stroke
@@ -16402,6 +16392,16 @@
 			(type default)
 		)
 		(uuid "09ee9ba6-9ddd-4d67-995f-14698e7c2ab1")
+	)
+	(wire
+		(pts
+			(xy 485.14 53.34) (xy 492.76 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09ef6dfd-6441-45fd-9077-4a9fbbd2285e")
 	)
 	(wire
 		(pts
@@ -16805,16 +16805,6 @@
 	)
 	(wire
 		(pts
-			(xy 492.71 53.34) (xy 492.71 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "265ecfbc-5dad-4e3d-9b9e-e98736fb2f01")
-	)
-	(wire
-		(pts
 			(xy 441.96 151.13) (xy 441.96 153.67)
 		)
 		(stroke
@@ -16962,16 +16952,6 @@
 			(type default)
 		)
 		(uuid "2e86b4bc-71b1-40ff-a7a3-d3f3870ea8de")
-	)
-	(wire
-		(pts
-			(xy 492.71 60.96) (xy 496.57 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2efe48b1-ba9b-490c-9006-5f004b7f2eb4")
 	)
 	(wire
 		(pts
@@ -17692,6 +17672,16 @@
 			(type default)
 		)
 		(uuid "69c72480-5aa9-400e-9d93-51f5406cfb42")
+	)
+	(wire
+		(pts
+			(xy 492.76 53.34) (xy 492.76 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a52ea3c-94a0-4aa7-99d7-f2ef08770bd4")
 	)
 	(wire
 		(pts
@@ -19242,6 +19232,16 @@
 			(type default)
 		)
 		(uuid "e8cd5d5f-f0d8-4d38-824a-2889cde2bf71")
+	)
+	(wire
+		(pts
+			(xy 492.76 60.96) (xy 496.57 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea714ef3-cf17-4169-b2d5-c8bd46d691e2")
 	)
 	(wire
 		(pts
@@ -23619,7 +23619,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "[object Object]"
+		(property "Value" "LM2596S-5.0"
 			(at 480.06 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
