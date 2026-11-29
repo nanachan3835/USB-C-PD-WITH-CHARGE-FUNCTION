@@ -17465,6 +17465,16 @@
 	)
 	(wire
 		(pts
+			(xy 505.46 275.59) (xy 505.46 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dbf4bfa-5205-48cd-8135-2c15fb3523c7")
+	)
+	(wire
+		(pts
 			(xy 81.28 118.11) (xy 81.28 115.57)
 		)
 		(stroke
@@ -17682,6 +17692,16 @@
 			(type default)
 		)
 		(uuid "6bc56a2e-5544-4cdd-9ba3-70a87f0ddc60")
+	)
+	(wire
+		(pts
+			(xy 518.16 133.35) (xy 518.16 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c45a9a2-d067-4d1a-8d59-0e69a54f76c3")
 	)
 	(wire
 		(pts
@@ -19055,6 +19075,16 @@
 	)
 	(wire
 		(pts
+			(xy 518.16 140.97) (xy 518.16 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09856d6-b9dd-4c8a-806e-5e1312dec459")
+	)
+	(wire
+		(pts
 			(xy 318.77 194.31) (xy 313.69 194.31)
 		)
 		(stroke
@@ -19102,6 +19132,16 @@
 			(type default)
 		)
 		(uuid "e1309ff4-70ef-4890-bb4e-6f34b7e8062f")
+	)
+	(wire
+		(pts
+			(xy 505.46 267.97) (xy 505.46 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e189864a-4265-4945-b930-57132ecb6f6e")
 	)
 	(wire
 		(pts
@@ -19622,6 +19662,16 @@
 			(justify right bottom)
 		)
 		(uuid "1efa6308-c933-4030-89e7-17019dbd95ae")
+	)
+	(label "CHG_SW"
+		(at 518.16 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f6951d3-beb4-4d3e-bb3c-b30e0b59f44b")
 	)
 	(label "BMS_MID"
 		(at 342.9 368.3 180)
@@ -20502,6 +20552,16 @@
 			(justify right bottom)
 		)
 		(uuid "974b17d5-5984-4899-8728-de44c51fa016")
+	)
+	(label "BUCK_SW"
+		(at 505.46 265.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "981600f6-0cdf-40f7-8ca7-cd6bbf0cf8f2")
 	)
 	(label "BMS_TOC2"
 		(at 236.22 341.63 180)
@@ -25060,6 +25120,83 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "#PWR39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 505.46 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "409923aa-866d-4bf0-9afd-2ff14117a896")
+		(property "Reference" "#PWR203"
+			(at 505.46 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 505.46 281.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 505.46 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 505.46 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 505.46 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b28def53-18f9-46c2-9795-964a826599a1")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#PWR203")
 					(unit 1)
 				)
 			)
@@ -37656,6 +37793,83 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 518.16 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee4091b4-05bd-49f4-9564-837085dc7f0d")
+		(property "Reference" "#PWR202"
+			(at 518.16 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 518.16 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 518.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 518.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 518.16 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ff27276-52c7-4119-a869-83ec8b56c8df")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#PWR202")
 					(unit 1)
 				)
 			)
