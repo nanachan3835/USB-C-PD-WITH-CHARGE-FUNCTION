@@ -94,7 +94,7 @@ Giả định pin 3S 18650 khoảng 2500 mAh. Dòng sạc mục tiêu khoảng 0
 | Nguồn IC | RVCC 1 kΩ; CVCC 10 µF ≥ 50 V. |
 | Lọc chân cell | R1–R5 1 kΩ; C1–C5 1 µF ≥ 50 V. |
 | Tụ trễ | COV = COVD = COC1 = COC2 = 0,1 µF → TOV = TOVD = 1 s, TOC1 = 0,2 s, TOC2 = 20 ms. |
-| Rsense | **25 mΩ** 2512 1 W, đi dây Kelvin. Ngưỡng: quá dòng xả OC1 4 A; OC2 16 A; ngắn mạch 32 A; quá dòng sạc 4 A (> ICH 1,54 A của CN3703 ✅). |
+| Rsense | **20 mΩ** 2512 1 W, đi dây Kelvin (bảng 6: 1–20 mΩ; bản đầu 25 mΩ nằm ngoài dải nên đã sửa). Ngưỡng: quá dòng xả OC1 5 A; OC2 20 A; ngắn mạch 40 A; quá dòng sạc 5 A (> ICH 1,54 A của CN3703 ✅). |
 | MOSFET | 2 × N-MOSFET mắc ngược (chung source) ở P−: ≥ 30 V, VGS ±20 V, Rds(on) cho ở VGS = 4,5 V vì DO chỉ cao bằng áp pin, thấp nhất khoảng 7,5 V ❓. |
 | CO / DO / VM | RCO 10 MΩ, RS 10 MΩ, RDO 2 kΩ, RVM 220 kΩ. R6, R7 (DOIN, COIN) 1 MΩ kéo lên VCC. |
 | Nhiệt độ | NTC 10 kΩ (103AT) + RTRH 7 kΩ → ngắt sạc 55 °C, ngắt xả 75 °C. Có thể dùng chung khối NTC với CN3703, nhưng là **hai thermistor riêng** ❓. |
@@ -138,7 +138,7 @@ Mạch đề xuất (kiểu "load sharing" phổ biến):
 |---|---|
 | Áp làm việc của từng IC | CH224Q (VBUS, VHV ≤ 28 V EPR; 20 V ✅) · TPS70933 (≤ 30 V ✅) · CN3703 (7,5–28 V ✅) · BM3451 (VCC 5–30 V, pin 7,5–12,9 V ✅) · LM2596 (≤ 40 V ✅). |
 | Phối hợp ngưỡng | CV của CN3703 12,6 V (4,20 V/cell) < quá nạp BM3451 4,30 V/cell ✅. Quá áp của CN3703 = 1,08 × 12,6 = 13,6 V, là lớp bảo vệ thứ hai ✅. Ngưỡng nhỏ giọt CN3703 8,4 V > ngắt xả BM3451 7,5 V ✅. |
-| Phối hợp dòng | ICH 1,54 A < quá dòng sạc BM3451 4 A ✅. Dòng xả lớn nhất khoảng 5 V × 3 A / 0,8 / 7,5 V ≈ 2,5 A < OC1 4 A ✅. |
+| Phối hợp dòng | ICH 1,54 A < quá dòng sạc BM3451 5 A ✅. Dòng xả lớn nhất khoảng 5 V × 3 A / 0,8 / 7,5 V ≈ 2,5 A < OC1 5 A ✅. |
 | Công suất đầu vào | Sạc 12,6 × 1,54 / 0,9 ≈ 21,6 W + tải 5 V / 2 A / 0,8 ≈ 12,5 W → **khoảng 34 W ở 20 V (1,7 A)**. Adapter PD **≥ 45 W** (20 V / 2,25 A) ✅. Nếu dùng adapter 30 W thì phải giảm ICH xuống khoảng 1 A (RCS 0,2 Ω). |
 | Mass | Toàn hệ thống dùng P−. Không nối B− ra ngoài khối BMS, kể cả qua cáp USB của ESP32 khi nạp code ⚠️. |
 | Rủi ro còn lại | ❓ Ngưỡng ngủ VSLP của CN3703 và mạch power path cần thử thực tế. ❓ Kiểm tra CH224Q thật sự đặt cố định 20 V khi bỏ SW1 (theo bảng chọn áp trên schematic). |
