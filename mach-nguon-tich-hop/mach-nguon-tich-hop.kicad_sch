@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "2169311a-0c12-4276-8a54-934c7ed8f8fb")
 	(paper "A2")
 	(title_block
@@ -21947,7 +21947,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 239.522 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -21980,7 +21980,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "0603WAF1002T5E"
 			(at 241.3 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -22002,7 +22002,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25804"
 			(at 241.3 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -22421,7 +22421,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 297.942 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -22454,7 +22454,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0603WAF1001T5E"
 			(at 299.72 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22476,7 +22476,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C21190"
 			(at 299.72 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23598,7 +23598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 112.7252 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -23923,7 +23923,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 79.7052 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -23956,7 +23956,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 78.74 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23978,7 +23978,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
+		(property "LCSC" "C1591"
 			(at 78.74 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -24679,7 +24679,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 337.82 196.088 90)
 			(hide yes)
 			(show_name no)
@@ -24712,7 +24712,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0603WAF1001T5E"
 			(at 337.82 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -24734,7 +24734,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C21190"
 			(at 337.82 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -25673,7 +25673,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 549.6052 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -26397,7 +26397,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 337.82 188.468 90)
 			(hide yes)
 			(show_name no)
@@ -26430,7 +26430,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0603WAF1001T5E"
 			(at 337.82 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -26452,7 +26452,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C21190"
 			(at 337.82 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -27300,7 +27300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 112.7252 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -28283,7 +28283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 79.502 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -29767,7 +29767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 559.7652 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30394,7 +30394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 89.8652 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -31046,7 +31046,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 337.82 203.708 90)
 			(hide yes)
 			(show_name no)
@@ -31079,7 +31079,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0603WAF1001T5E"
 			(at 337.82 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31101,7 +31101,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C21190"
 			(at 337.82 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -32258,7 +32258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 92.4052 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -32291,7 +32291,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 91.44 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -32313,7 +32313,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
+		(property "LCSC" "C1591"
 			(at 91.44 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -32561,7 +32561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 229.362 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -32594,7 +32594,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "0603WAF1002T5E"
 			(at 231.14 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -32616,7 +32616,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25804"
 			(at 231.14 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -32673,7 +32673,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 337.82 173.228 90)
 			(hide yes)
 			(show_name no)
@@ -32706,7 +32706,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0603WAF1001T5E"
 			(at 337.82 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -32728,7 +32728,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C21190"
 			(at 337.82 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -33454,7 +33454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 384.5052 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -33487,7 +33487,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 383.54 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -33509,7 +33509,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
+		(property "LCSC" "C1591"
 			(at 383.54 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -34062,7 +34062,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 209.042 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -35047,7 +35047,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 198.882 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -35080,7 +35080,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "0603WAF1002T5E"
 			(at 200.66 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -35102,7 +35102,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25804"
 			(at 200.66 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -35373,7 +35373,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 49.022 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -35756,7 +35756,7 @@
 				)
 			)
 		)
-		(property "Value" "25mR 1W"
+		(property "Value" "20mR 1W"
 			(at 375.92 375.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35799,7 +35799,7 @@
 				)
 			)
 		)
-		(property "Note" "Rsense: OC1 4A, short 32A, charge OC 4A; Kelvin"
+		(property "Note" "Rsense (BM3451 Table 6: 1-20 mR): OC1 5A, OC2 20A, short 40A, charge OC 5A; Kelvin"
 			(at 375.92 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -36092,7 +36092,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 219.202 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -36125,7 +36125,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "0603WAF1002T5E"
 			(at 220.98 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -36147,7 +36147,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25804"
 			(at 220.98 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -36862,7 +36862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 219.202 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -37216,7 +37216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 356.5652 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -37249,7 +37249,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -37271,7 +37271,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
+		(property "LCSC" "C1591"
 			(at 355.6 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -38575,7 +38575,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 337.82 180.848 90)
 			(hide yes)
 			(show_name no)
@@ -38608,7 +38608,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0603WAF1001T5E"
 			(at 337.82 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -38630,7 +38630,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C21190"
 			(at 337.82 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -39576,7 +39576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 450.5452 260.35 0)
 			(hide yes)
 			(show_name no)
