@@ -15715,6 +15715,122 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_1_1")
+			(embedded_fonts no)
+		)
 	)
 	(text "I2C Header"
 		(exclude_from_sim no)
@@ -15821,6 +15937,17 @@
 		)
 		(uuid "53b61b86-c7c7-471f-9619-2d06ff3c3e20")
 	)
+	(text "Design note:\nAdapter present: Vg(Q3) = +V_USB > VSYS -> Q3 off, LM2596 runs from the adapter, the charger can terminate.\nAdapter removed: R21 pulls the gate low -> Q3 on, LM2596 runs from P+."
+		(exclude_from_sim no)
+		(at 430 210 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "57017e37-3d58-4926-8224-2a11b4a29ce7")
+	)
 	(text "12V"
 		(exclude_from_sim no)
 		(at 304.8 186.69 0)
@@ -15877,6 +16004,29 @@
 		)
 		(uuid "7b882c8f-bae7-42e8-9e7d-cc3c49c7671d")
 	)
+	(text "Battery Charger 3S (CN3703, CC/CV 12.6V, ICH 1.54A)"
+		(exclude_from_sim no)
+		(at 430 40 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "80966731-2dbc-4609-9b88-82092b543fa2")
+	)
+	(text "Design note:\nSW1 must be set to 20V (CFG1=0, CFG2=1, CFG3=1): CN3703 needs VCC >= 15V to reach 12.6V, max 28V.\nEOC to GND: IEOC = 1.278*(14350+0)/(RCS*1e6) = 0.14A. Connect battery first, then the adapter."
+		(exclude_from_sim no)
+		(at 430 160 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8bee86be-84bb-4d70-b776-466a48ef636e")
+	)
 	(text "USB-C Connector"
 		(exclude_from_sim no)
 		(at 38.1 48.26 0)
@@ -15900,6 +16050,30 @@
 			(justify left)
 		)
 		(uuid "a039046a-32e7-4b4a-86cb-57f02594d644")
+	)
+	(text "Power Path (adapter -> D5, battery -> Q3)"
+		(exclude_from_sim no)
+		(at 430 176 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a580a3ae-6ed0-4a58-a2dd-c53fc25dac53")
+	)
+	(text "3S Battery Protection (BM3451, 3-cell: SET=VC1=VC2=B-, with balance)"
+		(exclude_from_sim no)
+		(at 30 300 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a8108d41-e118-404c-9e27-2de4b23607c4")
 	)
 	(text "IMPORTANT!\nThe maximum output current and voltage\ndepend on the power adapter, cable\nand selected voltage."
 		(exclude_from_sim no)
@@ -15936,6 +16110,17 @@
 		)
 		(uuid "ba2a15f0-6c99-4aed-869b-4c7347bee47b")
 	)
+	(text "Design note:\nSystem GND = P- (after Q7/Q8). B- exists only inside this block: never tie B- to GND elsewhere.\nBM3451 GND pin must never float: plug the B- wire first. Rsense R37 and VC3..VC5 are Kelvin-routed.\nThresholds (VJDC): OV 4.30V / 4.20V, UV 2.50V / 2.70V, balance 4.12V, OC1 4A (0.2s), short 32A (300us)."
+		(exclude_from_sim no)
+		(at 30 392 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c5a91f2f-0e61-4530-8607-8fad785e90a2")
+	)
 	(text "28V"
 		(exclude_from_sim no)
 		(at 304.8 171.45 0)
@@ -15946,6 +16131,18 @@
 			(justify left)
 		)
 		(uuid "d57be497-c3a6-442d-820b-632656618f22")
+	)
+	(text "5V Buck (LM2596S-5.0, 2A cont. / 3A peak)"
+		(exclude_from_sim no)
+		(at 430 232 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "df78fcf7-cd22-4411-a13b-b0688d1da53a")
 	)
 	(text "USB-C Advanced Power Supply (c) 2026 by FEDEVEL\nis licensed under Creative Commons\nAttribution-NonCommercial-ShareAlike 4.0 International\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/"
 		(exclude_from_sim no)
@@ -16065,12 +16262,36 @@
 		(uuid "3961d29f-81cd-41bb-9eb6-9e65657bf1df")
 	)
 	(no_connect
+		(at 175.26 334.01)
+		(uuid "72f6f521-863e-4880-a237-9e9fca4858fe")
+	)
+	(no_connect
+		(at 154.94 359.41)
+		(uuid "74a53d5e-623d-4c30-b409-0bbd4b3ed943")
+	)
+	(no_connect
+		(at 175.26 364.49)
+		(uuid "9df18210-a9a4-47fe-9767-d1676168e398")
+	)
+	(no_connect
 		(at 66.04 114.3)
 		(uuid "bdd9e666-5372-420d-bb89-b67867156a67")
 	)
 	(no_connect
+		(at 495.3 105.41)
+		(uuid "c98d448f-6e5b-41e7-95bb-a0e6ed112db6")
+	)
+	(no_connect
 		(at 66.04 116.84)
 		(uuid "caae4de7-0941-4772-860b-121751c564f0")
+	)
+	(no_connect
+		(at 154.94 367.03)
+		(uuid "d1189e9f-9671-4ae7-8054-ebc0d4abfd73")
+	)
+	(no_connect
+		(at 154.94 354.33)
+		(uuid "f09165d4-6809-44e6-a496-4002bbb18a3e")
 	)
 	(wire
 		(pts
@@ -16684,6 +16905,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 345.44) (xy 124.46 347.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2db38fcd-c09d-4ae1-a19c-3b75f81ea794")
+	)
+	(wire
+		(pts
 			(xy 568.96 259.08) (xy 566.42 259.08)
 		)
 		(stroke
@@ -17264,6 +17495,16 @@
 	)
 	(wire
 		(pts
+			(xy 523.24 193.04) (xy 523.24 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5efac3d7-7d2e-497b-90f0-7b7a8659d5c6")
+	)
+	(wire
+		(pts
 			(xy 349.25 185.42) (xy 358.14 185.42)
 		)
 		(stroke
@@ -17281,6 +17522,16 @@
 			(type default)
 		)
 		(uuid "62187f6b-a52b-499b-a4b6-14da025fe75c")
+	)
+	(wire
+		(pts
+			(xy 124.46 317.5) (xy 124.46 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62336870-99a1-43d5-8b42-cdfefe81b512")
 	)
 	(wire
 		(pts
@@ -19862,6 +20113,16 @@
 		)
 		(uuid "4ff0f94d-d438-4a4a-a2d7-f027c552639c")
 	)
+	(label "B-"
+		(at 124.46 347.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "52136912-fa7c-4958-a767-282faf3832f5")
+	)
 	(label "VSYS"
 		(at 449.58 250.19 180)
 		(effects
@@ -20101,6 +20362,16 @@
 			(justify right bottom)
 		)
 		(uuid "755865b1-39a3-4bc9-8b37-f2a2cbf01f1b")
+	)
+	(label "BMS_VCC"
+		(at 124.46 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "765efc94-18cc-41cd-a3a1-0e8717617aa1")
 	)
 	(label "CFG2_SCL"
 		(at 231.14 85.09 180)
@@ -20781,6 +21052,16 @@
 			(justify right bottom)
 		)
 		(uuid "de071ee9-e90f-4309-a982-4435d0b58d14")
+	)
+	(label "VSYS"
+		(at 523.24 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e22a5ead-93eb-46ec-b229-a71335f444be")
 	)
 	(label "CFG3_SDA"
 		(at 198.12 177.8 180)
@@ -28172,6 +28453,83 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 523.24 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70d80674-2839-4761-812a-425aba22c07a")
+		(property "Reference" "#FLG05"
+			(at 523.24 191.135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 523.24 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 523.24 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 523.24 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 523.24 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "daf9a773-f178-4088-bfcc-1dff6b8a93ff")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -37796,6 +38154,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 124.46 317.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3505955-284d-46dc-871e-7be494aabb33")
+		(property "Reference" "#FLG03"
+			(at 124.46 315.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 124.46 313.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 124.46 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f619d02-1ae7-4816-bf01-dc5d7a7a7dce")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mach-nguon-tich-hop:LED")
 		(at 299.72 81.28 90)
 		(unit 1)
@@ -37990,6 +38425,83 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "#PWR13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 124.46 345.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7caafb4-8890-48e8-805f-f6d65172ac6b")
+		(property "Reference" "#FLG04"
+			(at 124.46 343.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 124.46 341.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 124.46 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3971d87c-eba4-43ef-831e-40fc26c8b650")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
