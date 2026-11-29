@@ -16715,16 +16715,6 @@
 	)
 	(wire
 		(pts
-			(xy 441.96 135.89) (xy 441.96 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23072514-18ef-40ce-882c-c527c469282b")
-	)
-	(wire
-		(pts
 			(xy 40.64 184.15) (xy 40.64 186.69)
 		)
 		(stroke
@@ -16802,16 +16792,6 @@
 			(type default)
 		)
 		(uuid "294008f6-1c50-4754-8a24-312698313475")
-	)
-	(wire
-		(pts
-			(xy 518.16 133.35) (xy 518.16 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "294327cf-068c-4d7d-9ef0-9a592a9d61b6")
 	)
 	(wire
 		(pts
@@ -17305,7 +17285,7 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 135.89) (xy 556.26 138.43)
+			(xy 556.26 135.89) (xy 556.26 143.51)
 		)
 		(stroke
 			(width 0)
@@ -17362,6 +17342,16 @@
 			(type default)
 		)
 		(uuid "4fc3b622-c07d-4bab-95fe-8bb6f8de6f84")
+	)
+	(wire
+		(pts
+			(xy 485.14 71.12) (xy 492.76 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "501a34dc-e723-4d7b-bec5-e500338d65d5")
 	)
 	(wire
 		(pts
@@ -17435,7 +17425,7 @@
 	)
 	(wire
 		(pts
-			(xy 541.02 135.89) (xy 541.02 138.43)
+			(xy 541.02 135.89) (xy 541.02 143.51)
 		)
 		(stroke
 			(width 0)
@@ -17542,16 +17532,6 @@
 			(type default)
 		)
 		(uuid "623e3eb8-a32f-4dbf-a96e-2448900e3333")
-	)
-	(wire
-		(pts
-			(xy 518.16 140.97) (xy 518.16 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62c06abd-82d6-4742-a504-69a85693a7dd")
 	)
 	(wire
 		(pts
@@ -17975,6 +17955,16 @@
 	)
 	(wire
 		(pts
+			(xy 485.14 66.04) (xy 485.14 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed6483e-94f2-4153-a0f8-8e0c37b548ce")
+	)
+	(wire
+		(pts
 			(xy 177.8 96.52) (xy 180.34 96.52)
 		)
 		(stroke
@@ -18052,16 +18042,6 @@
 			(type default)
 		)
 		(uuid "85367deb-2161-4add-bbbf-67f07f780ed3")
-	)
-	(wire
-		(pts
-			(xy 505.46 275.59) (xy 505.46 278.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "857f7c42-c56b-4d26-9abc-6f93d721eebd")
 	)
 	(wire
 		(pts
@@ -18432,16 +18412,6 @@
 			(type default)
 		)
 		(uuid "a60ae847-53ef-4152-aedb-a0d028717bbc")
-	)
-	(wire
-		(pts
-			(xy 541.02 143.51) (xy 541.02 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a75afed8-5cf3-47c5-886a-5abe12b0cb9f")
 	)
 	(wire
 		(pts
@@ -18825,6 +18795,16 @@
 	)
 	(wire
 		(pts
+			(xy 441.96 135.89) (xy 441.96 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc57c71-5b08-46ae-9654-351dc540382b")
+	)
+	(wire
+		(pts
 			(xy 88.9 341.63) (xy 88.9 339.09)
 		)
 		(stroke
@@ -18912,16 +18892,6 @@
 			(type default)
 		)
 		(uuid "c76f1706-5c6e-4a6d-85cd-96c44df51196")
-	)
-	(wire
-		(pts
-			(xy 505.46 267.97) (xy 505.46 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7b00069-97a4-4849-b11f-074e0542eb2b")
 	)
 	(wire
 		(pts
@@ -19235,16 +19205,6 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 66.04) (xy 485.14 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec9aad14-807e-4065-92f7-394a62e632b2")
-	)
-	(wire
-		(pts
 			(xy 175.26 356.87) (xy 177.8 356.87)
 		)
 		(stroke
@@ -19435,16 +19395,6 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 143.51) (xy 556.26 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcb737c5-0c1c-4b4c-b7b1-8aa550774f1c")
-	)
-	(wire
-		(pts
 			(xy 88.9 313.69) (xy 88.9 311.15)
 		)
 		(stroke
@@ -19472,16 +19422,6 @@
 			(type default)
 		)
 		(uuid "fe8264e8-b5f5-4e6d-bb77-9e3dfadfff89")
-	)
-	(wire
-		(pts
-			(xy 441.96 143.51) (xy 441.96 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffb93217-00f7-4e2f-ac96-2e274b15005b")
 	)
 	(label "PG"
 		(at 289.56 97.79 180)
@@ -19563,16 +19503,6 @@
 		)
 		(uuid "0e42010e-8260-4e4e-8202-d845e7fcc0ff")
 	)
-	(label "CHG_SW"
-		(at 518.16 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "11220e5c-ce7d-44ea-afef-3afcf9157136")
-	)
 	(label "USB_P"
 		(at 93.98 115.57 180)
 		(effects
@@ -19583,23 +19513,13 @@
 		)
 		(uuid "122c3813-0ca2-4ce0-a935-e620853e0408")
 	)
-	(label "CHG_LEDG"
-		(at 556.26 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12488f25-988b-4042-92cf-02e9511f2223")
-	)
 	(label "BMS_DO"
-		(at 177.8 361.95 180)
+		(at 177.8 361.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "12707fbf-a07f-479f-99b3-9d33052f1749")
 	)
@@ -19614,12 +19534,12 @@
 		(uuid "12c97d1e-96be-4188-a337-4193bda464c1")
 	)
 	(label "CHG_COM2"
-		(at 497.84 100.33 180)
+		(at 497.84 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "1484565f-45e6-45b4-8eb0-9873b30bfcb6")
 	)
@@ -19642,16 +19562,6 @@
 			(justify right bottom)
 		)
 		(uuid "1716a021-b460-4648-a941-7105cfdd1575")
-	)
-	(label "CHG_COM2R"
-		(at 441.96 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "18fd711d-95c6-48b1-aefd-079d824eff58")
 	)
 	(label "BMS_VC3"
 		(at 101.6 351.79 180)
@@ -19773,16 +19683,6 @@
 		)
 		(uuid "245a303c-eb41-4f51-834c-f875d8cbdb55")
 	)
-	(label "CHG_LEDR"
-		(at 541.02 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2465cff5-f2da-4a73-9856-b1bb350cff49")
-	)
 	(label "CFG1"
 		(at 220.98 85.09 180)
 		(effects
@@ -19854,12 +19754,12 @@
 		(uuid "31b7e910-ff8c-4724-847a-53cfcab7de39")
 	)
 	(label "BMS_TOVD"
-		(at 177.8 344.17 180)
+		(at 177.8 344.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "31dd52d1-558b-463b-a533-97ce3413695e")
 	)
@@ -19994,12 +19894,12 @@
 		(uuid "411e8c2f-f2e3-4f88-a7eb-8c9de43b0cf2")
 	)
 	(label "BMS_CO"
-		(at 177.8 359.41 180)
+		(at 177.8 359.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "41c10a25-63d7-4462-ba73-7d131f758f3c")
 	)
@@ -20064,12 +19964,12 @@
 		(uuid "495db3bc-1f90-4b1c-8cd3-c218cbba35f3")
 	)
 	(label "BMS_TOC2"
-		(at 177.8 349.25 180)
+		(at 177.8 349.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "4b64cb67-acdb-4721-a2ec-f46573737077")
 	)
@@ -20092,16 +19992,6 @@
 			(justify right bottom)
 		)
 		(uuid "4bb9d393-2b5f-45a7-81b3-fa044c79e6d7")
-	)
-	(label "CHG_LEDR"
-		(at 541.02 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4bc35174-17ac-4266-aa1b-2d6bc970d08e")
 	)
 	(label "CFG3_SDA"
 		(at 355.6 208.28 180)
@@ -20143,16 +20033,6 @@
 		)
 		(uuid "523a0d72-088d-47de-873b-fa11ef467b49")
 	)
-	(label "BUCK_SW"
-		(at 505.46 278.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "54311477-34e0-4620-a7ff-b33f25cf20c7")
-	)
 	(label "BMS_BD4"
 		(at 330.2 304.8 180)
 		(effects
@@ -20184,22 +20064,22 @@
 		(uuid "5a35bea0-ea3e-4cfe-8a17-76cb6991b5e4")
 	)
 	(label "BMS_TRH"
-		(at 177.8 354.33 180)
+		(at 177.8 354.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "5b15607a-f661-4a98-a64b-b9b467f9da16")
 	)
 	(label "BMS_TOV"
-		(at 177.8 341.63 180)
+		(at 177.8 341.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "5bd8487f-2f6a-40ec-9ce9-25379dd7ac9f")
 	)
@@ -20254,12 +20134,12 @@
 		(uuid "62660238-9573-48a0-bf19-911d6fca72bc")
 	)
 	(label "BMS_VM"
-		(at 177.8 356.87 180)
+		(at 177.8 356.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "62f43c79-8992-4bad-974c-cb1241c81a81")
 	)
@@ -20524,12 +20404,12 @@
 		(uuid "84dd3119-7085-4213-be52-a5465d6cd541")
 	)
 	(label "BMS_TOC1"
-		(at 177.8 346.71 180)
+		(at 177.8 346.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "8511ad1d-1c20-4d82-a4ce-fc0f55b0dc41")
 	)
@@ -20554,12 +20434,12 @@
 		(uuid "8908caed-f33b-4837-bd6d-f79d397ee79d")
 	)
 	(label "CHG_COM3"
-		(at 497.84 102.87 180)
+		(at 497.84 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "8af8b6d6-baa0-45cb-a314-b7edd26a76c5")
 	)
@@ -20754,12 +20634,12 @@
 		(uuid "b2729b77-fa0c-49b7-8825-c907d6616500")
 	)
 	(label "BMS_N"
-		(at 177.8 367.03 180)
+		(at 177.8 367.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b3a1753e-4d45-4736-9a68-8d910f4347ad")
 	)
@@ -20774,12 +20654,12 @@
 		(uuid "b3c42853-50ae-4982-8076-e82b68e7a0b4")
 	)
 	(label "P+"
-		(at 497.84 95.25 180)
+		(at 497.84 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b46c23cc-e780-4732-b79d-26b5394964d8")
 	)
@@ -20874,12 +20754,12 @@
 		(uuid "c0f7c436-f28b-4f84-a4ac-4a6aec48accc")
 	)
 	(label "BMS_NTC"
-		(at 177.8 351.79 180)
+		(at 177.8 351.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "c1c46659-78ca-453c-bfb8-d3018ba541ee")
 	)
@@ -20913,16 +20793,6 @@
 		)
 		(uuid "c77f9d66-7072-4e63-9032-c739943b2aa3")
 	)
-	(label "CHG_LEDG"
-		(at 556.26 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "caa07a06-e584-4f31-b217-c3ba369742d2")
-	)
 	(label "CFG3_SDA"
 		(at 180.34 106.68 0)
 		(effects
@@ -20954,12 +20824,12 @@
 		(uuid "d120f7b2-f6f2-4508-9864-d8f99ed8465a")
 	)
 	(label "BUCK_SW"
-		(at 495.3 256.54 180)
+		(at 495.3 256.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d14fdb35-0f90-4e73-bedc-a00a4070982a")
 	)
@@ -20974,12 +20844,12 @@
 		(uuid "d3696a07-2983-43ea-af75-2a0605ac63ff")
 	)
 	(label "CHG_CSP"
-		(at 497.84 92.71 180)
+		(at 497.84 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d4c0a876-27c6-4aa8-9bfb-d30ba44532ed")
 	)
@@ -21004,12 +20874,12 @@
 		(uuid "d5835ca1-736e-4989-bd81-6f4c2b52cac3")
 	)
 	(label "BMS_DOIN"
-		(at 177.8 336.55 180)
+		(at 177.8 336.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d8240249-afe3-402e-8fba-9730f5e2407d")
 	)
@@ -21194,12 +21064,12 @@
 		(uuid "f324d2fd-a3b9-4ed3-8b17-2d53aeea60f7")
 	)
 	(label "BMS_COIN"
-		(at 177.8 339.09 180)
+		(at 177.8 339.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "f365b2b7-4834-400d-9aef-51354818d98c")
 	)
@@ -21223,23 +21093,13 @@
 		)
 		(uuid "fa500363-1111-472a-9552-80e486263d2e")
 	)
-	(label "CHG_COM2R"
-		(at 441.96 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fb70ed38-2dbb-429b-8d1a-3c9d12cc04eb")
-	)
 	(label "CHG_COM1"
-		(at 497.84 97.79 180)
+		(at 497.84 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "fcc0a312-02b6-4ea9-9a4b-ba6b1b662c50")
 	)
@@ -27237,7 +27097,7 @@
 	)
 	(symbol
 		(lib_id "mach-nguon-tich-hop:SS34")
-		(at 518.16 137.16 90)
+		(at 518.16 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28700,6 +28560,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+V_USB")
+		(at 492.76 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71bbe224-1700-4143-b820-a3e3838c81aa")
+		(property "Reference" "#PWR201"
+			(at 492.76 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+V_USB"
+			(at 492.76 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 492.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 492.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 492.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7de96b0-1c7b-4c73-94f2-f324046208b9")
+		)
+		(instances
+			(project "mach-nguon-tich-hop"
+				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
+					(reference "#PWR201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 317.5 383.54 0)
 		(unit 1)
@@ -29962,85 +29899,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 518.16 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "87ad64c6-58b3-4c64-aace-df8cd4c15616")
-		(property "Reference" "#PWR120"
-			(at 518.16 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 518.16 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 518.16 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 518.16 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 518.16 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06b731a7-308e-4655-9a7f-4c7ca4418f3b")
-		)
-		(instances
-			(project "mach-nguon-tich-hop"
-				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
-					(reference "#PWR120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mach-nguon-tich-hop:D_Schottky")
-		(at 505.46 271.78 90)
+		(at 505.46 271.78 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31460,83 +31320,6 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "#PWR20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+V_USB")
-		(at 485.14 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e4afeef-410f-4ea8-af48-018db6c120b8")
-		(property "Reference" "#PWR117"
-			(at 485.14 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+V_USB"
-			(at 485.14 65.024 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 485.14 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 485.14 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 485.14 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c9e2018-c10c-467d-a849-09c95c07f635")
-		)
-		(instances
-			(project "mach-nguon-tich-hop"
-				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
-					(reference "#PWR117")
 					(unit 1)
 				)
 			)
@@ -35252,83 +35035,6 @@
 			(project "mach-nguon-tich-hop"
 				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 505.46 265.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cec73a5b-ac1f-4642-8ff7-06e28a3f98d9")
-		(property "Reference" "#PWR132"
-			(at 505.46 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 505.46 269.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 505.46 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 505.46 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 505.46 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3feffaa9-45fb-4c88-ba80-0a6b9b9017a3")
-		)
-		(instances
-			(project "mach-nguon-tich-hop"
-				(path "/2169311a-0c12-4276-8a54-934c7ed8f8fb"
-					(reference "#PWR132")
 					(unit 1)
 				)
 			)
