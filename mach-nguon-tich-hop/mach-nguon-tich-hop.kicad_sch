@@ -19081,17 +19081,6 @@
 		)
 		(uuid "422a0f93-38a9-4494-b27c-e538abcc8a9d")
 	)
-	(text "Post LC filter (outside the FB loop): fc = 1/(2*pi*sqrt(2.2uH * ~110uF)) ~ 10 kHz -> about -47 dB at 150 kHz. Z0 ~ 0.14R; polymer ESR damps the peak.\nUSB-C 5V source: Rp 22k on CC1/CC2 = 1.5A advertisement. VBUS is always on: connect only to a sink (the sensor board)."
-		(exclude_from_sim no)
-		(at 430 323 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a3ed277-eaeb-4ef7-8a90-78ae52df482e")
-	)
 	(text "Cell balancing (bleed ~41 mA/cell)"
 		(exclude_from_sim no)
 		(at 259 303 0)
@@ -19424,6 +19413,17 @@
 			(justify left)
 		)
 		(uuid "c5abfdf3-c987-48ee-a0d5-aea8cb4f7594")
+	)
+	(text "Post LC filter (outside the FB loop): L3 2.2uH (Isat >= 3.5A, DCR < 25mR), C30 polymer. fc ~ 10 kHz -> about -47 dB at 150 kHz; polymer ESR damps the peak.\nUSB-C 5V source: Rp 22k on CC1/CC2 = 1.5A advertisement. VBUS is always on: connect only to a sink (the sensor board)."
+		(exclude_from_sim no)
+		(at 430 327 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d413e9fe-2b13-4a12-9063-f64275b7f384")
 	)
 	(text "28V"
 		(exclude_from_sim no)
@@ -23222,12 +23222,12 @@
 		(uuid "2126a7fa-3b52-4541-bb95-e7ccf1cd2573")
 	)
 	(label "+5V_OUT"
-		(at 566.42 292.1 180)
+		(at 566.42 292.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "213b4d26-f810-4c7a-9dbf-28fb0f6a6c98")
 	)
@@ -23822,12 +23822,12 @@
 		(uuid "6863cf29-6e6a-4326-9b39-119c5cc171a5")
 	)
 	(label "CC1_OUT"
-		(at 566.42 304.8 180)
+		(at 566.42 304.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6b96b569-85f0-4387-88c3-446b65aa770f")
 	)
@@ -24240,16 +24240,6 @@
 			(justify right bottom)
 		)
 		(uuid "a1c78522-4b7a-40ae-9f9f-d88a272ce7f1")
-	)
-	(label "+5V_OUT"
-		(at 566.42 292.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a1fc2825-2e89-402d-9378-189a0f3175ff")
 	)
 	(label "USB_P"
 		(at 68.58 104.14 0)
@@ -24822,12 +24812,12 @@
 		(uuid "fcd6a31d-ba53-4922-8986-b96e9000d306")
 	)
 	(label "CC2_OUT"
-		(at 566.42 307.34 180)
+		(at 566.42 307.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "fed53144-8a64-4114-8016-89eb09f6a05e")
 	)
@@ -28598,7 +28588,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF 10V polymer"
+		(property "Value" "100uF 10V"
 			(at 467.995 304.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28919,7 +28909,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uH 3.5A DCR<25mR"
+		(property "Value" "2.2uH"
 			(at 452.12 297.815 90)
 			(show_name no)
 			(do_not_autoplace no)
