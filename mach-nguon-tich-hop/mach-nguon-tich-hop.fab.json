@@ -1,8 +1,18 @@
 {
   "kind": "pcb",
-  "name": "USB-C Advanced Power Supply",
+  "name": "USB-C Power Supply + 3S Charger",
   "source": "mach-nguon-tich-hop.kicad_pcb",
   "qty": 5,
-  "options": {"layers": 4, "thickness_mm": 1.6, "color": "green", "finish": "hasl", "copper_oz": 1},
-  "features": {"width_mm": 45.72, "height_mm": 33.02, "min_drill_mm": 0.6}
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "hasl",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 100.0,
+    "height_mm": 64.0,
+    "min_drill_mm": 0.6
+  }
 }
