@@ -7,6 +7,7 @@
 > - [DS:BM3451] BYD WI-D06-J-0036 Rev.A/1
 > - [DS:LM2596] TI SNVS124G (03/2023)
 > - [DS:TPS709] TI SBVS186H
+> - [DS:CH224] WCH CH224 V2.0 (tiếng Trung)
 > - Mạch gốc "USB-C Advanced Power Supply" V1.0 (FEDEVEL, CC BY-NC-SA 4.0)
 >
 > Quy ước: điện áp so với GND hệ thống (= P−) trừ khi ghi khác. Số thập phân dùng dấu phẩy.
@@ -97,6 +98,19 @@ Giữ nguyên mạch gốc của FEDEVEL; chỉ đổi footprint điện trở/t
   | **0** | **1** | **1** | **20 V ← dùng cho bản này** |
   | 0 | 1 | 0 | 28 V (EPR) – **không dùng**: vượt dải 28 V của CN3703 khi có sai số |
 
+- **Đối chiếu [DS:CH224] V2.0 (WCH, `PCB/CH224_datasheet_V2.0_CN.pdf`), bảng 5-2 "I/O 电平配置":** CFG1 = 0, CFG2 = 1, CFG3 = 1 → **20 V** ✅, đúng với bảng trên schematic.
+  - Mức "0" = **nối thẳng GND**, đúng như DIP SW1 làm. Mức "1": CFG2/CFG3 có sẵn điện trở kéo lên bên trong (7–15 kΩ) và chịu được 3,3 V hoặc 5 V. CFG1 kéo lên bằng R4 10 kΩ lên +3V3.
+  - **Giới hạn tuyệt đối:**
+
+    | Chân | Tối đa | Trong mạch này |
+    |---|---|---|
+    | CFG1, DP, DM | **3,8 V** | +3V3 ✅ (không được kéo CFG1 lên VBUS bằng điện trở nhỏ) |
+    | CFG2, CFG3 | 6,5 V | 3,3 V ✅ |
+    | VHV, VBUS, CC, PG | 32 V | 20 V ✅ |
+    | Dải làm việc VHV | 3,3–30 V | 20 V ✅ |
+
+  - **Thứ tự khởi động:** CFG1 bị SW1 kéo thẳng xuống GND, còn CFG2/CFG3 có kéo lên nội. Vì vậy mức 20 V được đọc đúng ngay cả khi +3V3 lên chậm hơn VBUS 5 V lúc cắm.
+  - VHV có tụ 1 µF (C3) và VBUS nối chung với VHV, đúng yêu cầu của datasheet.
 - **D+/D−** của cả hai hướng cắm được nối chung vào DP/DM của CH224Q (dùng cho các giao thức sạc nhanh cũ). D1, D2 (GG0402052R542P) chống ESD cho hai đường này.
 - **PG** là ngõ open-drain, tích cực mức thấp; R2 10 kΩ kéo lên +3V3. Khi đã đạt mức áp xin, PG = 0. Khi chưa đạt hoặc lỗi, PG = 1.
 
@@ -115,7 +129,17 @@ Giữ nguyên mạch gốc của FEDEVEL; chỉ đổi footprint điện trở/t
 - Tụ: C6 1 µF ở đầu vào; C7–C9 tổng 3 µF ở đầu ra (datasheet yêu cầu ≥ 2,2 µF gốm).
 - Nhiệt: P = (20 − 3,3) × 5 mA ≈ **0,084 W** → ΔT = 0,084 × 212 °C/W (SOT-23-5) ≈ **+18 °C**.
 
-### 3.5 Bảng nối chân
+### 3.5 Chế độ I2C (J3) – vì sao không cần
+- [DS:CH224] mục 5.2.3: **I2C chỉ tự bật khi CH224Q dùng cấu hình bằng một điện trở** (CFG1 nối GND qua Rset: 6,8 k = 9 V, 24 k = 12 V, 56 k = 15 V, **120 k = 20 V**, 210 k = 28 V). Khi đó CFG2/CFG3 thành SCL/SDA, địa chỉ 7 bit 0x22 hoặc 0x23.
+- Mạch này dùng **cấu hình theo mức I/O** (SW1), nên I2C không hoạt động. J3 để trống không ảnh hưởng gì.
+- **Muốn dùng I2C** (cho vi điều khiển đọc trạng thái, đọc dòng tối đa của adapter ở thanh ghi 0x50, xin PPS/AVS):
+  - Bỏ R4 10 kΩ, vì nó kéo lên song song với Rset và làm sai giá trị đọc.
+  - Lắp Rset trên CFG1 ở vị trí R7, giá trị **120 kΩ** cho 20 V (R7 hiện ghi 6,8 kΩ = 9 V, không lắp).
+  - Gạt **cả 3 công tắc SW1 về OFF**.
+  - Hàn J3. Khi đó các LED báo áp (MC14051) không còn đúng.
+- R8 1 kΩ (CC2 → GND, không lắp) chỉ dùng cho tính năng giả lập eMarker khi xin > 20 V hoặc > 60 W bằng đầu Type-C đực. Ở 20 V / ≈ 35 W không cần R8.
+
+### 3.6 Bảng nối chân
 | U1 CH224Q | Net | | U2 TPS70933 | Net |
 |---|---|---|---|---|
 | 1 VHV | +V_USB (C3 1 µF) | | 1 IN | +V_USB |
@@ -506,6 +530,6 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 4. **NTC RT1/RT2 đang đặt trên board** → đo nhiệt độ board. Muốn bảo vệ nhiệt cho pin thì đưa NTC ra khối pin bằng dây.
 5. **C13/C14 (10 µF / 25 V cỡ 0603)** chỉ còn khoảng 3–4 µF mỗi tụ ở 12,6 V. Nên dùng 1206 nếu có thể.
 6. **Tụ cell và CVCC của BM3451:** datasheet ghi "chịu > 50 V". Bản thiết kế dùng 50 V (pin chỉ 12,6 V). Muốn đúng nguyên văn thì dùng 100 V.
-7. ❓ **Datasheet CH224Q không có trong `PCB/`.** Phần CH224Q dựa vào bảng chọn áp của mạch gốc FEDEVEL.
+7. ✅ Đã đối chiếu CH224Q với [DS:CH224] V2.0 (mục 3.1, 3.5). ❓ Datasheet không ghi CH224Q làm gì khi adapter không có mức 20 V. Dự kiến: không đạt áp nên PG = 1, LED lỗi sáng; cần thử thực tế với adapter chỉ có 5/9/15 V.
 8. ❓ **Chiều cao trụ đồng khi xếp chồng** phụ thuộc chiều cao thật của J2/J6.
 9. **Việc tiếp theo:** đặt net class cho các net dòng lớn (mục 10.4), đi dây, đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.

@@ -82,5 +82,5 @@ Schematic và PCB đã đồng bộ chưa? Schematic đã đúng thông số ch�
 6. **F1 phải chịu ≥ 24 V.** BOM chưa có MPN cho F1.
 
 ## Cần kiểm tra thêm
-- ❓ Datasheet CH224Q không có trong thư mục `PCB/`, nên phần CH224Q chưa đối chiếu ngoài bảng chọn áp của FEDEVEL.
+- ✅ CH224Q đã đối chiếu với datasheet WCH V2.0 (`PCB/CH224_datasheet_V2.0_CN.pdf`): CFG1/2/3 = 0/1/1 → 20 V; CFG1 chịu tối đa 3,8 V (dùng +3V3 ✅); I2C chỉ hoạt động ở chế độ cấu hình bằng một điện trở. ❓ Hành vi khi adapter không có 20 V chưa được datasheet nêu.
 - ❓ Datasheet BM3451 ghi tụ cell/CVCC "chịu > 50 V". Bản thiết kế dùng 50 V (pin chỉ 12,6 V). Nếu cần đúng chữ thì dùng tụ 100 V.
