@@ -8,3 +8,4 @@
 | [kiem-tra-schematic-sac-pin.md](kiem-tra-schematic-sac-pin.md) | Rà soát thông số schematic so với datasheet (CN3703, BM3451, LM2596, TPS709, USB-C) | — |
 | [../DESIGN.md](../DESIGN.md) | Tài liệu thiết kế tổng hợp: nguyên lý, cách nối, tính toán, PCB, thử nghiệm | — |
 | [linh-kien-giap-ranh-vung-dong.md](linh-kien-giap-ranh-vung-dong.md) | Linh kiện nằm giáp ranh vùng đồng In2: khi nào vô hại, khi nào phải đổi ranh | — |
+| [di-day-vong-dong-xung.md](di-day-vong-dong-xung.md) | Đi dây vòng dòng xung buck (CN3703, LM2596) và đường dòng lớn BMS: thứ tự, độ rộng, đi dưới thân TO-263 | — |
