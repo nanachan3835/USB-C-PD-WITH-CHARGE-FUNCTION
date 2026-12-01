@@ -82,10 +82,19 @@
 (rule "Neck-down at component pads"
 	(condition "A.Type == 'Track' && (A.NetClass == 'PWR_VBUS' || A.NetClass == 'PWR_BATT' || A.NetClass == 'PWR_5V' || A.NetClass == 'PWR_VSYS' || A.NetClass == 'PWR_SW' || A.NetClass == 'PWR_GND' || A.NetClass == 'PWR_3V3') && A.intersectsCourtyard('*')")
 	(constraint track_width (min 0.25mm)))
-# --- Ngoai le: day do Kelvin (CN3703 CSP/BAT tai R15; BM3451 VIN tai R37) ---
+# --- Ngoai le: day do Kelvin cua CN3703 (CSP/BAT tai R15) ---
 (rule "Kelvin sense traces"
-	(condition "A.Type == 'Track' && (A.NetName == '/CHG_CSP' || A.NetName == '/P+' || A.NetName == '/BMS_N' || A.NetName == '/B-') && (A.enclosedByArea('KELVIN_CHG') || A.enclosedByArea('KELVIN_BMS'))")
+	(condition "A.Type == 'Track' && (A.NetName == '/CHG_CSP' || A.NetName == '/P+') && A.enclosedByArea('KELVIN_CHG')")
 	(constraint track_width (min 0.2mm)))
+# --- Giai doan 1+2: B-/BMS_N/BAT+ chi la tham chieu/do trong khoi BMS (dong < 50 mA; BAT+ khong con vung In2) ---
+# Vung BMS_REF chua phan dai dong J6.2 -> R37 -> Q7 -> Q8 (y 48,6-53,6), tru 2 khe nho tai R37.1/R37.2 cho day Kelvin
+(rule "BMS reference and sense traces"
+	(condition "A.Type == 'Track' && (A.NetName == '/B-' || A.NetName == '/BMS_N' || A.NetName == '/BAT+') && A.enclosedByArea('BMS_REF')")
+	(constraint track_width (min 0.3mm) (opt 0.3mm)))
+# --- Giai doan 1: nhanh +V_USB nho (LED R18/R19, R20 cong Q3, VCC U4.15; tong < 20 mA) ---
+(rule "VUSB small taps"
+	(condition "A.Type == 'Track' && A.NetName == '+V_USB' && (A.enclosedByArea('VUSB_TAP_A') || A.enclosedByArea('VUSB_TAP_B'))")
+	(constraint track_width (min 0.3mm) (opt 0.3mm)))
 
 # --- Khoang cach ---
 (rule "Switch node away from sense lines"
