@@ -46,7 +46,7 @@ Mạch nhận nguồn từ adapter USB-C PD, xin mức **20 V**, rồi:
 | Đầu ra | 5 V qua USB-C (J4): 2 A liên tục, 3 A đỉnh, báo mức 1,5 A trên CC |
 | Gợn đầu ra | ≈ 50 mV trước tầng lọc → dưới 1 mV sau tầng lọc LC (ước tính) |
 | Đầu ra phụ | J2: VBUS thô (theo SW1, tối đa 28 V), giữ từ mạch gốc |
-| Board | 50,8 × 118 mm, 4 lớp, 1,6 mm; 4 lỗ M2.5 trùng board cảm biến + 2 lỗ phụ |
+| Board | 50,8 × 104 mm, 4 lớp, 1,6 mm; 4 lỗ M2.5 trùng board cảm biến + 2 lỗ phụ |
 
 ---
 
@@ -406,7 +406,7 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 ## 10. PCB: kích thước, xếp chồng, bố trí, ràng buộc
 
 ### 10.1 Kích thước và stackup
-- **50,8 × 118 mm**, bo góc R2,54 (chiều rộng bằng board AIR_QUALITY_SENSOR).
+- **50,8 × 104 mm** (rút từ 118 mm ngày 2026-12-01), bo góc R2,54 (chiều rộng bằng board AIR_QUALITY_SENSOR).
 - 4 lớp, stackup JLC04161H-7628, 1,6 mm:
 
   | Lớp | Vai trò | Chiều dày |
@@ -427,11 +427,13 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
   |---|---|---|---|---|
   | PWR_VUSB_20V | +V_USB | 20 V | Dải trên y 0–17,3, có khấc xuống y 25 (x 0,5–15,2) và y 18,6 (x 15,2–24) để phủ J1 VBUS, U2.1, C2, C3, C6; cột phải x 35,9–50,3 tới y 55,6; dải x 6–50,3 × y 55,6–68 | J2 chân 2 (xuyên lỗ); via ở J1, U1, U2, C2/C3/C6, C10/C11, Q2 |
   | PWR_3V3 | +3V3 | 3,3 V | x 0,5–35,6 × y 17,6–33,1, trừ khấc của +V_USB | Via ở U2 OUT, C7–C9, R1/R2/R4–R6, U3 |
-  | PWR_P+_BMS | P+ | 7,5–12,6 V | x 0,5–35,6 × y 33,4–55,3 | Via ở F1.2; nối sang PWR_P+_12V6 bằng cầu B.Cu 2,0 mm (Giai đoạn 4). BAT+ (J6.1 → F1.1, R22/R25, J5.4, R31) đi dây F.Cu |
-  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 20,3–50,3 × y 68,3–81,5 | Via ở R15, C13/C14, U4 BAT, Q3 drain |
-  | PWR_VSYS | VSYS | 7,5–19,6 V | x 0,5–27 × y 81,8–96, cộng lưỡi x 0,5–20 × y 68,3–81,8 | Via ở D5, Q3 source, C18, C19, U5 VIN |
-  | PWR_5V_BUCK | +5V | 5 V | x 27,3–50,3 × y 81,8–108,5 | Via ở L2, C20, C21, U5 FB (L3 chân 1 bằng dây) |
-  | PWR_5V_OUT | +5V_OUT | ≈ 4,95 V | x 0,5–27 × y 96,3–108,8 và cả dải cuối y 108,8–117,5 | Via ở L3, C30–C32, D7, R40/R41, J4 VBUS |
+  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 20,3–50,3 × y 68,3–77,3 | Via ở R15.2, C13/C14, U4.14, Q3 drain. F1.2 (khối BMS) nối bằng cầu lớp ngoài |
+  | PWR_VSYS | VSYS | 7,5–19,6 V | Lưỡi x 0,5–20 × y 68,3–77,6, cộng dải x 0,5–37 × y 77,6–90,3 | Via ở D5.1, Q3 source, C18, C19, U5 VIN |
+  | PWR_5V_OUT | +5V_OUT | ≈ 4,95 V | x 0,5–50,3 × y 90,6–103,5 | Via ở L3.2, C30–C32, D7, R40/R41, J4 VBUS |
+
+  - **Đã bỏ (2026-12-01):** vùng P+ dưới khối BMS (chỉ phục vụ F1.2) và vùng +5V sau buck (chỉ phục vụ 3 pad nằm sát nhau). Phần In2 ở hai chỗ đó **để trống**, không đổ GND.
+  - P+ (F1.2 → vùng P+, khoảng 25 mm) và +5V (L2.2 → L3.1, C20, C21; U5 FB) đi dây ở F.Cu/B.Cu.
+  - Quét lại sau khi xếp lại linh kiện: chỉ còn 3 pad nguồn nằm trên vùng khác net, đều là nhánh dòng nhỏ: F1.2 (cầu P+), U4.15 (VUSB_TAP_A), R20.1 (VUSB_TAP_B).
 
 - **Thiết lập vùng:** khe cách giữa các vùng ≥ 0,3 mm; vùng cách pad 0,3 mm; độ dày nhỏ nhất 0,25 mm; thermal relief khe 0,3 mm, nhánh 0,5 mm. Pad GND (lỗ bắt vít, chân vỏ J1/J4, J2 chân 1, J6 chân 2) được khoét cách ly.
 - **B−** (dòng tới 5 A, J6 → R37 → Q7) không nằm trên In2. B− sẽ đổ đồng ở F.Cu/B.Cu trong khối BMS.
@@ -439,8 +441,8 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
   - Tín hiệu nhanh (nút SW, CSP/BAT, CC, D+/D−) đi trên **F.Cu**, tham chiếu In1 GND liền khối.
   - Tránh đi tín hiệu ở **B.Cu** cắt ngang khe chia của In2.
   - Mỗi đường nguồn xuống In2 dùng ≥ 2 via (0,6/0,3 mm, chịu ≈ 1 A mỗi via), đặt sát pad tụ hoặc chân IC.
-- **Giai đoạn 2 (2026-12-01):** vùng BAT+ đổi thành P+; thêm lưỡi VSYS; thêm khấc +V_USB. Số pad nguồn nằm trên vùng khác net giảm từ 20 xuống 7, cả 7 đều là nhánh nhỏ đã có cách xử lý: R18, R19, R20, D5.2, U4.15 (vùng VUSB_TAP); L3.1, U5.4 (dây B.Cu). Bản cũ: `backup/*.before-g2.bak`.
-- **Trạng thái hiện tại:** vùng đã đổ; sáu vùng +3V3, P+ (BMS), P+ (sạc), VSYS, +5V, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
+- **Giai đoạn 2 (2026-12-01, đã thay bằng bảng trên):** vùng BAT+ đổi thành P+; thêm lưỡi VSYS; thêm khấc +V_USB. Số pad nguồn nằm trên vùng khác net giảm từ 20 xuống 7, cả 7 đều là nhánh nhỏ đã có cách xử lý: R18, R19, R20, D5.2, U4.15 (vùng VUSB_TAP); L3.1, U5.4 (dây B.Cu). Bản cũ: `backup/*.before-g2.bak`.
+- **Trạng thái hiện tại:** vùng đã đổ; bốn vùng +3V3, P+, VSYS, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
 
 ### 10.2 Lỗ bắt vít và xếp chồng
 | Lỗ | Tọa độ tâm (mm, từ góc trên-trái) | Ghi chú |
@@ -449,7 +451,7 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 | MH2 | (46,464; 4,336) | Trùng H2 |
 | MH3 | (4,336; 40,640) | Trùng H3 |
 | MH4 | (46,464; 40,640) | Trùng H4 |
-| MH5 / MH6 | (4,336; 113,664) / (46,464; 113,664) | Đỡ đầu còn lại |
+| MH5 / MH6 | (4,336; 99,664) / (46,464; 99,664) | Đỡ đầu còn lại; luôn cách mép dưới 4,336 mm |
 
 - Footprint `MountingHole_2.7mm_M2.5_DIN965_Pad` (khoan 2,7 mm, pad 4,7 mm, nối GND), giống board cảm biến. Khoảng cách lỗ **42,128 × 36,304 mm**.
 - Board cảm biến chồng lên đoạn 0–45 mm. Phía dưới có J2, J6 (cầu đấu) và SW1 → dùng **trụ đồng M2.5 cao khoảng 15 mm** ❓ (kiểm chiều cao thực của cầu đấu). Gạt SW1 về 20 V trước khi lắp board cảm biến.
@@ -459,8 +461,8 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 |---|---|
 | 0–33 | Vùng 1 – mạch USB-C PD gốc, theo tọa độ pick-and-place FEDEVEL. J1 ở mép trái, J2 ở mép phải. |
 | 33–56 | Vùng 4 – BMS: U6 ở giữa; tụ trễ/NTC bên trái; lọc RC cell bên phải; nhánh cân bằng; R37 → Q7 → Q8; J6/J5 ở mép trái. |
-| 56–82 | Vùng 2 – sạc: C10/C11 → Q2 → D3/D4 → L1 → R15 (sát U4, đo Kelvin) → C13/C14; LED trạng thái; power path D5/Q3. |
-| 82–118 | Vùng 3 – LM2596: C18 sát VIN, D6 ngay dưới OUT, L2, C20; lọc LC L3/C30–C32; J4 USB-C ở mép dưới; MH5/MH6. |
+| 56–77,5 | Vùng 2 – sạc: C10/C11 → Q2 → D3/D4 → L1 → R15 (sát U4, đo Kelvin) → C13/C14 (hai bên R15). Hàng LED, R16 và D5 (đặt dọc) nằm trên dải +V_USB y 65–68,7. Power path Q3, R20/R21 bên trái. |
+| 77,5–104 | Vùng 3 – LM2596: hàng trên C18, C19, U5, C20, C21; hàng dưới D6, L2, **L3 sát L2.2** (bên phải). J4 USB-C ở mép dưới **phía trái** (tâm x 13,5), C30–C32, D7, R40/R41 ngay trên J4; MH5/MH6. |
 
 **Nguyên tắc layout áp dụng:**
 - **[DS:CN3703]:**

@@ -1,5 +1,5 @@
 # Đánh giá lại cách chia vùng đồng lớp nguồn In2
-> Cập nhật: 2026-12-01 · Nguồn: session chat (đo trên board sau Giai đoạn 3) · Liên quan SPEC: — · PLAN: —
+> Cập nhật: 2026-12-01 (đã áp dụng) · Nguồn: session chat (đo trên board sau Giai đoạn 3) · Liên quan SPEC: — · PLAN: —
 
 ## Câu hỏi
 Vì sao lớp In2 bị chia thành 7 vùng đồng? Cách chia đó có hợp lý không?
@@ -35,7 +35,7 @@ Vì sao lớp In2 bị chia thành 7 vùng đồng? Cách chia đó có hợp l�
 | PWR_5V_BUCK | 614 mm² | **3/5** (L2.2, C20, C21 sát nhau) | Không tới L3.1 (khoảng 32 mm) | ❌ Gần như vô dụng |
 | PWR_5V_OUT | 765 mm² | 9/9 | L3 → J4: khoảng 20 mm, 2 A | ✅ Có tác dụng |
 
-**Đề xuất (chờ duyệt):**
+**Đề xuất ban đầu (người thiết kế chọn phương án khác, xem mục dưới):**
 - Giữ 5 vùng có tác dụng.
 - Đổi PWR_P+_BMS và PWR_5V_BUCK thành **GND**.
 - Lấp phần In2 còn trống bằng GND (vùng ưu tiên thấp).
@@ -43,5 +43,23 @@ Vì sao lớp In2 bị chia thành 7 vùng đồng? Cách chia đó có hợp l�
   - P+ (R15 → F1): cầu B.Cu 2,0 mm.
   - +5V (L2 → L3): B.Cu 1,4 mm, hoặc dời L3 lại gần L2.
 
+## Đã áp dụng (2026-12-01, theo quyết định của người thiết kế)
+- **Giữ 5 vùng** +V_USB, +3V3, P+ (phía sạc), VSYS, +5V_OUT. **Bỏ** vùng P+ (BMS) và vùng +5V (sau buck). Phần In2 ở hai chỗ này **để trống, không đổ GND**.
+- **Board rút từ 118 xuống 104 mm.** Chiều rộng 50,8 mm và lỗ MH1–MH4 giữ nguyên. MH5/MH6 dời theo mép dưới.
+- **Xếp lại linh kiện để mỗi pad nguồn nằm trên vùng cùng net:**
+  - **L3 đặt sát L2.2** ở bên phải. Dây +5V từ L2 sang L3 còn khoảng 3 mm (trước là 32 mm).
+  - **J4** chuyển xuống góc trái-dưới. C30–C32, D7, R40/R41 nằm ngay trên J4, tất cả trên vùng +5V_OUT.
+  - **Hàng LED và R16** đưa lên dải +V_USB.
+  - **D5** đặt dọc, vắt qua ranh: D5.2 nằm trên +V_USB, D5.1 nằm trên VSYS. Nhờ vậy cả hai chân xuống vùng In2 bằng via, không cần đi dây.
+  - **C13/C14** đặt hai bên R15.2.
+  - Q3, U4 và nhóm tụ bù dời lên. Khối buck dời lên 4,2 mm.
+- **Kết quả:**
+  - Pad nguồn nằm trên vùng khác net: từ 20 (lúc đầu) còn 3, đều là nhánh dòng nhỏ: F1.2, U4.15, R20.1.
+  - DRC 0 lỗi; khớp schematic.
+- **Đường còn đi bằng lớp ngoài:**
+  - P+ từ F1.2 tới vùng P+: khoảng 25 mm, B.Cu 2,0 mm.
+  - +5V: L2.2 → L3.1 (khoảng 3 mm); C20/C21; U5 FB (B.Cu, dòng rất nhỏ).
+
 ## Cần kiểm tra thêm
-- ❓ Có nên dời L3/C30–C32 sang gần L2 để +5V không phải đi 32 mm không? Việc này đổi bố trí vùng 3.
+- ❓ J4 đã dời từ giữa mép dưới (x 29) sang trái (x 13,5). Cần kiểm lại hướng cáp sang board cảm biến.
+- ❓ In2 có hai khoảng trống lớn (dưới khối BMS và dưới C20). Nên hỏi fab xem có cần đổ đồng cân bằng (copper thieving) không.
