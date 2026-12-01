@@ -413,11 +413,33 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
   |---|---|---|
   | F.Cu | Tín hiệu / nguồn | 35 µm |
   | Prepreg | | 0,2104 mm |
-  | In1.Cu | GND | 15 µm |
+  | In1.Cu | GND liền khối | 15 µm |
   | Core | | 1,065 mm |
-  | In2.Cu | GND | 15 µm |
+  | In2.Cu | Nguồn chia vùng (mục 10.1b) | 15 µm |
   | Prepreg | | 0,2104 mm |
   | B.Cu | Tín hiệu / nguồn | 35 µm |
+
+### 10.1b Chia vùng đồng lớp nguồn In2
+- **In1.Cu = GND liền khối** (vùng `GND_In1`). Đây là mặt tham chiếu cho F.Cu ngay sát (prepreg 0,21 mm) và đường hồi dòng cho mọi mạch chuyển mạch.
+- **In2.Cu = lớp nguồn chia vùng** (tên lớp "PWR"). Mỗi vùng nằm dưới khu linh kiện dùng mức áp đó. Tọa độ tính từ góc trên trái board:
+
+  | Vùng | Net | Mức áp | Khu vực (mm) | Nối vào vùng bằng |
+  |---|---|---|---|---|
+  | PWR_VUSB_20V | +V_USB | 20 V | Dải trên y 0–17,3; cột phải x 35,9–50,3 tới y 55,6; dải x 6–50,3 × y 55,6–68 | J2 chân 2 (xuyên lỗ); via ở J1, U1, C10/C11, Q2, U4 |
+  | PWR_3V3 | +3V3 | 3,3 V | x 0,5–35,6 × y 17,6–33,1 | Via ở U2 OUT, C7–C9, R1/R2/R4–R6, U3 |
+  | PWR_BAT+ | BAT+ | 7,5–12,6 V | x 0,5–35,6 × y 33,4–55,3 | J6 chân 1 (xuyên lỗ); via ở F1, R22, R25 |
+  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 0,5–50,3 × y 68,3–81,5 | Via ở R15, C13/C14, U4 BAT, Q3 drain, F1 (bằng dây) |
+  | PWR_VSYS | VSYS | 7,5–19,6 V | x 0,5–27 × y 81,8–96 | Via ở D5, Q3 source, C18, C19, U5 VIN |
+  | PWR_5V_BUCK | +5V | 5 V | x 27,3–50,3 × y 81,8–108,5 | Via ở L2, C20, C21, U5 FB (L3 chân 1 bằng dây) |
+  | PWR_5V_OUT | +5V_OUT | ≈ 4,95 V | x 0,5–27 × y 96,3–108,8 và cả dải cuối y 108,8–117,5 | Via ở L3, C30–C32, D7, R40/R41, J4 VBUS |
+
+- **Thiết lập vùng:** khe cách giữa các vùng ≥ 0,3 mm; vùng cách pad 0,3 mm; độ dày nhỏ nhất 0,25 mm; thermal relief khe 0,3 mm, nhánh 0,5 mm. Pad GND (lỗ bắt vít, chân vỏ J1/J4, J2 chân 1, J6 chân 2) được khoét cách ly.
+- **B−** (dòng tới 5 A, J6 → R37 → Q7) không nằm trên In2. B− sẽ đổ đồng ở F.Cu/B.Cu trong khối BMS.
+- **Quy tắc khi đi dây:**
+  - Tín hiệu nhanh (nút SW, CSP/BAT, CC, D+/D−) đi trên **F.Cu**, tham chiếu In1 GND liền khối.
+  - Tránh đi tín hiệu ở **B.Cu** cắt ngang khe chia của In2.
+  - Mỗi đường nguồn xuống In2 dùng ≥ 2 via (0,6/0,3 mm, chịu ≈ 1 A mỗi via), đặt sát pad tụ hoặc chân IC.
+- **Trạng thái hiện tại:** vùng đã đổ; năm vùng +3V3, P+, VSYS, +5V, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
 
 ### 10.2 Lỗ bắt vít và xếp chồng
 | Lỗ | Tọa độ tâm (mm, từ góc trên-trái) | Ghi chú |
