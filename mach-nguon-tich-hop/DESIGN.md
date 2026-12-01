@@ -469,6 +469,12 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 - **[DS:LM2596] 9.4:** dây dòng lớn ngắn và rộng; Cin và diode sát IC; cuộn cảm xa đường FB.
 - **[DS:BM3451]:** Rsense và các đường VC3–VC5 đi Kelvin, xa nút chuyển mạch.
 
+**Chỉnh hướng linh kiện trước khi đi dây (2026-12-01):**
+- **Q8 xoay 180°:** chân D của Q7 (x 23,5) và chân D của Q8 (x 27,0) quay vào nhau, nên đoạn /BMS_MID dòng 5 A chỉ dài khoảng 3,5 mm trên F.Cu. Chân S của Q8 (GND) chuyển ra phía phải (x 32) để đặt via xuống In1.
+- **R15 xoay 180° (rot 270):** pad CSP (pad 1) quay lên phía L1.2, nên /CHG_CSP đi thẳng 7,7 mm. Pad P+ (pad 2) quay xuống phía C13/C14.
+- **C18 xoay 180°:** pad + (VSYS) chuyển từ x 5,3 về x 13,7, gần U5.1 hơn 8,4 mm, nên vòng Cin của LM2596 ngắn lại.
+- **D6 giữ nguyên:** đã nằm ngay dưới hàng chân U5, là vị trí chuẩn với vỏ TO-263. Dời đi đâu cũng đụng L3 hoặc L2.
+
 ### 10.4 Net class và rule (đã đặt, đã thử bằng DRC)
 Độ rộng dây tính theo IPC-2221, lớp ngoài 35 µm, nhiệt độ tăng 10 °C: 1 A → 0,30 mm; 2 A → 0,78 mm; 2,5 A → 1,06 mm; 3 A → 1,37 mm; 5 A → 2,77 mm. Hai lớp trong chỉ dày 15 µm (3 A cần khoảng 8,2 mm), nên dòng lớn đi lớp ngoài; vùng In2 chỉ để hỗ trợ.
 

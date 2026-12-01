@@ -52,6 +52,13 @@
    - Board này đã bắt được một lỗi như vậy: `/CHG_COM2R` không tồn tại, net thật là `Net-(C16-Pad1)`.
 3. Trên một bản sao board, chèn dây/via sai và đúng cho từng rule, chạy DRC, và xem rule nào được KiCad báo ("Rule: …").
 
+### Xoay linh kiện trước khi đi dây
+- Rule độ rộng chỉ bảo đảm dây đủ rộng. Dây ngắn hay dài là do hướng đặt linh kiện quyết định.
+- Trước khi đi dây, xem từng đường dòng lớn đi theo thứ tự chân nào. Ví dụ R37 → Q7(S→D) → Q8(D→S).
+- Xoay linh kiện sao cho hai chân nối với nhau quay vào nhau. Không để chân của net khác nằm chen giữa, vì khi đó dây phải vòng hoặc xuống lớp khác qua via, làm tăng điện cảm và điện trở.
+- Hai MOSFET bảo vệ mắc ngược chiều nhau (D–D chung) nên đặt "đối đầu" nhau.
+- Điện trở shunt có pad phía dòng vào quay về nguồn dòng (cuộn cảm), pad phía dòng ra quay về tải.
+
 ## Áp dụng cho board này
 - Net class nằm trong `mach-nguon-tich-hop.kicad_pro`. Rule nằm cuối `mach-nguon-tich-hop.kicad_dru`.
 - Hai vùng rule `KELVIN_CHG` và `KELVIN_BMS` nằm trên F.Cu/B.Cu của board.
