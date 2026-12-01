@@ -3,7 +3,7 @@
 | File | Chủ đề | SPEC/PLAN |
 |---|---|---|
 | [nguon-usb-c-pd-ch224q.md](nguon-usb-c-pd-ch224q.md) | Phân tích schematic nguồn USB-C PD CH224Q 5–28 V | — |
-| [rang-buoc-pcb-nguon-usb-c.md](rang-buoc-pcb-nguon-usb-c.md) | Constraint PCB: clearance, độ rộng dây, via, mép board | — |
+| [rang-buoc-pcb-nguon-usb-c.md](rang-buoc-pcb-nguon-usb-c.md) | Net class, độ rộng dây IPC-2221, via, Kelvin, clearance SW; cách thử rule DRC | — |
 | [../ke-hoach.md](../ke-hoach.md) | Kế hoạch tích hợp sạc 3S: CH224Q 20 V → CN3703 → BM3451 → LM2596 5 V | — |
 | [kiem-tra-schematic-sac-pin.md](kiem-tra-schematic-sac-pin.md) | Rà soát thông số schematic so với datasheet (CN3703, BM3451, LM2596, TPS709, USB-C) | — |
 | [../DESIGN.md](../DESIGN.md) | Tài liệu thiết kế tổng hợp: nguyên lý, cách nối, tính toán, PCB, thử nghiệm | — |

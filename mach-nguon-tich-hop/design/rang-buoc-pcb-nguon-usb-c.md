@@ -1,24 +1,63 @@
-# Ràng buộc PCB (clearance, độ rộng dây, via) cho board nguồn USB-C PD
-> Cập nhật: 2026-11-28 · Nguồn: PCB/Autorouter_PCB_2026-11-28.dsn, fab_profile (giới hạn nhà sản xuất), session chat · Liên quan SPEC: — · PLAN: —
+# Ràng buộc PCB (net class, độ rộng dây, via, clearance) cho board nguồn sạc 3S
+> Cập nhật: 2026-12-01 · Nguồn: IPC-2221, fab_profile (giới hạn nhà sản xuất), [DS:CN3703], [DS:BM3451], [DS:LM2596], session chat · Liên quan SPEC: — · PLAN: —
 
 ## Câu hỏi
-Đặt constraint nào cho board 4 lớp 45,72 × 33,02 mm, VBUS tới 5 A / 28 V?
+- Đặt net class và rule (độ rộng dây, via, clearance) thế nào cho các đường dòng lớn?
+- Làm sao kiểm tra rule đã đúng chưa?
 
 ## Trả lời ngắn
-Giữ rule gốc của DSN cho tín hiệu (dây 0,254 mm, clearance 0,1524 mm, via 0,61/0,305 mm), thêm net class riêng cho nguồn (VBUS 1,0 mm, clearance 0,2 mm, via 0,8/0,4 mm; GND 0,4 mm; +3V3 0,3 mm), mép board 0,3 mm (USB-C 0,2 mm).
+- **Độ rộng dây:** mỗi mức dòng có một net class, độ rộng tính theo IPC-2221 (lớp ngoài 1 oz, tăng 10 °C).
+  - Dây nhỏ hơn mức min thì DRC báo lỗi.
+  - Có hai ngoại lệ có kiểm soát: thắt dây trong courtyard (0,25 mm) và dây đo Kelvin trong vùng rule (0,2 mm).
+- **Via:** via nguồn 0,8/0,4 mm, chịu khoảng 1 A mỗi via.
+- **Clearance:** nút chuyển mạch cách dây đo ≥ 0,5 mm.
+- **Kiểm tra:** chèn dây/via cố ý đúng và sai vào bản sao board, rồi chạy DRC. Rule phải bắt đúng chỗ sai và không báo oan chỗ đúng.
 
 ## Giải thích
-- DSN gốc: mọi class `width 10 mil`, `clearance 6 mil`, via `via0` 24 mil; lớp In1/In2 khai `power`, `use_net GND`.
-- Nhà sản xuất (4 lớp, 1 oz): dây/khe tối thiểu 0,09 mm, lỗ via 0,2 mm, via 0,45 mm, mép board 0,2 mm (khuyến nghị 0,3 mm), lỗ PTH tới đồng 0,28 mm → rule gốc đều nằm trên giới hạn, không tốn thêm tiền.
-- Dòng VBUS: 5 A trên lớp ngoài 1 oz cần cỡ 2,5–3 mm nếu chỉ dùng dây (IPC-2221, ΔT ≈ 10 °C). Thiết kế gốc dùng mảng đồng (pour) +V_USB từ J1 sang J2 trên lớp TOP; net class 1,0 mm là mức tối thiểu cho dây nối nhánh, đoạn chính nên là vùng đồng.
-- Lỗ bắt vít pad 7,5 mm đặt ở 4,064 mm từ mép → còn 0,314 mm, nên mép board đặt 0,3 mm (đạt khuyến nghị). Vỏ USB-C nằm sát mép (connector gắn cạnh) → ngoại lệ 0,2 mm = mức tối thiểu của nhà sản xuất.
-- CH224Q DFN-10 bước 0,4 mm: khe pad 0,2 mm ≥ clearance 0,15 mm.
+### Độ rộng dây theo IPC-2221
+- Công thức: I = k · ΔT^0,44 · A^0,725, với k = 0,048 cho lớp ngoài và 0,024 cho lớp trong; A tính bằng mil².
+- Bảng dưới cho 35 µm (1 oz), ΔT = 10 °C:
+
+| Dòng | Lớp ngoài 35 µm | Lớp trong 15 µm |
+|---|---|---|
+| 1 A | 0,30 mm | ≈ 1,8 mm |
+| 2 A | 0,78 mm | ≈ 4,6 mm |
+| 2,5 A | 1,06 mm | — |
+| 3 A | 1,37 mm | ≈ 8,2 mm |
+| 5 A | 2,77 mm | — |
+
+- Lớp trong của stackup 4 lớp tiêu chuẩn rất mỏng (15 µm) và tản nhiệt kém, nên dòng lớn phải đi lớp ngoài. Vùng đồng nguồn ở lớp trong chỉ để hỗ trợ và giảm trở kháng.
+- Đặt "min" bằng dòng liên tục và "opt" rộng hơn để có biên. Dòng đỉnh ngắn hạn (5 A của OC1 BMS) chỉ kéo vài trăm ms, nên không cần tính theo nhiệt.
+
+### Via
+- Lỗ 0,3 mm chịu khoảng 0,7–0,9 A; lỗ 0,4 mm chịu khoảng 0,9–1,1 A (thành lỗ mạ 18–25 µm, ΔT 10 °C).
+- Số via ≥ dòng (A) ÷ 1 A. Ví dụ đoạn 3 A cần ≥ 3 via 0,8/0,4.
+- Nối via vào vùng đồng kiểu solid để không có chân thermal hẹp làm thắt dòng.
+
+### Ngoại lệ có kiểm soát
+- **Thắt dây tại pad:** pad SOP-8, 0603, DFN hẹp hơn dây nguồn. Đoạn dây nằm trong courtyard được hẹp tới 0,25 mm. Đoạn này ngắn (< 1–2 mm) nên ít ảnh hưởng tới nhiệt.
+  - Điều kiện rule dùng `A.intersectsCourtyard('*')`, và đã thử là chạy trên KiCad 10.
+- **Dây đo Kelvin:** dây đo tách từ chân điện trở shunt về chân đo của IC, hầu như không có dòng.
+  - Nếu ép mọi dây cùng net theo độ rộng nguồn, dây đo bị báo lỗi oan.
+  - Cách xử lý: vẽ một vùng rule (rule area, cho phép tất cả) quanh shunt và IC, rồi dùng `A.enclosedByArea('<tên>')` để hạ mức min của các net đó chỉ trong vùng này.
+
+### Clearance nút chuyển mạch
+- Nút SW có dV/dt lớn (0 → 20 V trong vài chục ns). Nó ghép điện dung vào dây đo trở kháng cao như mạch bù, NTC, chân đo cell của BMS và CC của USB-C.
+- Khoảng cách ≥ 0,5 mm giảm điện dung ghép, nhưng chưa thay được việc đặt linh kiện hợp lý (vòng SW ngắn, dây đo đi xa).
+- Rule chỉ áp cho dây và vùng đồng (`A.Type != 'Pad'`), vì khoảng cách giữa các pad trong một footprint do footprint quyết định.
+
+### Cách kiểm tra rule
+1. Chạy DRC trên board thật: rule viết sai cú pháp sẽ báo lỗi ngay.
+2. Kiểm tra tên net trong điều kiện có tồn tại thật không. Sai tên thì rule im lặng, không áp vào đâu.
+   - Board này đã bắt được một lỗi như vậy: `/CHG_COM2R` không tồn tại, net thật là `Net-(C16-Pad1)`.
+3. Trên một bản sao board, chèn dây/via sai và đúng cho từng rule, chạy DRC, và xem rule nào được KiCad báo ("Rule: …").
 
 ## Áp dụng cho board này
-- Net class trong `mach-nguon-tich-hop.kicad_pro`: Default, PWR_VBUS (+V_USB), PWR_GND (GND), PWR_3V3 (+3V3).
-- Rule riêng ở cuối `mach-nguon-tich-hop.kicad_dru` (sau khối rule của fab profile).
-- Stackup JLC04161H-7628 (1,6 mm): F.Cu / prepreg 0,2104 / In1 GND / core 1,065 / In2 GND / prepreg 0,2104 / B.Cu.
+- Net class nằm trong `mach-nguon-tich-hop.kicad_pro`. Rule nằm cuối `mach-nguon-tich-hop.kicad_dru`.
+- Hai vùng rule `KELVIN_CHG` và `KELVIN_BMS` nằm trên F.Cu/B.Cu của board.
+- Bảng giá trị và kết quả 13 trường hợp thử ghi ở `DESIGN.md` mục 10.4.
+- Stackup 1,6 mm: F.Cu 35 µm / In1 GND 15 µm / In2 vùng nguồn 15 µm / B.Cu 35 µm.
 
 ## Cần kiểm tra thêm
-- ❓ Lỗ via gốc không ghi trong DSN (chỉ có đường kính 24 mil); chọn 12 mil (0,305 mm) theo mặc định EasyEDA.
-- ❓ Khi đi dây: làm vùng đồng +V_USB rộng trên TOP như bản gốc, khâu via GND quanh J1/J2.
+- ❓ Mức dòng via lấy theo bảng gần đúng (IPC-2152 có hiệu chỉnh theo mặt phẳng lân cận). Nên thêm via dự phòng ở các điểm 3 A.
+- ❓ Khi đi dây xong, xem lại các đoạn thắt dây dài > 2 mm. Rule courtyard không giới hạn chiều dài đoạn thắt.

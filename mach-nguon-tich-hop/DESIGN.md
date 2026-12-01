@@ -469,9 +469,41 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 - **[DS:LM2596] 9.4:** dây dòng lớn ngắn và rộng; Cin và diode sát IC; cuộn cảm xa đường FB.
 - **[DS:BM3451]:** Rsense và các đường VC3–VC5 đi Kelvin, xa nút chuyển mạch.
 
-### 10.4 Net class và rule (đã đặt)
-| Net class | Net | Dây | Clearance | Via |
-|---|---|---|---|---|
+### 10.4 Net class và rule (đã đặt, đã thử bằng DRC)
+Độ rộng dây tính theo IPC-2221, lớp ngoài 35 µm, nhiệt độ tăng 10 °C: 1 A → 0,30 mm; 2 A → 0,78 mm; 2,5 A → 1,06 mm; 3 A → 1,37 mm; 5 A → 2,77 mm. Hai lớp trong chỉ dày 15 µm (3 A cần khoảng 8,2 mm), nên dòng lớn đi lớp ngoài; vùng In2 chỉ để hỗ trợ.
+
+| Net class | Net | Dòng | Dây min / mặc định | Clearance | Via |
+|---|---|---|---|---|---|
+| Default | Tín hiệu | < 0,1 A | 0,2 / 0,254 mm | 0,1524 mm | 0,61 / 0,305 mm |
+| PWR_3V3 | +3V3 | ≤ 0,15 A | 0,25 / 0,3 mm | 0,1524 mm | 0,61 / 0,305 mm |
+| PWR_GND | GND (dây nhánh; dòng chính đi In1) | — | 0,3 / 0,5 mm | 0,1524 mm | 0,61 / 0,305 mm |
+| PWR_VBUS | +V_USB 20 V | 3 A | 1,0 / 1,4 mm | 0,2 mm | 0,8 / 0,4 mm |
+| PWR_BATT | /BAT+, /P+, /B−, /BMS_N, /BMS_MID | 2,5 A (5 A ngắn hạn) | 1,0 / 1,4 mm | 0,2 mm | 0,8 / 0,4 mm |
+| PWR_VSYS | /VSYS | 1,7 A | 0,65 / 0,8 mm | 0,2 mm | 0,8 / 0,4 mm |
+| PWR_5V | +5V, /+5V_OUT | 2 A (3 A đỉnh) | 0,8 / 1,4 mm | 0,15 mm | 0,8 / 0,4 mm |
+| PWR_SW | /CHG_SW, /CHG_CSP, Net-(D3-A), /BUCK_SW | 1,8–2,3 A đỉnh | 0,8 / 1,2 mm | 0,25 mm | 0,8 / 0,4 mm |
+
+Rule trong `mach-nguon-tich-hop.kicad_dru` (sau khối giới hạn của nhà sản xuất; rule viết sau thắng rule trước):
+- **Mép board:** 0,3 mm; riêng vỏ USB-C J1, J4 được 0,2 mm.
+- **Độ rộng dây:** từng net class theo bảng trên. Dây nhỏ hơn mức min → DRC báo lỗi.
+- **Thắt dây tại pad:** dây nguồn nằm trong courtyard linh kiện được hẹp tới 0,25 mm, để vào được pad nhỏ (SOP-8, 0603, DFN).
+- **Dây đo Kelvin:** trong hai vùng rule `KELVIN_CHG` (quanh R15/U4) và `KELVIN_BMS` (quanh R37/U6), các net /CHG_CSP, /P+, /BMS_N, /B− được hẹp tới 0,2 mm.
+- **Khoảng cách nút chuyển mạch:** dây và vùng đồng của PWR_SW cách các dây đo ≥ 0,5 mm. Dây đo gồm BMS_VC3–5, CHG_COM1/2/3, Net-(C16-Pad1), CHG_TEMP, BMS_NTC, BMS_TRH, CC1/CC2, CC1_OUT/CC2_OUT, USB_P/N.
+- **Via:** mọi via ≥ 0,6/0,3 mm, vành ≥ 0,15 mm. Via net nguồn (VBUS, BATT, 5V, VSYS, SW) ≥ 0,8/0,4 mm (khoảng 1 A mỗi via). Đoạn 3 A cần ≥ 3 via, đoạn 2 A cần ≥ 2 via.
+- **Nối vùng đồng:** via nối thẳng vào vùng (solid). Pad xuyên lỗ dùng thermal: chân ≥ 0,5 mm, khe ≥ 0,3 mm. Pad SMD của J1/J4 nối solid.
+- **Vùng U1 (CH224Q DFN-10):** clearance 0,15 mm.
+- **Giới hạn nhà sản xuất:** dây/khe ≥ 0,09 mm; lỗ via ≥ 0,2 mm; lỗ PTH tới đồng ≥ 0,28 mm.
+
+**Thử rule (2026-12-01):** trên một bản sao board, chèn dây và via cố ý đúng hoặc sai, rồi chạy DRC của KiCad 10.0.7. Cả 13 trường hợp cho đúng kết quả:
+- Bắt lỗi đúng: /P+ 0,5 mm; /VSYS 0,5 mm; dây tín hiệu 0,15 mm; /CHG_CSP 0,2 mm ngoài vùng Kelvin; CHG_SW cách CHG_COM1 0,35 mm; via /P+ 0,6/0,3; via 0,5/0,25; via vành 0,125 mm.
+- Không báo lỗi oan: /P+ 1,0 mm; /CHG_CSP 0,2 mm trong vùng Kelvin; /VSYS 0,3 mm trong courtyard Q3; via /P+ 0,8/0,4.
+
+Trên board thật, DRC không có lỗi nào do rule mới. Các lỗi còn lại đều do board chưa đi dây:
+- 263 chỗ chưa nối;
+- 5 vùng In2 chưa có via;
+- 5 cảnh báo chữ in lụa sát mép.
+
+---|---|---|---|---|
 | Default | Tín hiệu | 0,254 mm (10 mil) | 0,1524 mm (6 mil) | 0,61 / 0,305 mm |
 | PWR_VBUS | +V_USB | 1,0 mm | 0,2 mm | 0,8 / 0,4 mm |
 | PWR_GND | GND | 0,4 mm | 0,1524 mm | 0,61 / 0,305 mm |
@@ -554,4 +586,4 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 6. **Tụ cell và CVCC của BM3451:** datasheet ghi "chịu > 50 V". Bản thiết kế dùng 50 V (pin chỉ 12,6 V). Muốn đúng nguyên văn thì dùng 100 V.
 7. ✅ Đã đối chiếu CH224Q với [DS:CH224] V2.0 (mục 3.1, 3.5). ❓ Datasheet không ghi CH224Q làm gì khi adapter không có mức 20 V. Dự kiến: không đạt áp nên PG = 1, LED lỗi sáng; cần thử thực tế với adapter chỉ có 5/9/15 V.
 8. ❓ **Chiều cao trụ đồng khi xếp chồng** phụ thuộc chiều cao thật của J2/J6.
-9. **Việc tiếp theo:** đặt net class cho các net dòng lớn (mục 10.4), đi dây, đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.
+9. **Việc tiếp theo:** đặt via nối các vùng In2, đi dây theo net class (mục 10.4), đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.
