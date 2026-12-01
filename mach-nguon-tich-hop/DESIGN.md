@@ -600,7 +600,7 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 
 - Các R/C còn lại dùng cỡ 0603.
 - BOM đầy đủ: `mfg/bom/mach-nguon-tich-hop_bom.csv` (có cột DNP) và `mach-nguon-tich-hop_bom_lap-rap.csv` (chỉ linh kiện cần hàn).
-- Linh kiện không lắp (DNP): R3, R7, R8, R9, J3.
+- Linh kiện không lắp (DNP): R3, R7, R8, R9, J3. J3 dùng footprint chân cắm xuyên lỗ `PinHeader_1x03_P2.54mm_Horizontal` (header cong 90°, mặt dưới, chân ở x 32,36/34,90/37,44 – y 20,7, thân hướng lên mép trên), đổi từ bản SMD ngày 2026-12-01.
 
 ---
 
