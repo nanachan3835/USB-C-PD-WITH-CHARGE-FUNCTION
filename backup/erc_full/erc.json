@@ -1,0 +1,149 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T22:09:19",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2169311a-0c12-4276-8a54-934c7ed8f8fb",
+            "violations": [
+                {
+                    "description": "Assigned footprint (pinheader_1x03_p2.54mm_horizontal_smd) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x03]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 236.22
+                            },
+                            "uuid": "c2643b09-42ac-4ba2-b475-1268b3e69148"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Four items connected at 1143000, 2362200",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR23 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 236.22
+                            },
+                            "uuid": "dd615abf-a4e2-4490-8948-1dc9b4734939"
+                        },
+                        {
+                            "description": "Vertical Wire, length 2,54 mm",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 233.68
+                            },
+                            "uuid": "7cfed44d-0e5b-424b-9043-27eca21a1519"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Assigned footprint (sw_dip_spstx03_slide_kingtek_dshp03ts_w7.62mm_p1.27mm) doesn't match footprint filters (SW?DIP?x3*)",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW_DIP_x03]",
+                            "pos": {
+                                "x": 208.28,
+                                "y": 175.26
+                            },
+                            "uuid": "f902a31d-1d0d-4889-b019-7ef1601b8034"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (soic-16_3.9x9.9mm_p1.27mm) doesn't match footprint filters (DIP?16*)",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [4051]",
+                            "pos": {
+                                "x": 370.84,
+                                "y": 198.12
+                            },
+                            "uuid": "a6b28cf5-fea7-4e74-9784-08e4bb8082fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d_sma) doesn't match footprint filters (D*DO?41*)",
+                    "items": [
+                        {
+                            "description": "Symbol D5 [SS34]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 193.04
+                            },
+                            "uuid": "94539bdf-d8d7-464d-af39-7e1b63e595b4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d_sma) doesn't match footprint filters (D*DO?41*)",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [SS34]",
+                            "pos": {
+                                "x": 500.38,
+                                "y": 60.96
+                            },
+                            "uuid": "8689cc71-bb04-43a1-b8e1-c8145d74f215"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d_sma) doesn't match footprint filters (D*SMB*)",
+                    "items": [
+                        {
+                            "description": "Symbol D7 [SMAJ5.0A]",
+                            "pos": {
+                                "x": 500.38,
+                                "y": 302.26
+                            },
+                            "uuid": "fa3a29c2-f85a-4cc1-bd08-45aa95b3c473"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d_sma) doesn't match footprint filters (D*DO?41*)",
+                    "items": [
+                        {
+                            "description": "Symbol D4 [SS34]",
+                            "pos": {
+                                "x": 518.16,
+                                "y": 137.16
+                            },
+                            "uuid": "5f7679a6-755c-4acd-8fd5-172b1cc85084"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                }
+            ]
+        }
+    ],
+    "source": "mach-nguon-tich-hop.kicad_sch"
+}
