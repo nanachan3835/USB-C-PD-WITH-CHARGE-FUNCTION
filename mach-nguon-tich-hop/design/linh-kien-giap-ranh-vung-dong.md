@@ -30,9 +30,9 @@ Quét board v3 thấy 20 pad nguồn nằm trên vùng In2 khác net, và 15 pad
 
 | Nhóm | Pad | Cách xử lý |
 |---|---|---|
-| J1 và khu LDO | J1 A9/B4, C2, C6, U2.1 (+V_USB) nằm trên vùng 3V3; C3 nằm trên khe | Đổi ranh: vùng +V_USB thêm một khấc xuống y 25 (x 0,5–15,2) và xuống y 18,6 (x 15,2–24). Không pad 3V3 nào nằm trong khấc. |
-| Power path | Q3 S, D5.1 (VSYS) trên vùng P+ | Thêm lưỡi VSYS (Giai đoạn 2) |
-| Cầu chì | F1.2 (P+) trên vùng BAT+ | Đổi vùng BAT+ thành P+ (Giai đoạn 2) |
+| J1 và khu LDO | J1 A9/B4, C2, C6, U2.1 (+V_USB) nằm trên vùng 3V3; C3 nằm trên khe | ✅ Đã làm (Giai đoạn 2): vùng +V_USB thêm khấc xuống y 25 (x 0,5–15,2) và y 18,6 (x 15,2–24). Không pad 3V3 nào nằm trong khấc. |
+| Power path | Q3 S, D5.1 (VSYS) trên vùng P+ | ✅ Đã làm: lưỡi VSYS x 0,5–20 × y 68,3–81,8 |
+| Cầu chì | F1.2 (P+) trên vùng BAT+ | ✅ Đã làm: vùng BAT+ đổi thành P+ (PWR_P+_BMS) |
 | Nhánh nhỏ +V_USB | D5.2, R18, R19, R20, U4.15 | Kéo dây trên F.Cu (vùng rule VUSB_TAP) |
 | +5V | L3.1, U5.4 (FB) | Dây trên B.Cu |
 | /BAT+ đo | R31, J5.4 | Dây mảnh |
@@ -40,6 +40,8 @@ Quét board v3 thấy 20 pad nguồn nằm trên vùng In2 khác net, và 15 pad
 | D6, SW1, J3, D1, J1 chân tín hiệu | Pad tín hiệu hoặc SW vắt qua ranh | Không ảnh hưởng (pad SMD, có In1 che chắn) |
 
 Quy tắc đi dây thêm: tín hiệu (USB_P/N, CC, CFG, FB) không đi trên B.Cu cắt qua khe của In2.
+
+Sau Giai đoạn 2, quét lại board: còn 7 pad nguồn nằm trên vùng khác net, cả 7 đều là nhánh dòng nhỏ đi bằng dây.
 
 ## Cần kiểm tra thêm
 - ❓ Sau khi đặt via tản nhiệt dưới U5, cần xem lại bề rộng còn lại của vùng VSYS và +5V_BUCK quanh x 27.

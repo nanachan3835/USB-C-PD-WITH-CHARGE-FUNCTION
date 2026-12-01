@@ -63,7 +63,7 @@
 - Net class nằm trong `mach-nguon-tich-hop.kicad_pro`. Rule nằm cuối `mach-nguon-tich-hop.kicad_dru`.
 - Vùng rule trên board:
   - `KELVIN_CHG`: dây đo của CN3703.
-  - `BMS_REF`: /B− và /BMS_N 0,3 mm trong khối BMS. Dải dòng lớn J6 → R37 → Q7 → Q8 được khoét ra ngoài vùng.
+  - `BMS_REF`: /B−, /BMS_N và /BAT+ hẹp tới 0,3 mm trong khối BMS. /BAT+ được thêm ở Giai đoạn 2, khi bỏ vùng In2 BAT+. Dải dòng lớn J6 → R37 → Q7 → Q8 được khoét ra ngoài vùng.
   - `VUSB_TAP_A/B`: +V_USB 0,3 mm cho LED, cổng Q3 và VCC U4, chỉ trên F.Cu.
 
 ### Vẽ vùng rule hẹp dây sao cho không nới nhầm đường dòng lớn

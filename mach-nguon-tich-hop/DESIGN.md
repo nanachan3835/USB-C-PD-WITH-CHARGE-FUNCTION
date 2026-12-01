@@ -425,11 +425,11 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 
   | Vùng | Net | Mức áp | Khu vực (mm) | Nối vào vùng bằng |
   |---|---|---|---|---|
-  | PWR_VUSB_20V | +V_USB | 20 V | Dải trên y 0–17,3; cột phải x 35,9–50,3 tới y 55,6; dải x 6–50,3 × y 55,6–68 | J2 chân 2 (xuyên lỗ); via ở J1, U1, C10/C11, Q2, U4 |
-  | PWR_3V3 | +3V3 | 3,3 V | x 0,5–35,6 × y 17,6–33,1 | Via ở U2 OUT, C7–C9, R1/R2/R4–R6, U3 |
-  | PWR_BAT+ | BAT+ | 7,5–12,6 V | x 0,5–35,6 × y 33,4–55,3 | J6 chân 1 (xuyên lỗ); via ở F1, R22, R25 |
-  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 0,5–50,3 × y 68,3–81,5 | Via ở R15, C13/C14, U4 BAT, Q3 drain, F1 (bằng dây) |
-  | PWR_VSYS | VSYS | 7,5–19,6 V | x 0,5–27 × y 81,8–96 | Via ở D5, Q3 source, C18, C19, U5 VIN |
+  | PWR_VUSB_20V | +V_USB | 20 V | Dải trên y 0–17,3, có khấc xuống y 25 (x 0,5–15,2) và y 18,6 (x 15,2–24) để phủ J1 VBUS, U2.1, C2, C3, C6; cột phải x 35,9–50,3 tới y 55,6; dải x 6–50,3 × y 55,6–68 | J2 chân 2 (xuyên lỗ); via ở J1, U1, U2, C2/C3/C6, C10/C11, Q2 |
+  | PWR_3V3 | +3V3 | 3,3 V | x 0,5–35,6 × y 17,6–33,1, trừ khấc của +V_USB | Via ở U2 OUT, C7–C9, R1/R2/R4–R6, U3 |
+  | PWR_P+_BMS | P+ | 7,5–12,6 V | x 0,5–35,6 × y 33,4–55,3 | Via ở F1.2; nối sang PWR_P+_12V6 bằng cầu B.Cu 2,0 mm (Giai đoạn 4). BAT+ (J6.1 → F1.1, R22/R25, J5.4, R31) đi dây F.Cu |
+  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 20,3–50,3 × y 68,3–81,5 | Via ở R15, C13/C14, U4 BAT, Q3 drain |
+  | PWR_VSYS | VSYS | 7,5–19,6 V | x 0,5–27 × y 81,8–96, cộng lưỡi x 0,5–20 × y 68,3–81,8 | Via ở D5, Q3 source, C18, C19, U5 VIN |
   | PWR_5V_BUCK | +5V | 5 V | x 27,3–50,3 × y 81,8–108,5 | Via ở L2, C20, C21, U5 FB (L3 chân 1 bằng dây) |
   | PWR_5V_OUT | +5V_OUT | ≈ 4,95 V | x 0,5–27 × y 96,3–108,8 và cả dải cuối y 108,8–117,5 | Via ở L3, C30–C32, D7, R40/R41, J4 VBUS |
 
@@ -439,7 +439,8 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
   - Tín hiệu nhanh (nút SW, CSP/BAT, CC, D+/D−) đi trên **F.Cu**, tham chiếu In1 GND liền khối.
   - Tránh đi tín hiệu ở **B.Cu** cắt ngang khe chia của In2.
   - Mỗi đường nguồn xuống In2 dùng ≥ 2 via (0,6/0,3 mm, chịu ≈ 1 A mỗi via), đặt sát pad tụ hoặc chân IC.
-- **Trạng thái hiện tại:** vùng đã đổ; năm vùng +3V3, P+, VSYS, +5V, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
+- **Giai đoạn 2 (2026-12-01):** vùng BAT+ đổi thành P+; thêm lưỡi VSYS; thêm khấc +V_USB. Số pad nguồn nằm trên vùng khác net giảm từ 20 xuống 7, cả 7 đều là nhánh nhỏ đã có cách xử lý: R18, R19, R20, D5.2, U4.15 (vùng VUSB_TAP); L3.1, U5.4 (dây B.Cu). Bản cũ: `backup/*.before-g2.bak`.
+- **Trạng thái hiện tại:** vùng đã đổ; sáu vùng +3V3, P+ (BMS), P+ (sạc), VSYS, +5V, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
 
 ### 10.2 Lỗ bắt vít và xếp chồng
 | Lỗ | Tọa độ tâm (mm, từ góc trên-trái) | Ghi chú |
@@ -495,7 +496,7 @@ Rule trong `mach-nguon-tich-hop.kicad_dru` (sau khối giới hạn của nhà s
 - **Thắt dây tại pad:** dây nguồn nằm trong courtyard linh kiện được hẹp tới 0,25 mm, để vào được pad nhỏ (SOP-8, 0603, DFN).
 - **Dây đo Kelvin:** trong vùng rule `KELVIN_CHG` (quanh R15/U4), các net /CHG_CSP, /P+ được hẹp tới 0,2 mm.
 - **Giai đoạn 1 (2026-12-01), dây tham chiếu dòng nhỏ:** hai loại vùng rule mới.
-  - `BMS_REF`: phủ khối BMS (x 8–44, y 33–56, tọa độ tính từ góc board). Trong vùng này /B− và /BMS_N được hẹp tới 0,3 mm. Vùng này **thay** `KELVIN_BMS`.
+  - `BMS_REF`: phủ khối BMS (x 8–44, y 33–56, tọa độ tính từ góc board). Trong vùng này /B− và /BMS_N được hẹp tới 0,3 mm. Vùng này **thay** `KELVIN_BMS`. Từ Giai đoạn 2, rule này áp cả cho /BAT+: vùng In2 BAT+ đã bỏ, nên các chân dòng nhỏ R22, R25, R31 đi dây F.Cu. Đoạn dòng chính J6.1 → F1.1 cắt qua mép vùng nên vẫn bị kiểm ≥ 1,0 mm.
     - Dải dòng lớn J6.2 → R37 → Q7 → Q8 (y 48,6–53,6) được khoét khỏi vùng, nên vẫn bị kiểm ≥ 1,0 mm.
     - Chừa hai khe nhỏ: x 8–10 (R37.1) và x 14–16 (R37.2), để dây Kelvin ra khỏi pad R37.
   - `VUSB_TAP_A` (chỉ F.Cu): gồm dải R18/R19 (y 66,4–70,6) và hành lang y 70,3–72,1 dưới L1, tới U4.15. `VUSB_TAP_B` (chỉ F.Cu): bao D5.2 → R20. Trong hai vùng này +V_USB được hẹp tới 0,3 mm.
@@ -607,4 +608,4 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 6. **Tụ cell và CVCC của BM3451:** datasheet ghi "chịu > 50 V". Bản thiết kế dùng 50 V (pin chỉ 12,6 V). Muốn đúng nguyên văn thì dùng 100 V.
 7. ✅ Đã đối chiếu CH224Q với [DS:CH224] V2.0 (mục 3.1, 3.5). ❓ Datasheet không ghi CH224Q làm gì khi adapter không có mức 20 V. Dự kiến: không đạt áp nên PG = 1, LED lỗi sáng; cần thử thực tế với adapter chỉ có 5/9/15 V.
 8. ❓ **Chiều cao trụ đồng khi xếp chồng** phụ thuộc chiều cao thật của J2/J6.
-9. **Việc tiếp theo:** Giai đoạn 0 và 1 đã xong. Giai đoạn 2 (chờ duyệt): sửa vùng In2 (BAT+ → P+, lưỡi VSYS, khấc +V_USB quanh J1/U2). Sau đó đặt via nối các vùng In2, đi dây theo net class (mục 10.4), đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.
+9. **Việc tiếp theo:** Giai đoạn 0, 1, 2 đã xong. Tiếp theo là Giai đoạn 3: vòng dòng xung trên F.Cu. Sau đó đặt via nối các vùng In2, đi dây theo net class (mục 10.4), đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.
