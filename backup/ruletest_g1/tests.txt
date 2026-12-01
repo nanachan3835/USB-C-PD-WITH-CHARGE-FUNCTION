@@ -1,0 +1,8 @@
+T1 B- trong BMS_REF|112.5,136.8|pass
+T2 BMS_N dai dong ngoai vung|112,155.2|FAIL
+T3 B- ben trai R37 ngoai vung|105,148|FAIL
+T4 VUSB trong TAP_A|121,167.5|pass
+T5 VUSB hanh lang TAP_A|133,171.3|pass
+T6 VUSB ngoai vung|124,156.5|FAIL
+T7 VUSB B.Cu trong TAP_A|121,168.5|FAIL
+T8 VUSB trong TAP_B|114,177.3|pass

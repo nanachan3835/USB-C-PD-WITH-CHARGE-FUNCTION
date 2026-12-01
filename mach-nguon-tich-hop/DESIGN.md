@@ -493,7 +493,22 @@ Rule trong `mach-nguon-tich-hop.kicad_dru` (sau khối giới hạn của nhà s
 - **Mép board:** 0,3 mm; riêng vỏ USB-C J1, J4 được 0,2 mm.
 - **Độ rộng dây:** từng net class theo bảng trên. Dây nhỏ hơn mức min → DRC báo lỗi.
 - **Thắt dây tại pad:** dây nguồn nằm trong courtyard linh kiện được hẹp tới 0,25 mm, để vào được pad nhỏ (SOP-8, 0603, DFN).
-- **Dây đo Kelvin:** trong hai vùng rule `KELVIN_CHG` (quanh R15/U4) và `KELVIN_BMS` (quanh R37/U6), các net /CHG_CSP, /P+, /BMS_N, /B− được hẹp tới 0,2 mm.
+- **Dây đo Kelvin:** trong vùng rule `KELVIN_CHG` (quanh R15/U4), các net /CHG_CSP, /P+ được hẹp tới 0,2 mm.
+- **Giai đoạn 1 (2026-12-01), dây tham chiếu dòng nhỏ:** hai loại vùng rule mới.
+  - `BMS_REF`: phủ khối BMS (x 8–44, y 33–56, tọa độ tính từ góc board). Trong vùng này /B− và /BMS_N được hẹp tới 0,3 mm. Vùng này **thay** `KELVIN_BMS`.
+    - Dải dòng lớn J6.2 → R37 → Q7 → Q8 (y 48,6–53,6) được khoét khỏi vùng, nên vẫn bị kiểm ≥ 1,0 mm.
+    - Chừa hai khe nhỏ: x 8–10 (R37.1) và x 14–16 (R37.2), để dây Kelvin ra khỏi pad R37.
+  - `VUSB_TAP_A` (chỉ F.Cu): gồm dải R18/R19 (y 66,4–70,6) và hành lang y 70,3–72,1 dưới L1, tới U4.15. `VUSB_TAP_B` (chỉ F.Cu): bao D5.2 → R20. Trong hai vùng này +V_USB được hẹp tới 0,3 mm.
+  - Thử 12 trường hợp (KiCad 10.0.7), cả 12 cho đúng kết quả:
+    - Bắt lỗi đúng:
+      - BMS_N 0,3 mm trên dải dòng lớn;
+      - B− 0,3 mm dưới R37, nằm ngoài vùng;
+      - +V_USB 0,3 mm ngoài vùng;
+      - +V_USB 0,3 mm trên B.Cu, kể cả chỗ nằm trong VUSB_TAP_A (vùng chỉ có F.Cu).
+    - Không báo lỗi oan:
+      - B− 0,3 mm trong BMS_REF, trên cả F.Cu và B.Cu;
+      - +V_USB 0,3 mm trong TAP_A, TAP_B và hành lang.
+  - DRC board thật sau Giai đoạn 1: không có lỗi mới.
 - **Khoảng cách nút chuyển mạch:** dây và vùng đồng của PWR_SW cách các dây đo ≥ 0,5 mm. Dây đo gồm BMS_VC3–5, CHG_COM1/2/3, Net-(C16-Pad1), CHG_TEMP, BMS_NTC, BMS_TRH, CC1/CC2, CC1_OUT/CC2_OUT, USB_P/N.
 - **Via:** mọi via ≥ 0,6/0,3 mm, vành ≥ 0,15 mm. Via net nguồn (VBUS, BATT, 5V, VSYS, SW) ≥ 0,8/0,4 mm (khoảng 1 A mỗi via). Đoạn 3 A cần ≥ 3 via, đoạn 2 A cần ≥ 2 via.
 - **Nối vùng đồng:** via nối thẳng vào vùng (solid). Pad xuyên lỗ dùng thermal: chân ≥ 0,5 mm, khe ≥ 0,3 mm. Pad SMD của J1/J4 nối solid.
@@ -592,4 +607,4 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 6. **Tụ cell và CVCC của BM3451:** datasheet ghi "chịu > 50 V". Bản thiết kế dùng 50 V (pin chỉ 12,6 V). Muốn đúng nguyên văn thì dùng 100 V.
 7. ✅ Đã đối chiếu CH224Q với [DS:CH224] V2.0 (mục 3.1, 3.5). ❓ Datasheet không ghi CH224Q làm gì khi adapter không có mức 20 V. Dự kiến: không đạt áp nên PG = 1, LED lỗi sáng; cần thử thực tế với adapter chỉ có 5/9/15 V.
 8. ❓ **Chiều cao trụ đồng khi xếp chồng** phụ thuộc chiều cao thật của J2/J6.
-9. **Việc tiếp theo:** đặt via nối các vùng In2, đi dây theo net class (mục 10.4), đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.
+9. **Việc tiếp theo:** Giai đoạn 0 và 1 đã xong. Giai đoạn 2 (chờ duyệt): sửa vùng In2 (BAT+ → P+, lưỡi VSYS, khấc +V_USB quanh J1/U2). Sau đó đặt via nối các vùng In2, đi dây theo net class (mục 10.4), đổ đồng, via tản nhiệt cho U5/D6/L2/Q7/Q8, chạy DRC theo giới hạn nhà sản xuất, xuất Gerber.

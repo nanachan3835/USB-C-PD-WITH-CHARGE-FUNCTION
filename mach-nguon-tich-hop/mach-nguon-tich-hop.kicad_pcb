@@ -26417,8 +26417,8 @@
 	)
 	(zone
 		(layers "F.Cu" "B.Cu")
-		(uuid "8cb44ef6-d393-4896-a71e-2f344b85f683")
-		(name "KELVIN_BMS")
+		(uuid "0a36f50b-67af-4c2d-b7f4-9fbf44e2bf02")
+		(name "BMS_REF")
 		(hatch edge 0.5)
 		(connect_pads
 			(clearance 0)
@@ -26441,9 +26441,65 @@
 			(island_removal_mode 0)
 		)
 		(polygon
-			(pts
-				(xy 114 143.5) (xy 125 143.5) (xy 125 153.6) (xy 114 153.6)
-			)
+			(pts (xy 108 133) (xy 144 133) (xy 144 156) (xy 133.5 156) (xy 133.5 148.6) (xy 116 148.6) (xy 116 153.6) (xy 114 153.6) (xy 114 148.6) (xy 110 148.6) (xy 110 153.6) (xy 108 153.6))
+		)
+	)
+	(zone
+		(layers "F.Cu")
+		(uuid "bb9e9bfd-e777-42a7-b1b4-7445201b4354")
+		(name "VUSB_TAP_A")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts (xy 113.8 166.4) (xy 134 166.4) (xy 134 170.3) (xy 144.3 170.3) (xy 144.3 174.3) (xy 139.9 174.3) (xy 139.9 172.1) (xy 125.6 172.1) (xy 125.6 170.6) (xy 113.8 170.6))
+		)
+	)
+	(zone
+		(layers "F.Cu")
+		(uuid "ac072e27-57b1-453a-b391-3bb836cd0b79")
+		(name "VUSB_TAP_B")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts (xy 110.3 173.4) (xy 116.3 173.4) (xy 116.3 179.3) (xy 110.3 179.3))
 		)
 	)
 	(zone

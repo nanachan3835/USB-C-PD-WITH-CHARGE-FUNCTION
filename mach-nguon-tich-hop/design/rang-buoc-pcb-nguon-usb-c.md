@@ -61,7 +61,17 @@
 
 ## Áp dụng cho board này
 - Net class nằm trong `mach-nguon-tich-hop.kicad_pro`. Rule nằm cuối `mach-nguon-tich-hop.kicad_dru`.
-- Hai vùng rule `KELVIN_CHG` và `KELVIN_BMS` nằm trên F.Cu/B.Cu của board.
+- Vùng rule trên board:
+  - `KELVIN_CHG`: dây đo của CN3703.
+  - `BMS_REF`: /B− và /BMS_N 0,3 mm trong khối BMS. Dải dòng lớn J6 → R37 → Q7 → Q8 được khoét ra ngoài vùng.
+  - `VUSB_TAP_A/B`: +V_USB 0,3 mm cho LED, cổng Q3 và VCC U4, chỉ trên F.Cu.
+
+### Vẽ vùng rule hẹp dây sao cho không nới nhầm đường dòng lớn
+- `enclosedByArea` chỉ đúng khi **cả đoạn dây** nằm trọn trong vùng. Một đoạn dây chạy từ trong ra ngoài vùng vẫn bị kiểm theo net class.
+  - Vì vậy, khoét đường dòng lớn ra khỏi vùng là đủ. Chỉ cần chừa khe ngay tại pad cho dây đo đi ra.
+- Vùng rule có thể chỉ đặt trên một lớp. Dây cùng net ở lớp kia vẫn bị kiểm theo net class.
+- Đặt dây thử cách courtyard dưới khoảng 0,15 mm thì rule thắt dây (`intersectsCourtyard`) đã cho qua. Vì vậy, điểm thử cho rule vùng phải đặt xa courtyard.
+  - Hai lần thử đầu bị sai vì lý do này: một dây nằm trong courtyard J6, một dây nằm sát courtyard R18/R19.
 - Bảng giá trị và kết quả 13 trường hợp thử ghi ở `DESIGN.md` mục 10.4.
 - Stackup 1,6 mm: F.Cu 35 µm / In1 GND 15 µm / In2 vùng nguồn 15 µm / B.Cu 35 µm.
 
