@@ -44,7 +44,11 @@ Vì sao lớp In2 bị chia thành 7 vùng đồng? Cách chia đó có hợp l�
   - +5V (L2 → L3): B.Cu 1,4 mm, hoặc dời L3 lại gần L2.
 
 ## Đã áp dụng (2026-12-01, theo quyết định của người thiết kế)
-- **Giữ 5 vùng** +V_USB, +3V3, P+ (phía sạc), VSYS, +5V_OUT. **Bỏ** vùng P+ (BMS) và vùng +5V (sau buck). Phần In2 ở hai chỗ này **để trống, không đổ GND**.
+- **Giữ 5 vùng** +V_USB, +3V3, P+ (phía sạc), VSYS, +5V_OUT. **Bỏ** vùng P+ (BMS) và vùng +5V (sau buck). Sau đó **phủ kín In2**:
+  - phần dưới khối BMS và dải J5 nhập vào +V_USB;
+  - phần dưới C20/C21 nhập vào VSYS;
+  - giữa các vùng chỉ còn khe 0,3 mm.
+  - Lý do không để trống: lớp đồng trống làm mất cân bằng đồng giữa các lớp (dễ cong vênh khi ép), và dây B.Cu đi qua đó không có mặt tham chiếu.
 - **Board rút từ 118 xuống 104 mm.** Chiều rộng 50,8 mm và lỗ MH1–MH4 giữ nguyên. MH5/MH6 dời theo mép dưới.
 - **Xếp lại linh kiện để mỗi pad nguồn nằm trên vùng cùng net:**
   - **L3 đặt sát L2.2** ở bên phải. Dây +5V từ L2 sang L3 còn khoảng 3 mm (trước là 32 mm).
@@ -54,7 +58,8 @@ Vì sao lớp In2 bị chia thành 7 vùng đồng? Cách chia đó có hợp l�
   - **C13/C14** đặt hai bên R15.2.
   - Q3, U4 và nhóm tụ bù dời lên. Khối buck dời lên 4,2 mm.
 - **Kết quả:**
-  - Pad nguồn nằm trên vùng khác net: từ 20 (lúc đầu) còn 3, đều là nhánh dòng nhỏ: F1.2, U4.15, R20.1.
+  - Thêm 2 lưỡi +V_USB hẹp (rộng 2,8 mm và 1,3 mm) xuống U4.15 và R20.1, nên hai chân này xuống thẳng In2 bằng via.
+  - Pad nguồn nằm trên vùng khác net: từ 20 (lúc đầu) còn **1**, là F1.2 (P+ BMS, đi dây lớp ngoài theo quyết định thiết kế).
   - DRC 0 lỗi; khớp schematic.
 - **Đường còn đi bằng lớp ngoài:**
   - P+ từ F1.2 tới vùng P+: khoảng 25 mm, B.Cu 2,0 mm.
@@ -62,4 +67,3 @@ Vì sao lớp In2 bị chia thành 7 vùng đồng? Cách chia đó có hợp l�
 
 ## Cần kiểm tra thêm
 - ❓ J4 đã dời từ giữa mép dưới (x 29) sang trái (x 13,5). Cần kiểm lại hướng cáp sang board cảm biến.
-- ❓ In2 có hai khoảng trống lớn (dưới khối BMS và dưới C20). Nên hỏi fab xem có cần đổ đồng cân bằng (copper thieving) không.

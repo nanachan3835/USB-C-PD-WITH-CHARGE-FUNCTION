@@ -425,11 +425,15 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 
   | Vùng | Net | Mức áp | Khu vực (mm) | Nối vào vùng bằng |
   |---|---|---|---|---|
-  | PWR_VUSB_20V | +V_USB | 20 V | Dải trên y 0–17,3, có khấc xuống y 25 (x 0,5–15,2) và y 18,6 (x 15,2–24) để phủ J1 VBUS, U2.1, C2, C3, C6; cột phải x 35,9–50,3 tới y 55,6; dải x 6–50,3 × y 55,6–68 | J2 chân 2 (xuyên lỗ); via ở J1, U1, U2, C2/C3/C6, C10/C11, Q2 |
+  | PWR_VUSB_20V | +V_USB | 20 V | Toàn bộ phần In2 từ y 0,5 tới 68, trừ vùng +3V3 (gồm cả khối BMS và dải J5). Có khấc phủ J1 VBUS/U2/C2/C3/C6, và 2 lưỡi hẹp: x 40,4–43,2 xuống U4.15; x 12,7–14 xuống R20.1 | J2 chân 2 (xuyên lỗ); via ở J1, U1, U2, C2/C3/C6, C10/C11, Q2, C12, R16, R18/R19, D5.2, U4.15, R20.1 |
   | PWR_3V3 | +3V3 | 3,3 V | x 0,5–35,6 × y 17,6–33,1, trừ khấc của +V_USB | Via ở U2 OUT, C7–C9, R1/R2/R4–R6, U3 |
-  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 20,3–50,3 × y 68,3–77,3 | Via ở R15.2, C13/C14, U4.14, Q3 drain. F1.2 (khối BMS) nối bằng cầu lớp ngoài |
-  | PWR_VSYS | VSYS | 7,5–19,6 V | Lưỡi x 0,5–20 × y 68,3–77,6, cộng dải x 0,5–37 × y 77,6–90,3 | Via ở D5.1, Q3 source, C18, C19, U5 VIN |
+  | PWR_P+_12V6 | P+ | 7,5–12,6 V | x 20,3–50,3 × y 68,3–77,3, khoét chỗ lưỡi +V_USB tới U4.15 | Via ở R15.2, C13/C14, U4.14, Q3 drain. F1.2 (khối BMS) nối bằng dây lớp ngoài |
+  | PWR_VSYS | VSYS | 7,5–19,6 V | Lưỡi x 0,5–20 × y 68,3–77,6 (khoét chỗ lưỡi +V_USB tới R20.1), cộng toàn bộ hàng trên của khối buck x 0,5–50,3 × y 77,6–90,3 | Via ở D5.1, Q3 source, C18, C19, U5 VIN |
   | PWR_5V_OUT | +5V_OUT | ≈ 4,95 V | x 0,5–50,3 × y 90,6–103,5 | Via ở L3.2, C30–C32, D7, R40/R41, J4 VBUS |
+
+  - **2026-12-01 – phủ kín In2:** 5 vùng chia nhau toàn bộ lớp In2, giữa các vùng chỉ còn khe 0,3 mm. Phần trước đây là vùng P+ (BMS) nay thuộc +V_USB; phần trước đây là vùng +5V (sau buck) nay thuộc VSYS.
+  - Chỉ còn F1.2 (P+) nằm trên vùng khác net. Theo quyết định của người thiết kế, P+ (F1.2 → vùng P+) và +5V (L2.2 → L3.1, C20/C21, U5 FB) đi dây ở F.Cu/B.Cu.
+  - Board đã bỏ hết dây; người thiết kế sẽ tự đi dây.
 
   - **Đã bỏ (2026-12-01):** vùng P+ dưới khối BMS (chỉ phục vụ F1.2) và vùng +5V sau buck (chỉ phục vụ 3 pad nằm sát nhau). Phần In2 ở hai chỗ đó **để trống**, không đổ GND.
   - P+ (F1.2 → vùng P+, khoảng 25 mm) và +5V (L2.2 → L3.1, C20, C21; U5 FB) đi dây ở F.Cu/B.Cu.
@@ -442,7 +446,7 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
   - Tránh đi tín hiệu ở **B.Cu** cắt ngang khe chia của In2.
   - Mỗi đường nguồn xuống In2 dùng ≥ 2 via (0,6/0,3 mm, chịu ≈ 1 A mỗi via), đặt sát pad tụ hoặc chân IC.
 - **Giai đoạn 2 (2026-12-01, đã thay bằng bảng trên):** vùng BAT+ đổi thành P+; thêm lưỡi VSYS; thêm khấc +V_USB. Số pad nguồn nằm trên vùng khác net giảm từ 20 xuống 7, cả 7 đều là nhánh nhỏ đã có cách xử lý: R18, R19, R20, D5.2, U4.15 (vùng VUSB_TAP); L3.1, U5.4 (dây B.Cu). Bản cũ: `backup/*.before-g2.bak`.
-- **Trạng thái hiện tại:** vùng đã đổ; bốn vùng +3V3, P+, VSYS, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
+- **Trạng thái hiện tại:** vùng đã đổ kín; chưa có dây và via; bốn vùng +3V3, P+, VSYS, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
 
 ### 10.2 Lỗ bắt vít và xếp chồng
 | Lỗ | Tọa độ tâm (mm, từ góc trên-trái) | Ghi chú |
