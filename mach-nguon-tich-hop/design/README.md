@@ -7,3 +7,4 @@
 | [../ke-hoach.md](../ke-hoach.md) | Kế hoạch tích hợp sạc 3S: CH224Q 20 V → CN3703 → BM3451 → LM2596 5 V | — |
 | [kiem-tra-schematic-sac-pin.md](kiem-tra-schematic-sac-pin.md) | Rà soát thông số schematic so với datasheet (CN3703, BM3451, LM2596, TPS709, USB-C) | — |
 | [../DESIGN.md](../DESIGN.md) | Tài liệu thiết kế tổng hợp: nguyên lý, cách nối, tính toán, PCB, thử nghiệm | — |
+| [linh-kien-giap-ranh-vung-dong.md](linh-kien-giap-ranh-vung-dong.md) | Linh kiện nằm giáp ranh vùng đồng In2: khi nào vô hại, khi nào phải đổi ranh | — |
