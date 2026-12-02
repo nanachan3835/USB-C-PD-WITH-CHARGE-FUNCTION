@@ -431,6 +431,14 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
   | PWR_VSYS | VSYS | 7,5–19,6 V | Lưỡi x 0,5–20 × y 68,3–77,6 (khoét chỗ lưỡi +V_USB tới R20.1), cộng toàn bộ hàng trên của khối buck x 0,5–50,3 × y 77,6–90,3 | Via ở D5.1, Q3 source, C18, C19, U5 VIN |
   | PWR_5V_OUT | +5V_OUT | ≈ 4,95 V | x 0,5–50,3 × y 90,6–103,5 | Via ở L3.2, C30–C32, D7, R40/R41, J4 VBUS |
 
+  - **2026-12-02 – người thiết kế tự chỉnh vùng; đã nắn thẳng cạnh.** Hình dạng hiện tại (tọa độ tính từ góc board):
+    - +V_USB: y 0,5–67,6 trừ +3V3; một bậc ở x 15,3 (y 16,5 / 24,1); cột phải x 36–50,3. Đã bỏ hai lưỡi tới U4.15 và R20.1.
+    - +3V3: (0,5; 24,9)–(15,9; 24,9)–(15,9; 17,5)–(35,6; 17,5)–(35,6; 32,0)–(0,5; 32,0).
+    - P+: x 20,3–50,3 × y 68,3–77,3.
+    - VSYS: lưỡi x 0,5–20 × y 68,3–77,6, cộng dải y 77,6–90,3.
+    - +5V_OUT: y 90,6–103,5.
+    - Mọi cạnh đều ngang/dọc tuyệt đối, không còn gấp khúc. Board đã được dời tới gốc KiCad (194,825; 52,05); vùng In1/In2 được dời theo.
+    - Pad nguồn nằm trên vùng khác net: F1.2; R20.1 và U4.15 (đi dây mảnh); D5.2 nằm vắt mép dưới của +V_USB (y 67,6).
   - **2026-12-01 – phủ kín In2:** 5 vùng chia nhau toàn bộ lớp In2, giữa các vùng chỉ còn khe 0,3 mm. Phần trước đây là vùng P+ (BMS) nay thuộc +V_USB; phần trước đây là vùng +5V (sau buck) nay thuộc VSYS.
   - Chỉ còn F1.2 (P+) nằm trên vùng khác net. Theo quyết định của người thiết kế, P+ (F1.2 → vùng P+) và +5V (L2.2 → L3.1, C20/C21, U5 FB) đi dây ở F.Cu/B.Cu.
   - Board đã bỏ hết dây; người thiết kế sẽ tự đi dây.

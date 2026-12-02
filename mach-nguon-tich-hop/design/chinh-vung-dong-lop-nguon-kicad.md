@@ -23,7 +23,9 @@ Muốn tự chỉnh ranh giới các vùng đồng trên lớp nguồn In2 thì 
 | Pad connections | Thermal relief: khe 0,3 mm, nhánh 0,5 mm | Rule trong `.kicad_dru` ép via nối liền (solid), pad xuyên lỗ dùng thermal |
 | Priority | 0 cho tất cả | Không có vùng nào đè lên vùng nào |
 
-**Tọa độ:** gốc board trong KiCad nằm ở (100; 100). Một điểm ghi (20; 68) trong tài liệu này sẽ hiện trong KiCad là X = 120, Y = 168.
+**Tọa độ:** từ 2026-12-02, người thiết kế đã dời board, nên gốc board (góc trên-trái Edge.Cuts) trong KiCad nằm ở **(194,825; 52,05)**. Một điểm ghi (20; 68) trong tài liệu này sẽ hiện trong KiCad là X = 214,825, Y = 120,05.
+
+**Khi dời cả board:** phải chọn cả vùng đồng (In1 GND và các vùng In2) để chúng dời cùng. Nếu không, vùng nằm ra ngoài board. Lần dời ngày 2026-12-02 bị đúng lỗi này: 6 vùng In1/In2 lệch (−57,15; −2,55) mm so với board và đã được dời lại.
 
 ### Cách 1 – Kéo góc vùng (giữ khe 0,3 mm)
 1. Ở bảng Appearance, chọn lớp **In2.Cu**. Có thể ẩn F.Cu/B.Cu để dễ nhìn.
@@ -68,6 +70,14 @@ Muốn tự chỉnh ranh giới các vùng đồng trên lớp nguồn In2 thì 
   - **Lưỡi +V_USB tới R20.1** (x 12,7–14, y 68–75,5): sát D5.1 (VSYS).
   - **Ranh P+/VSYS ở x 20/20,3:** chân S và D của Q3 nằm hai bên.
 - **Sau khi tự sửa vùng trên board, hãy báo lại.** Script tôi dùng để dựng board sẽ ghi đè thay đổi tay nếu chạy lại. Lần sau tôi sẽ đọc vùng từ board, không dựng lại từ script.
+
+### Sau khi kéo góc: nắn thẳng cạnh
+- Kéo góc bằng tay dễ để lại **gấp khúc nhỏ** (0,1–0,5 mm) hoặc cạnh hơi xiên (ví dụ x 153,002 → 152,972). Những chỗ này làm vùng đổ ra răng cưa và khó canh khe.
+- Cách tránh:
+  - bật lưới 0,1 mm và chế độ bắt điểm theo lưới;
+  - kéo cả **cạnh** (chấm giữa cạnh), thay vì kéo từng góc;
+  - xóa các góc thừa nằm trên một đường thẳng (*Remove Corner*).
+- Kiểm tra: chọn vùng rồi nhấn **E**. Các tọa độ góc phải trùng nhau theo từng cặp X hoặc Y.
 
 ## Cần kiểm tra thêm
 - ❓ Nếu chuyển sang cách 2 (priority), cần chạy lại DRC xem có vùng nào bị khoét quá mảnh (< 0,25 mm) không.
