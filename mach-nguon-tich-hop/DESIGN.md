@@ -457,14 +457,16 @@ Theo [DS:LM2596] mục 9.1.6: cuộn 1–5 µH điện trở DC thấp + tụ ES
 - **Trạng thái hiện tại:** vùng đã đổ kín; chưa có dây và via; bốn vùng +3V3, P+, VSYS, +5V_OUT còn báo "isolated copper" vì chưa có via. Sẽ hết khi đi dây và đặt via.
 
 ### 10.2 Lỗ bắt vít và xếp chồng
+Cập nhật 2026-12-02: board dài 90,5 mm. Board cảm biến nay chồng lên **phần dưới** board nguồn, bắt vào 4 lỗ MH3–MH6.
+
 | Lỗ | Tọa độ tâm (mm, từ góc trên-trái) | Ghi chú |
 |---|---|---|
-| MH1 | (4,336; 4,336) | Trùng H1 board cảm biến |
-| MH2 | (46,464; 4,336) | Trùng H2 |
-| MH3 | (4,336; 40,640) | Trùng H3 |
-| MH4 | (46,464; 40,640) | Trùng H4 |
-| MH5 / MH6 | (4,336; 99,664) / (46,464; 99,664) | Đỡ đầu còn lại; luôn cách mép dưới 4,336 mm |
+| MH1 / MH2 | (4,262; 4,5) / (12,762; 4,5) | Do người thiết kế đặt, không thuộc mẫu board cảm biến |
+| MH3 / MH4 | (4,336; 50,060) / (46,464; 50,060) | Mẫu board cảm biến, hàng trên |
+| MH5 / MH6 | (4,336; 86,364) / (46,464; 86,364) | Mẫu board cảm biến, hàng dưới; cách mép dưới 4,136 mm |
 
+- Mẫu lỗ đúng **42,128 × 36,304 mm**, như board cảm biến. Cột x 4,336 / 46,464 khớp hai mép trái/phải.
+- Mẫu nằm thấp hơn vị trí bám mép dưới 0,2 mm, để MH4 tránh L1 (còn khe 0,1 mm giữa hai courtyard). Vì vậy board cảm biến thò quá mép dưới board nguồn 0,2 mm.
 - Footprint `MountingHole_2.7mm_M2.5_DIN965_Pad` (khoan 2,7 mm, pad 4,7 mm, nối GND), giống board cảm biến. Khoảng cách lỗ **42,128 × 36,304 mm**.
 - Board cảm biến chồng lên đoạn 0–45 mm. Phía dưới có J2, J6 (cầu đấu) và SW1 → dùng **trụ đồng M2.5 cao khoảng 15 mm** ❓ (kiểm chiều cao thực của cầu đấu). Gạt SW1 về 20 V trước khi lắp board cảm biến.
 

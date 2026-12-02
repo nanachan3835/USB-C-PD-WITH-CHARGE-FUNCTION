@@ -144,6 +144,24 @@ Ngoài ra còn 7 điểm cần cải thiện (mức 🟠) và một số điểm
 
 → Muốn MH3/MH4 về đúng mẫu thì phải dời J6 và L1 trước (đây là thay đổi vị trí linh kiện, ngoài phạm vi "chỉ dời lỗ vít"). Lỗ vít **chưa được dời**.
 
+## Lần kiểm tra 4 (2026-12-02) và đặt lỗ vít
+**Bố trí: đạt (không còn mục 🔴).** Board 50,8 × 90,5 mm.
+- Vòng buck: C19 → VIN 4,3 mm; U5 OUT → D6 6,0 mm; GND D6 ↔ GND C19 8,3 mm; L3 → C30 6,5 mm.
+- Vòng sạc: C11 → Q2 4,5 mm; GND D4 ↔ GND C10 5,1 mm.
+- R37 → Q7 6,4 mm. DRC: 0 chồng courtyard, 0 clearance; khớp schematic. Pad nguồn nằm đúng vùng (trừ F1.2, U4.15 đã biết).
+- 🟠 Còn lại:
+  - dây nút SW D6 → L2 13,3 mm, D4 → L1 13,4 mm (nên đổ đồng F.Cu ngắn, rộng);
+  - +5V từ L2 sang L3 dài 10 mm.
+
+**Lỗ vít (chỉ dời MH3–MH6; MH1/MH2 giữ nguyên):**
+- Quét mọi vị trí y của mẫu 42,128 × 36,304 (x cố định 4,336 / 46,464):
+  - Bám đúng mép dưới thì MH4 chồng courtyard L1 0,1 mm.
+  - Dịch xuống 0,2 mm thì hết va chạm.
+- Kết quả:
+  - MH3 (4,336; 50,060), MH4 (46,464; 50,060), MH5 (4,336; 86,364), MH6 (46,464; 86,364).
+  - Đo lại: 42,128 × 36,304 mm đúng mẫu.
+  - DRC trước và sau giống hệt; không linh kiện nào khác bị dời.
+
 ## Áp dụng cho board này
 - **Thứ tự sửa nên làm:**
   1. Lỗ vít MH1–MH4.
