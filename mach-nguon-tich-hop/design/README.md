@@ -13,3 +13,4 @@
 | [tvs-esd-usb-0402-sang-0603.md](tvs-esd-usb-0402-sang-0603.md) | Đổi TVS D1/D2 (USB D+/D−) từ 0402 sang 0603: chọn BTR06D3-TP, so thông số, rủi ro, vị trí mới | — |
 | [chinh-vung-dong-lop-nguon-kicad.md](chinh-vung-dong-lop-nguon-kicad.md) | Hướng dẫn tự chỉnh vùng đồng In2 trong KiCad 10: kéo góc, priority, quy tắc khe/độ rộng, chỗ cần cẩn thận | — |
 | [thu-nho-day-nguon-kicad.md](thu-nho-day-nguon-kicad.md) | Thu nhỏ dây nguồn trong KiCad 10: sửa rule min/opt, net class, đổi dây hàng loạt; bảng độ rộng IPC 10/20 °C cho từng net | — |
+| [doi-0603-sang-0805.md](doi-0603-sang-0805.md) | Đổi R/C 0603 → 0805: ảnh hưởng điện (công suất, DC bias, ESL), bố trí đã giãn, D1/D2 giữ 0603, MPN mới | — |

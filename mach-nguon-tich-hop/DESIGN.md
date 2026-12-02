@@ -84,7 +84,7 @@ Mạch nhận nguồn từ adapter USB-C PD, xin mức **20 V**, rồi:
 
 ## 3. Vùng 1 – Đầu vào USB-C PD (CH224Q, mạch gốc)
 
-Giữ nguyên mạch gốc của FEDEVEL; chỉ đổi footprint điện trở/tụ sang 0603.
+Giữ nguyên mạch gốc của FEDEVEL; chỉ đổi footprint điện trở/tụ (0402 → 0603, rồi 0603 → 0805 ngày 2026-12-02).
 
 ### 3.1 Nguyên lý
 - Adapter USB-C PD ban đầu chỉ cấp **5 V**. CH224Q (U1) là **PD sink controller**: nó nhận diện hướng cắm và giao tiếp với adapter qua **CC1/CC2** (giao thức BMC), rồi chọn một mức PDO. Sau khi adapter đồng ý, VBUS nhảy lên mức đó.
@@ -606,7 +606,7 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 | F1 | Cầu chì 5 A, ≥ 24 V | 1812 | |
 | MH1–MH6 | Lỗ M2.5 có pad | DIN965_Pad | |
 
-- Các R/C còn lại dùng cỡ 0603.
+- Các R/C còn lại dùng cỡ **0805** (đổi từ 0603 ngày 2026-12-02, xem `design/doi-0603-sang-0805.md`). Riêng D1/D2 (TVS USB) giữ 0603 vì kho của fab không có TVS 0805 phù hợp.
 - BOM đầy đủ: `mfg/bom/mach-nguon-tich-hop_bom.csv` (có cột DNP) và `mach-nguon-tich-hop_bom_lap-rap.csv` (chỉ linh kiện cần hàn).
 - Linh kiện không lắp (DNP): R3, R7, R8, R9, J3. J3 dùng footprint chân cắm xuyên lỗ `PinHeader_1x03_P2.54mm_Horizontal` (header cong 90°, mặt dưới, chân ở x 32,36/34,90/37,44 – y 20,7, thân hướng lên mép trên), đổi từ bản SMD ngày 2026-12-01.
 
@@ -618,7 +618,7 @@ Rule trong `mach-nguon-tich-hop.kicad_dru`:
 2. **Adapter PD phải có mức 20 V, ≥ 2,25 A.** Nếu adapter không có mức 20 V: LED lỗi sáng, không sạc, mạch chạy bằng pin.
 3. **USB-C ra luôn có VBUS** → chỉ nối sang thiết bị nhận nguồn.
 4. **NTC RT1/RT2 đang đặt trên board** → đo nhiệt độ board. Muốn bảo vệ nhiệt cho pin thì đưa NTC ra khối pin bằng dây.
-5. **C13/C14 (10 µF / 25 V cỡ 0603)** chỉ còn khoảng 3–4 µF mỗi tụ ở 12,6 V. Nên dùng 1206 nếu có thể.
+5. **C13/C14 (10 µF / 25 V)** nay là cỡ 0805 (trước là 0603). Ở 12,6 V còn khoảng 4–6 µF mỗi tụ, tùy hãng (trước khoảng 3–4 µF). Dùng 1206 thì sẽ tốt hơn nữa.
 6. **Tụ cell và CVCC của BM3451:** datasheet ghi "chịu > 50 V". Bản thiết kế dùng 50 V (pin chỉ 12,6 V). Muốn đúng nguyên văn thì dùng 100 V.
 7. ✅ Đã đối chiếu CH224Q với [DS:CH224] V2.0 (mục 3.1, 3.5). ❓ Datasheet không ghi CH224Q làm gì khi adapter không có mức 20 V. Dự kiến: không đạt áp nên PG = 1, LED lỗi sáng; cần thử thực tế với adapter chỉ có 5/9/15 V.
 8. ❓ **Chiều cao trụ đồng khi xếp chồng** phụ thuộc chiều cao thật của J2/J6.
