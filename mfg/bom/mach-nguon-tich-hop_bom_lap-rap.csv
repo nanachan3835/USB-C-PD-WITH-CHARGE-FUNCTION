@@ -12,7 +12,7 @@
 "C22","10uF 50V","Capacitor_SMD:C_1206_3216Metric","","","","1"
 "C30","100uF 10V","Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B","","","","1"
 "C31","22uF 10V","Capacitor_SMD:C_0603_1608Metric","","","","1"
-"D1,D2","GG0402052R542P","Diode_SMD:D_0402_1005Metric","GG0402052R542P","Kyocera AVX","C1973257","2"
+"D1,D2","BTR06D3-TP","Diode_SMD:D_0603_1608Metric","BTR06D3-TP","TECH PUBLIC","C42436998","2"
 "D3,D4,D5","SS34","Diode_SMD:D_SMA","SS34","","","3"
 "D6","SK54","Diode_SMD:D_SMC","SK54","","","1"
 "D7","SMAJ6.0A","Diode_SMD:D_SMA","SMAJ6.0A","","","1"

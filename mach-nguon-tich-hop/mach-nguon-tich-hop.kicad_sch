@@ -37313,7 +37313,7 @@
 				)
 			)
 		)
-		(property "Value" "GG0402052R542P"
+		(property "Value" "BTR06D3-TP"
 			(at 109.22 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37323,7 +37323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -37334,7 +37334,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C42436998.pdf"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -37356,7 +37356,7 @@
 				)
 			)
 		)
-		(property "MPN" "GG0402052R542P"
+		(property "MPN" "BTR06D3-TP"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -37367,7 +37367,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kyocera AVX"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -37378,7 +37378,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1973257"
+		(property "LCSC" "C42436998"
 			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -41203,7 +41203,7 @@
 				)
 			)
 		)
-		(property "Value" "GG0402052R542P"
+		(property "Value" "BTR06D3-TP"
 			(at 96.52 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41213,7 +41213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -41224,7 +41224,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C42436998.pdf"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -41246,7 +41246,7 @@
 				)
 			)
 		)
-		(property "MPN" "GG0402052R542P"
+		(property "MPN" "BTR06D3-TP"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -41257,7 +41257,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kyocera AVX"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -41268,7 +41268,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1973257"
+		(property "LCSC" "C42436998"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)

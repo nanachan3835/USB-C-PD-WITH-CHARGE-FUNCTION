@@ -12,7 +12,7 @@
 ### Các khối
 | Khối | Linh kiện | Chức năng |
 |---|---|---|
-| Cổng USB-C | J1 (16 pin), C1, C2 100 nF, D1/D2 GG0402052R542P | VBUS → +V_USB; CC1/CC2 → CH224Q; D+/D− (gộp 2 hướng cắm) → DP/DM; D1/D2 chống ESD cho D+/D− |
+| Cổng USB-C | J1 (16 pin), C1, C2 100 nF, D1/D2 BTR06D3-TP (0603) | VBUS → +V_USB; CC1/CC2 → CH224Q; D+/D− (gộp 2 hướng cắm) → DP/DM; D1/D2 chống ESD cho D+/D− |
 | Bộ điều khiển PD | U1 CH224Q, C3 1 µF (VHV) | Thương lượng PD/EPR trên CC; đọc CFG1..3 để chọn áp; PG open-drain |
 | Chọn áp | SW1 DIP 3 vị trí, R4/R5/R6 10 kΩ kéo lên +3V3 | Gạt ON = kéo CFG xuống 0 |
 | Nguồn 3,3 V | U2 TPS70933 (Vin tới 30 V, 150 mA), C6..C9 1 µF | EN chỉ nối tới R9 10 kΩ (NF) xuống GND, **không** nối IN |

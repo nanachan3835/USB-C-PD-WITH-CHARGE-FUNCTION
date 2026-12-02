@@ -111,7 +111,7 @@ Giữ nguyên mạch gốc của FEDEVEL; chỉ đổi footprint điện trở/t
 
   - **Thứ tự khởi động:** CFG1 bị SW1 kéo thẳng xuống GND, còn CFG2/CFG3 có kéo lên nội. Vì vậy mức 20 V được đọc đúng ngay cả khi +3V3 lên chậm hơn VBUS 5 V lúc cắm.
   - VHV có tụ 1 µF (C3) và VBUS nối chung với VHV, đúng yêu cầu của datasheet.
-- **D+/D−** của cả hai hướng cắm được nối chung vào DP/DM của CH224Q (dùng cho các giao thức sạc nhanh cũ). D1, D2 (GG0402052R542P) chống ESD cho hai đường này.
+- **D+/D−** của cả hai hướng cắm được nối chung vào DP/DM của CH224Q (dùng cho các giao thức sạc nhanh cũ). D1, D2 (BTR06D3-TP, vỏ 0603; đổi từ GG0402052R542P 0402 ngày 2026-12-02, xem `design/tvs-esd-usb-0402-sang-0603.md`) chống ESD cho hai đường này.
 - **PG** là ngõ open-drain, tích cực mức thấp; R2 10 kΩ kéo lên +3V3. Khi đã đạt mức áp xin, PG = 0. Khi chưa đạt hoặc lỗi, PG = 1.
 
 ### 3.2 LED lỗi (Q1, LED1, R1)
