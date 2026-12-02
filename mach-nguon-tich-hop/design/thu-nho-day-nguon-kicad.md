@@ -29,7 +29,7 @@ I = 0,048 · ΔT^0,44 · A^0,725, với I tính bằng A, ΔT bằng °C, A là 
 | PWR_VBUS | +V_USB | khoảng 1,8 A (35 W ở 20 V) | 1,0 / 1,4 mm | 0,67 mm | **0,45 mm** |
 | PWR_BATT | P+, BAT+, B− | 2,5 A (5 A ngắn hạn khi ngắt quá dòng) | 1,0 / 1,4 mm | 1,06 mm | **0,70 mm** |
 | PWR_VSYS | VSYS | 1,7 A | 0,65 / 0,8 mm | 0,62 mm | **0,42 mm** |
-| PWR_5V | +5V, +5V_OUT | 2 A (3 A đỉnh) | 0,8 / 1,4 mm | 0,78 mm | **0,52 mm** |
+| PWR_5V | +5V, +5V_OUT | 2 A (3 A đỉnh) | ~~0,8 / 1,4~~ → **0,5 / 0,6 mm** (đã áp dụng 2026-12-02) | 0,78 mm | **0,52 mm** |
 | PWR_SW | CHG_SW, BUCK_SW… | khoảng 2 A hiệu dụng | 0,8 / 1,2 mm | 0,78 mm | **0,52 mm** (nhưng xem lưu ý) |
 | PWR_3V3 | +3V3 | 0,15 A | 0,25 / 0,3 mm | 0,1 mm | **0,2 mm** (giới hạn chế tạo thông thường) |
 | PWR_GND | GND (dây) | tùy chỗ | 0,3 / 0,5 mm | — | 0,3 mm; GND chủ yếu đi qua lớp In1 |
@@ -75,6 +75,14 @@ I = 0,048 · ΔT^0,44 · A^0,725, với I tính bằng A, ΔT bằng °C, A là 
 - **Nên** thu nhỏ: VBUS, VSYS, 5V, 3V3, theo cột "nhỏ nhất nên dùng".
 - **Nên giữ:** PWR_SW, và đoạn B− → Q7 → Q8.
 - Các rule ngoại lệ đã có, không cần sửa: thắt dây 0,25 mm trong courtyard; Kelvin 0,2 mm; BMS_REF 0,3 mm; VUSB_TAP_A 0,3 mm.
+
+### Đã áp dụng cho PWR_5V (2026-12-02)
+- Rule "W 5V / 5V_OUT": `(min 0.5mm) (opt 0.6mm)`, trước là 0,8 / 1,4 mm. Net class PWR_5V: Track Width 0,6 mm.
+- **Tính lại theo IPC-2221** (lớp ngoài 35 µm, 2 A liên tục): dây 0,5 mm nóng thêm khoảng 21 °C, dây 0,6 mm khoảng 16 °C. Đỉnh 3 A chỉ ngắn hạn.
+- **Sụt áp:** dây 0,6 mm dài 20 mm có R ≈ 1,72·10⁻⁸ × 0,02 / (0,6·10⁻³ × 35·10⁻⁶) ≈ 16 mΩ, ở 2 A sụt khoảng 33 mV.
+  - Đoạn từ L3 tới J4 nên ngắn, vì nó cộng thẳng vào sụt áp cáp USB.
+  - Đường chính +5V_OUT vẫn đi qua vùng In2 rộng.
+- **Thử rule:** dây +5V_OUT 0,45 mm bị DRC báo lỗi; dây 0,5 và 0,6 mm qua. Via nguồn vẫn ≥ 0,8/0,4 mm.
 
 ## Cần kiểm tra thêm
 - ❓ Nếu đóng hộp kín, nhiệt độ quanh board cao, thì nên dùng cột "tăng 10 °C" thay cho cột "tăng 20 °C".

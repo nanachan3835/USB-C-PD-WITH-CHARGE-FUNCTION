@@ -73,7 +73,7 @@
 	(constraint track_width (min 0.65mm) (opt 0.8mm)))
 (rule "W 5V / 5V_OUT (2 A, 3 A dinh)"
 	(condition "A.Type == 'Track' && A.NetClass == 'PWR_5V'")
-	(constraint track_width (min 0.8mm) (opt 1.4mm)))
+	(constraint track_width (min 0.5mm) (opt 0.6mm)))
 (rule "W switch nodes (CN3703 1,8 A dinh; LM2596 2,3 A dinh)"
 	(condition "A.Type == 'Track' && A.NetClass == 'PWR_SW'")
 	(constraint track_width (min 0.8mm) (opt 1.2mm)))

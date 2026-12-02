@@ -503,7 +503,7 @@ Cập nhật 2026-12-02: board dài 90,5 mm. Board cảm biến nay chồng lên
 | PWR_VBUS | +V_USB 20 V | 3 A | 1,0 / 1,4 mm | 0,2 mm | 0,8 / 0,4 mm |
 | PWR_BATT | /BAT+, /P+, /B−, /BMS_N, /BMS_MID | 2,5 A (5 A ngắn hạn) | 1,0 / 1,4 mm | 0,2 mm | 0,8 / 0,4 mm |
 | PWR_VSYS | /VSYS | 1,7 A | 0,65 / 0,8 mm | 0,2 mm | 0,8 / 0,4 mm |
-| PWR_5V | +5V, /+5V_OUT | 2 A (3 A đỉnh) | 0,8 / 1,4 mm | 0,15 mm | 0,8 / 0,4 mm |
+| PWR_5V | +5V, /+5V_OUT | 2 A (3 A đỉnh) | **0,5 / 0,6 mm** (2026-12-02, trước 0,8 / 1,4; ở 2 A nóng thêm khoảng 21 / 16 °C) | 0,15 mm | 0,8 / 0,4 mm |
 | PWR_SW | /CHG_SW, /CHG_CSP, Net-(D3-A), /BUCK_SW | 1,8–2,3 A đỉnh | 0,8 / 1,2 mm | 0,25 mm | 0,8 / 0,4 mm |
 
 Rule trong `mach-nguon-tich-hop.kicad_dru` (sau khối giới hạn của nhà sản xuất; rule viết sau thắng rule trước):
