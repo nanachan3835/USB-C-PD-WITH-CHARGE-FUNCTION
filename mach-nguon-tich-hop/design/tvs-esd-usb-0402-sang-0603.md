@@ -54,4 +54,9 @@
   - Hai file BOM trong `mfg/bom/`. BOM được sinh lại, nên dòng J3 cũng cập nhật theo footprint chân cắm đã đổi trước đó.
 
 ## Cần kiểm tra thêm
-- ❓ Chưa có số liệu áp chịu đựng tối đa của chân DP/DM trên CH224Q để so trực tiếp với áp kẹp 9 V.
+- ✅ Đã tra datasheet CH224 V2.0, mục 8.1.1: chân DP, DM, CFG1 của CH224Q chịu tối đa **−0,5…3,8 V**.
+  - Cả con cũ (kẹp 15,5 V) lẫn con mới (kẹp 9 V) đều kẹp cao hơn 3,8 V. Đây là điều bình thường với mọi TVS trên đường tín hiệu: TVS gánh phần lớn năng lượng xung ESD, phần còn lại do diode ESD bên trong chip chịu.
+  - Áp kẹp càng thấp thì phần năng lượng dồn vào chip càng nhỏ. Vì vậy con mới **giảm** rủi ro so với con cũ.
+  - Khi làm việc bình thường, D+/D− ≤ 3,3 V, thấp hơn áp làm việc 5,5 V của TVS, nên TVS không dẫn và không rò.
+- **Kết luận sau khi kiểm rủi ro: không cần thay đổi gì thêm.**
+  - Muốn bảo vệ tốt hơn nữa thì có thể thêm điện trở nối tiếp 22–33 Ω giữa TVS và chân DP/DM. Việc này đổi mạch, nên chưa làm (không thuộc yêu cầu).
