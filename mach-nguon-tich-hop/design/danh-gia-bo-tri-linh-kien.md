@@ -88,6 +88,31 @@ Ngoài ra còn 7 điểm cần cải thiện (mức 🟠) và một số điểm
 - L3 đặt sát L2.2 (4,8 mm).
 - Board ngắn lại còn 97,5 mm.
 
+## Lần kiểm tra 2 (2026-12-02, sau khi người thiết kế sửa)
+| Mục | Lần 1 | Lần 2 | Kết quả |
+|---|---|---|---|
+| Tụ vào CN3703 (C10/C11 → Q2 S) | 22–25 mm | **1,5–3,7 mm** (C10/C11 chuyển xuống mặt dưới, ngay dưới Q2) | 🟢 Đạt |
+| GND D4 ↔ GND C10 | 21,2 mm | 7,0 mm | 🟢 Chấp nhận được (dòng hồi qua via xuống In1) |
+| Shunt R37 → Q7 | 22 mm | **5,9 mm**; R37 → U6.14: 9,9 mm | 🟢 Đạt |
+| J1 cách mép | Vi phạm (x 0,35) | Pad vỏ ở x 2,71; DRC không còn lỗi | 🟢 Đạt |
+| U5 (LM2596) | xoay 180°, C_in cách 19–20 mm | xoay 0°: C19 → VIN 3,9 mm; C18 → VIN 7,3 mm | 🟢 Đạt |
+| **D6 → U5 OUT** | 10,9 mm | **15,8 mm** | 🔴 **Chưa đạt** |
+| L1.2 → R15 | 12,2 mm | 5,8 mm | 🟢 Đạt |
+| Lỗ vít MH1–MH4 | sai mẫu | MH1 (3,76; 4,0), MH2 (47,26; 4,0), MH3 (3,76; 64,5), MH4 (47,26; 64,5), tức mẫu 43,5 × 60,5 mm | ❓ Chưa đối chiếu được với board cảm biến (file của board cảm biến nằm ngoài project này) |
+
+**Còn 1 lỗi nặng: D6 xoay ngược.**
+- D6 đặt ngay dưới U5 (đúng chỗ), nhưng góc 90° làm cathode (BUCK_SW) quay **xuống** (y 91,4), còn anode GND quay lên phía U5.
+- Dòng SW phải chạy từ U5.2 (y 75,7) vòng qua D6 xuống dưới, tức 15,8 mm.
+- Xoay D6 sang −90° thì cathode quay lên: U5.2 → D6.1 còn khoảng 9 mm, gần mức nhỏ nhất với vỏ TO-263 khi D6 nằm dưới U5. Anode GND khi đó quay xuống, cần via GND xuống In1 ngay tại pad.
+
+**Các điểm 🟠 còn lại (chưa sửa):**
+- C30 cách L3.2 khoảng 46 mm.
+- C7–C9 cách chân OUT của U2 8,3–8,7 mm.
+- C26/R33 cách U6 14,6 / 10,5 mm.
+- Tụ bù CN3703 (C15/C17/R17) cách chân COM 8–10,6 mm.
+- C20/C21 cách FB của U5 17 mm. FB chỉ là dây đo, nhưng nên đi xa L2/D6.
+- Có linh kiện ở **mặt dưới** (C10, C11, Q4–Q6, R26–R31), nên phải lắp ráp hai mặt và chi phí tăng.
+
 ## Áp dụng cho board này
 - **Thứ tự sửa nên làm:**
   1. Lỗ vít MH1–MH4.
