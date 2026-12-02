@@ -113,6 +113,37 @@ Ngoài ra còn 7 điểm cần cải thiện (mức 🟠) và một số điểm
 - C20/C21 cách FB của U5 17 mm. FB chỉ là dây đo, nhưng nên đi xa L2/D6.
 - Có linh kiện ở **mặt dưới** (C10, C11, Q4–Q6, R26–R31), nên phải lắp ráp hai mặt và chi phí tăng.
 
+## Lần kiểm tra 3 (2026-12-02, sau khi người thiết kế xếp lại lần 2)
+**Đã đạt thêm:**
+- Tụ bù CN3703 (C15, C17, R17) cách chân COM 2,2–2,4 mm.
+- C26/R33 cách U6 2,7 / 3,3 mm.
+- Tụ ra LDO (C7–C9) cách chân OUT 2,0–3,1 mm; C6 cách VIN 2,0 mm.
+- C3 cách VDD của U1 1,6 mm; D1/D2 cách J1 2,5 mm.
+- Shunt R37 → Q7: 5,9 mm.
+
+**Chưa đạt:**
+| Mục | Số đo | Nên có | Mức |
+|---|---|---|---|
+| DRC: courtyard D2 chồng C1 | 1 lỗi | 0 | 🔴 |
+| U5 OUT → D6 cathode | 11,4 mm | ≤ 9 mm (giới hạn hình học TO-263) | 🟠 |
+| GND của D6 ↔ GND của C19 (vòng nóng buck) | 17,9 mm | ≤ 5–8 mm | 🔴 |
+| D6 → L2.1 | 11,5 mm | ≤ 5 mm | 🟠 |
+| L2.2 → L3.1 (+5V) | 20,3 mm | ≤ 5 mm (trước đó đã có 4,8 mm) | 🟠 |
+| L3.2 → C30 / C31 | 24,7 / 13,6 mm | tụ sau L3 sát L3.2 | 🟠 |
+| GND của D4 ↔ GND của C10 (vòng nóng sạc) | 16,2 mm | ≤ 5–8 mm | 🔴 |
+| C10/C11 → Q2 S | 8,2 / 5,3 mm | ≤ 5 mm | 🟠 |
+| U2.1 (+V_USB) không nằm trên vùng In2 nào | — | phải nằm trên +V_USB | 🟠 Vùng đồng chưa cập nhật theo vị trí mới của vùng 1 |
+
+**Lỗ vít (4 lỗ dưới khớp board cảm biến, mẫu 42,128 × 36,304 mm, bám mép dưới board 97,5 mm):**
+| Lỗ | Hiện tại | Vị trí cần | Va chạm ở vị trí cần |
+|---|---|---|---|
+| MH5 | (4,336; 93,164) | (4,336; 93,164) | Đã đúng |
+| MH6 | (46,464; 93,164) | (46,464; 93,164) | Đã đúng |
+| MH3 | (3,762; 64,500) | **(4,336; 56,860)** | 🔴 Đụng J6 (courtyard x −1,5…9,3, y 46,9…58,1) |
+| MH4 | (47,262; 64,500) | **(46,464; 56,860)** | 🔴 Đụng L1 (courtyard x 36,7…49,9, y 46,6…60,4) |
+
+→ Muốn MH3/MH4 về đúng mẫu thì phải dời J6 và L1 trước (đây là thay đổi vị trí linh kiện, ngoài phạm vi "chỉ dời lỗ vít"). Lỗ vít **chưa được dời**.
+
 ## Áp dụng cho board này
 - **Thứ tự sửa nên làm:**
   1. Lỗ vít MH1–MH4.
