@@ -58,5 +58,23 @@ Thêm vào Custom Rules:
 - **Board có linh kiện ở cả hai mặt** (Q4–Q8, R26–R31, SW1, U1 ở mặt dưới), vì vậy vùng GND phải có ở **cả F.Cu và B.Cu**.
 - **Lỗi via chồng và via quá sát vẫn phải sửa tay:** BAT+ (9,8; 53,5), +5V (28,3; 72,0/72,5), +5V_OUT (12,8–13,8; 79,0). Đổ vùng không sửa được các lỗi này.
 
+### Đã làm (2026-12-03)
+- **Vùng GND_FB:** net GND, F.Cu + B.Cu, phủ cả board.
+  - Priority 0; clearance 0,3 mm; độ rộng tối thiểu 0,25 mm; thermal khe 0,3 / nhánh 0,5 mm; luôn xóa đảo đồng.
+  - **Không** đặt vùng cấm đổ đồng ở khối BMS: trong khối có pad GND (R33.2, R34.2, R36.1) cần vùng bám vào, và lớp In2 ngay dưới khối BMS đã là vùng B−.
+- **Kết quả DRC:**
+  - chỗ chưa nối: 40 → **5**;
+  - via treo: 48 → 2;
+  - không có clearance hay chập mạch mới; dây, via, linh kiện giữ nguyên.
+- **Còn lại:**
+  - **3 mảnh GND chưa có via**, mỗi mảnh cần 1 via 0,6/0,3 sát pad:
+    - **U1.11** (pad GND chính của CH224Q, mặt dưới), KiCad (208,50; 79,50);
+    - R34.2, KiCad (221,00; 106,91);
+    - C5.2, KiCad (211,50; 79,05), pad này chỉ có 1 nhánh thermal.
+  - **2 chỗ chưa nối có từ trước, không phải GND:**
+    - C21.1 (+5V) chưa nối tới via ở (231,5; 145,5);
+    - C18.1 (VSYS) chưa nối tới dây VSYS.
+  - R16.2 cũng chỉ có 1 nhánh thermal.
+
 ## Cần kiểm tra thêm
 - ❓ Sau khi đổ, xem lại khu BMS: đường B− và GND có bị vùng GND len vào giữa các dây đo không.
