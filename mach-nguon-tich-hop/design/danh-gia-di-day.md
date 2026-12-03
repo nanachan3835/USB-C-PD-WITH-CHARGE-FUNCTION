@@ -131,6 +131,50 @@ Vị trí linh kiện và phần dây đã đi đã ổn chưa?
 4. **CHG_CSP:** đi thẳng từ R15.1 tới U4.13, song song với dây R15.2 → U4.14.
 5. **Nhóm cân bằng và CELL/BAT+:** như mục trên (chuyển Q4–Q6, R26–R31 sang bên trái).
 
+## Phương án xử lý các dây dài (2026-12-03, chưa thực hiện)
+Dữ kiện để chọn phương án:
+- Mặt dưới board **hoàn toàn trống**.
+- Mặt trên vùng trái (x 0–20, y 18–41) **không còn ô trống 8 × 4 mm** nào.
+
+### A. Nhóm cân bằng ở xa (CELL1, CELL2, BAT+, BAL3–5 dài 25–63 mm)
+| Phương án | Cách làm | Ưu | Nhược |
+|---|---|---|---|
+| **A1. Chuyển nhóm cân bằng xuống mặt dưới, ngay dưới J5/U6** ⭐ | Q4–Q6, R26–R31 đặt ở B.Cu, vùng x 2–18, y 20–37 | Ngắn nhất: mỗi dây ngắn khoảng 25–30 mm; không phải dời gì ở mặt trên; R27/29/31 (0,18 W mỗi con) tản nhiệt tốt ở mặt dưới | Lắp ráp 2 mặt, chi phí tăng; tránh chân xuyên lỗ của J5/J6 |
+| A2. Chuyển sang trái ở mặt trên | Dời C22–C25, R22–R25, C7–C9… để lấy chỗ | Vẫn lắp 1 mặt | Phải xếp lại cả khu trái; dễ làm dài các dây khác |
+| A3. Chuyển J5 sang phải, sát nhóm cân bằng | J5 đặt cạnh Q4–Q6 | Dòng xả 41 mA đi ngắn | Dây đo J5 → R23–R25 → U6 lại dài 25–30 mm; dây pin cân bằng phải kéo ra giữa board |
+| A4. Giữ vị trí, chỉ đi dây lại | CELL/BAT+ ra khỏi In2, sang B.Cu; tách dây đo và dây xả ngay tại J5; vẽ lại vùng rule BMS_REF để dùng dây 0,3 mm | Ít việc nhất | Dây vẫn dài 30–50 mm |
+
+### B. Dây GND tham chiếu B− của BMS vòng xa (C26 48,8 mm, C27 17,5 mm, C24–C25 14,8 mm)
+| Phương án | Cách làm | Ưu | Nhược |
+|---|---|---|---|
+| **B1. Mảng đồng B− cục bộ ở B.Cu dưới U6** ⭐ | Đổ một vùng đồng net /B− ở B.Cu bao C22–C29, RT2, R32, U6; mỗi pad B− hạ 1 via | Đường về ngắn nhất (< 2 mm/pad); thêm lớp chắn nhiễu cho mạch đo | Chiếm chỗ B.Cu dưới U6; nếu chọn A1 thì phải chừa chỗ cho nhóm cân bằng |
+| B2. Đi dây hình sao trên F.Cu | Mỗi pad B− đi thẳng về chân B− gần nhất của U6 (16/17/19/21) | Không cần via | Khu U6 đông dây, khó đi đủ ngắn cho C26/C27 |
+| B3. Xoay tụ cho pad B− quay về U6 | C23–C25, C27–C29 xoay 180° nếu cần | Rút ngắn cả B1 lẫn B2 | Phải đi lại dây tín hiệu của tụ |
+| B4. Đảo B− thành một vùng trên In2 dưới khối BMS | Tách một vùng /B− trên In2 | Mặt đất tham chiếu tốt nhất cho BMS | Đổi cách chia lớp nguồn đã chốt; xẻ thêm khe |
+
+### C. Nút chuyển mạch BUCK_SW (U5.2 → D6 → L2 dài 20,8 mm)
+| Phương án | Cách làm | Ưu | Nhược |
+|---|---|---|---|
+| **C1. Đưa L2 lại sát D6** ⭐ | Dời L2 sang trái/lên để L2.1 cách D6.1 ≤ 3 mm; dời L3/C30 nhường chỗ | Rút ngắn khoảng 10 mm đồng có dV/dt lớn | Phải dời L3, C30 (đầu ra 5 V) và đi lại +5V |
+| C2. Xoay L2 90° | Để L2.1 quay về phía D6 | Ít dời | Chỉ lợi vài mm, tùy hướng |
+| C3. Giữ vị trí, thay dây bằng mảng đồng | Đổ polygon F.Cu nhỏ nhất cho BUCK_SW, rộng 1,5–2 mm | Không dời gì | Chiều dài giữ nguyên, chỉ giảm điện cảm |
+
+### D. Các dây nhỏ
+| Dây | Phương án |
+|---|---|
+| /BMS_CO (Q8.4 → R34, 17,7 mm) | Dời R34 sát Q8.4 (hoặc sát U6.11); R34 là điện trở kéo xuống 10 MΩ, đặt ở đâu trên net cũng được |
+| /CHG_DRV (16,9 mm, B.Cu cắt khe) | Đưa toàn bộ lên F.Cu (có In1 GND làm mặt tham chiếu); nếu còn chỗ thì dời Q2 gần U4 hơn |
+| /CHG_CSP (R15 → U4, 10,1 mm) | Đi thẳng trên F.Cu, song song sát dây P+ R15.2 → U4.14; hoặc xoay R15 để hai pad quay về U4 |
+| /BAT+ chính (1 via ở F1) | Thêm 3–5 via 0,6/0,3 tại F1, hoặc đặt F1 sát J6.1 và đi F.Cu |
+
+### Tổ hợp khuyên dùng
+- **A1 + B1:**
+  - nhóm cân bằng ở mặt dưới bên trái;
+  - mảng B− ở B.Cu dưới U6, chừa chỗ cho nhóm cân bằng ở phía J5.
+- **C1 nếu còn đủ chỗ**, nếu không thì C3.
+- **Toàn bộ mục D.**
+- Nếu muốn **giữ lắp ráp một mặt**: A4 + B2/B3 + C3 + D. Các dây cân bằng vẫn dài, nhưng không sai chức năng (sai số đo khoảng 2,5 mV, thấp hơn ±25 mV của BM3451).
+
 ## Áp dụng cho board này
 - **Thứ tự nên làm:**
   1. Đặt via GND cho mọi pad GND, bắt đầu từ các vòng nóng.
