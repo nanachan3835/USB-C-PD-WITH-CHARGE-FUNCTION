@@ -1,0 +1,9 @@
+design/
+.history/
+.claude/
+*.md
+*.xlsx
+*.pdf
+*.docx
+*.json
+PCB/

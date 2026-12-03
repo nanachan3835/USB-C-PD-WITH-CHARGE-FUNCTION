@@ -8,10 +8,9 @@
 		(title "USB-C Advanced Power Supply (5V-28V)")
 		(date "2026-05-06")
 		(rev "V1.0")
-		(company "FEDEVEL")
-		(comment 1 "Drawn: Robert Feranec")
-		(comment 2 "Ve lai trong KiCad tu SCH_Schematic_2026-11-26.pdf")
-		(comment 3 "CC BY-NC-SA 4.0")
+		(company "D")
+		(comment 1 "NANACHANUWU")
+		(comment 2 "THIS USB-C PD HAS PIN 3S SUPPORT")
 	)
 	(lib_symbols
 		(symbol "+5V_1"
@@ -6422,7 +6421,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "R_1"
@@ -15588,7 +15586,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "mach-nguon-tich-hop:R"
@@ -18722,7 +18719,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -19461,17 +19457,6 @@
 			(justify left)
 		)
 		(uuid "f01b1cb4-09ae-42dd-ad46-df317cc4d1a2")
-	)
-	(text "USB-C Advanced Power Supply (c) 2026 by FEDEVEL\nis licensed under Creative Commons\nAttribution-NonCommercial-ShareAlike 4.0 International\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/"
-		(exclude_from_sim no)
-		(at 38.1 268 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "f2f51f15-b032-46f2-995c-4de8be4e6973")
 	)
 	(junction
 		(at 355.6 195.58)
