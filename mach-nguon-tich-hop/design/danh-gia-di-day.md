@@ -64,6 +64,43 @@ Vị trí linh kiện và phần dây đã đi đã ổn chưa?
 - Độ rộng dây nguồn đúng rule: +5V 2,0 mm; +5V_OUT 0,5–1,2 mm; P+ và BAT+ 1,4 mm; VSYS 0,8 mm; +3V3 0,3 mm.
 - Các vùng In2 không còn bị cô lập.
 
+## Kiểm tra riêng đường BAT+, CELL1, CELL2 (2026-12-03)
+
+### Số đo (đường dây thật, so với khoảng cách thẳng)
+| Net | Tổng dây | Lớp | Đoạn dài nhất | Ghi chú |
+|---|---|---|---|---|
+| /BAT+ | 74,7 mm, rộng 1,4 mm | B.Cu 67,9 + F.Cu 6,8 | F1.1 → R31.1: **63,4 mm** (thẳng 41,6; gấp 1,5 lần) | Bị tách làm 2 phần: nhóm J5.4–R22 **chưa nối** với nhóm J6.1–F1 |
+| /CELL1 | 51,9 mm, rộng 0,254 mm | **In2 41,1** + B.Cu 8,6 + F.Cu 2,2 | J5.2 → R27.1: **49,3 mm** (thẳng 43,7) | |
+| /CELL2 | 37,8 mm, rộng 0,254 mm | **In2 27,3** + B.Cu 8,4 + F.Cu 2,2 | R24.1 → R29.1: 35,4 mm | **J5.3 chưa nối** |
+
+### Nguyên nhân dây dài: nhóm cân bằng nằm sai phía
+- **Bên trái board:** J5 (đầu nối cân bằng, x 2,7), các điện trở đo R23/R24/R25 (x 16,3) và các chân VC3–5, BAL3–5 của U6 (x 19,4).
+- **Bên phải board:** nhóm xả cân bằng Q4–Q6, R26/R28/R30, R27/R29/R31 (x 35–47).
+- Vì vậy mỗi dây CELL1, CELL2, BAT+ đều phải chạy ngang gần hết bề rộng board (36–49 mm). Ba dây BAL3–5 từ U6 sang R26/R28/R30 cũng dài khoảng 25 mm mỗi dây.
+- Phần lớn CELL1/CELL2 lại đi trên **lớp nguồn In2**, xẻ rãnh qua vùng +V_USB và +3V3.
+
+### Ảnh hưởng tính được
+- **Dòng xả cân bằng khoảng 41 mA** (4,2 V / 100 Ω) chạy chung trên dây CELL với dây đo áp cell.
+  - Dây In2 rộng 0,254 mm, dày 15 µm có R ≈ 4,5 mΩ/mm.
+  - Đoạn J5.2 → điểm rẽ sang R23 dài khoảng 13,6 mm, R ≈ 61 mΩ → sai số đo áp cell khoảng **2,5 mV** khi đang xả.
+  - Toàn đường tới R27 khoảng 0,2 Ω → sụt khoảng 8 mV.
+  - Hai mức này **nhỏ** so với sai số ngưỡng của BM3451 (±25 mV), nên **không sai chức năng**. Tuy vậy dây dài vẫn kém: dễ nhiễm nhiễu, tốn chỗ, xẻ rãnh lớp nguồn.
+- 🔴 **Đường dòng chính BAT+ (J6.1 → F1.1, 2,5 A; 5 A khi ngắt quá dòng):**
+  - Đi B.Cu 1,4 mm dài 19,3 mm, rồi lên F1 bằng **đúng 1 via 0,61/0,305 mm** (via ngay trong pad F1).
+  - Một via 0,3 mm chỉ chịu khoảng 0,7–1 A, nên **quá tải** ở 2,5 A.
+  - Cần ≥ 3–4 via (5 via nếu tính 5 A), hoặc đi thẳng trên F.Cu từ J6.1 tới F1.1.
+- 🟠 **Dây BAT+ sang R31 rộng 1,4 mm, dài 37 mm** chỉ để mang 41 mA. Dây phải rộng như vậy vì rule PWR_BATT ép ≥ 1,0 mm (vùng rule BMS_REF đã mất), nên tốn chỗ và xẻ rãnh.
+
+### Đề xuất (chưa sửa gì)
+1. **Chuyển nhóm cân bằng** (Q4–Q6, R26–R31) sang **bên trái, sát J5 và chân BAL/VC của U6**, có thể đặt ở mặt dưới ngay dưới U6/J5. Mỗi dây CELL/BAT+/BAL sẽ ngắn đi khoảng 30 mm.
+2. **BAT+ chính:** thêm via ở F1, hoặc đặt F1 ngay cạnh J6.1 và nối bằng F.Cu.
+3. **Đi dây hình sao tại J5:**
+   - từ mỗi chân J5 tách hai dây riêng, một tới điện trở đo (R23/R24/R25), một tới điện trở xả;
+   - như vậy dòng xả không chạy qua dây đo.
+4. **Đưa CELL1/CELL2 ra khỏi In2**, đi B.Cu.
+5. **Nối J5.3 (CELL2)** và nối nhóm BAT+ J5.4–R22 với J6.1.
+6. Vẽ lại vùng rule BMS_REF, thêm /BAT+, /CELL1, /CELL2 vào rule đó, để các nhánh đo và xả được đi dây 0,3 mm.
+
 ## Áp dụng cho board này
 - **Thứ tự nên làm:**
   1. Đặt via GND cho mọi pad GND, bắt đầu từ các vòng nóng.
