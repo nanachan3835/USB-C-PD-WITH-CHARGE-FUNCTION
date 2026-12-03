@@ -101,6 +101,36 @@ Vị trí linh kiện và phần dây đã đi đã ổn chưa?
 5. **Nối J5.3 (CELL2)** và nối nhóm BAT+ J5.4–R22 với J6.1.
 6. Vẽ lại vùng rule BMS_REF, thêm /BAT+, /CELL1, /CELL2 vào rule đó, để các nhánh đo và xả được đi dây 0,3 mm.
 
+## Quét toàn board tìm dây dài (2026-12-03)
+**Cách đo:**
+- Với mỗi net, nối các pad theo cây khung nhỏ nhất (cặp pad gần nhau), rồi so **dây thật** với **đường thẳng**.
+- Đánh dấu cặp có dây ≥ 1,5 lần đường thẳng và dài hơn ≥ 4 mm, hoặc dây ≥ 15 mm.
+- Phạm vi: 74 net, bỏ GND vì phần lớn chưa nối.
+
+| Mức | Net | Đoạn | Dây thật / thẳng | Vì sao đáng lo |
+|---|---|---|---|---|
+| 🔴 | /B− (GND tham chiếu của BMS) | C26.2 → U6.17 | **48,8 / 9,3 mm (5,2 lần)** | C26 là tụ định thời TOV. Chân GND của nó vòng gần 49 mm mới về U6, nên nhiễu dễ làm sai thời gian trễ |
+| 🔴 | /B− | C27.2 → U6.16 | 17,5 / 4,9 (3,6 lần) | Tụ định thời TOVD, tương tự |
+| 🔴 | /B− | C24.2 → C25.2 | 14,8 / 5,4 (2,7 lần) | GND của tụ lọc áp cell VC4/VC5. Đường về dài thì tụ lọc kém tác dụng, áp đo bị nhiễu |
+| 🟠 | /B− | C22.2 → C23.2 / C27.2 | 9,7–9,9 / 4,5–5,2 (≈ 2 lần) | Tương tự (C22 lọc VCC) |
+| 🔴 | /BUCK_SW (nút chuyển mạch) | U5.2 → L2.1 | **20,8 / 12,5 (1,7 lần)** | Nút có dV/dt lớn; đồng càng dài càng bức xạ nhiễu |
+| 🟠 | /BMS_BAL3–5 | R26/R28/R30 → U6.22/24/26 | 25,2–27,8 / 17–19 | Do nhóm cân bằng nằm bên phải (đã nêu ở mục trên) |
+| 🟠 | /CELL1, /CELL2, /BAT+ | J5/R23/R24 → Q5/Q6/R31 | 29–37 mm | Như mục trên |
+| 🟠 | /BMS_CO (cổng Q8, khóa sạc) | Q8.4 → R34.1 | 17,7 / 9,0 (2,0 lần) | Dây cổng MOSFET trở kháng cao (R34 10 MΩ), dài thì dễ nhiễm nhiễu |
+| 🟠 | /CHG_DRV (cổng Q2) | U4.16 → Q2.4 | 16,9 / 15,2 | Dài sẵn do vị trí; 14,6 mm đi B.Cu cắt khe In2 |
+| 🟠 | /CHG_CSP (dây đo Kelvin) | R15.1 → U4.13 | 10,1 / 6,0 (1,7 lần) | Dây đo dòng sạc nên ngắn và đi cặp với dây P+ |
+| 🟠 | /B− | J5.1 → J6.2 | 19,8 / 11,8 (1,7 lần) | Dây nối hai đầu nối pin, chỉ mang dòng đo |
+| 🟢 | /BMS_TRH, /BMS_NTC, /BMS_VM, /BMS_TOC1/2, /CC1, /CHG_TEMP… | | ≤ 12 mm, ≤ 1,4 lần | Chấp nhận được |
+
+**Tổng theo net:** /B− dài hơn mức tối thiểu **24,9 mm** (114,5 so với 89,6 mm), cao nhất board; tiếp theo là BAL5 +10,8, BAL4 +8,6, CELL1 +7,0, BAL3 +5,9, CHG_CSP +5,3, BUCK_SW +4,6 mm.
+
+**Đề xuất (chưa sửa):**
+1. **GND tham chiếu B− của BMS:** nối các chân B− của tụ quanh U6 (C22–C29, RT2, R32) về các chân B− 16/17/19/21 của U6 theo kiểu **hình sao ngắn**. Hoặc đổ một mảng đồng B− nhỏ ở B.Cu ngay dưới U6 và hạ via từ mỗi pad. Không đi vòng qua J5/J6.
+2. **BUCK_SW:** rút ngắn đoạn U5.2 → D6 → L2. Đặt L2.1 sát D6.1, đổ mảng đồng F.Cu ngắn và rộng.
+3. **BMS_CO:** đặt R34 sát Q8.4 hoặc sát U6.11, đi dây cổng ngắn.
+4. **CHG_CSP:** đi thẳng từ R15.1 tới U4.13, song song với dây R15.2 → U4.14.
+5. **Nhóm cân bằng và CELL/BAT+:** như mục trên (chuyển Q4–Q6, R26–R31 sang bên trái).
+
 ## Áp dụng cho board này
 - **Thứ tự nên làm:**
   1. Đặt via GND cho mọi pad GND, bắt đầu từ các vòng nóng.
