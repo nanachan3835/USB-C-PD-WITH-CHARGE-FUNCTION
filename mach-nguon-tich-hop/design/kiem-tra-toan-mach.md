@@ -70,6 +70,26 @@ Mạch đã chính xác và hoàn thiện chưa? Đường dây và các vòng d
 - BUCK_SW 1,0 mm: đạt rule (≥ 0,8). Nên rộng hơn (1,5–2 mm) và ngắn hơn.
 - Vùng In2: người thiết kế đã thêm vùng **/B−** dưới khối BMS và vùng **+5V** cho khối buck. Không có vùng nào bị cô lập.
 
+## Cập nhật 2026-12-03 (lần 2)
+- **Độ rộng dây:** đã đổi rule (thắt dây tại pad 0,2 mm, vẽ lại các vùng KELVIN_CHG, VUSB_TAP_A, BMS_REF, thêm U1_FAN). 14 lỗi → 0.
+- **Chiều dài dây (bản hiện tại):**
+
+| Mức | Net | Đoạn | Dây / thẳng |
+|---|---|---|---|
+| 🔴 | /BMS_VCC (lọc nguồn U6) | U6.28 → R22.2 | **43,6 / 14,5 mm (3,0 lần)** |
+| 🔴 | /BMS_N (dây đo shunt) | Q7.1 → R36.2 | **34,1 / 12,6 mm (2,7 lần)** |
+| 🔴 | /BMS_N (đường 5 A) | Q7.3 → R37.2 | **18,4 / 7,1 mm (2,6 lần)** |
+| 🟠 | /CFG1 | U1.9 → U3.9 | 28,7 / 16,6 mm |
+| 🟠 | /BAT+ (đường dòng chính) | F1.1 → J6.1 | 18,8 / 17,9 mm, B.Cu 1,4 mm |
+| 🟠 | /CELL1 | Q5.2 → R23.1 | 17,2 / 6,0 mm |
+| 🟠 | /CHG_DRV, /BMS_DOG | | 16,9 / 15,1 mm |
+| 🟠 | /CFG3_SDA, /CFG2_SCL, /PG | | 12–15 mm |
+| 🟠 | /P+ (tụ ra mạch sạc) | C14.1 → R15.2 | 10,4 / 5,0 mm |
+| 🟠 | /USB_P | D1.2 → U1.4 | 9,6 / 5,3 mm |
+| 🟠 | /BUCK_SW | D6.1 → L2.1 | 12,3 mm (như lần trước) |
+
+- **GND:** 40 chỗ chưa nối. Hướng dẫn đổ đồng: `design/do-dong-gnd-mat-f-b.md`.
+
 ## Áp dụng cho board này
 **Thứ tự sửa:**
 1. **GND:** nối 35 pad GND (hoặc đổ GND ở F/B rồi khâu via). Ưu tiên U5, U4, U1, C10/C11/C19, J1, J4, Q8.

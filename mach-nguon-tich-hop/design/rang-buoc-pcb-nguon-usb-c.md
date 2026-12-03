@@ -59,6 +59,18 @@
 - Hai MOSFET bảo vệ mắc ngược chiều nhau (D–D chung) nên đặt "đối đầu" nhau.
 - Điện trở shunt có pad phía dòng vào quay về nguồn dòng (cuộn cảm), pad phía dòng ra quay về tải.
 
+### Cập nhật 2026-12-03: ngoại lệ độ rộng tại chân IC
+- **Rule "Neck-down at component pads":** hạ từ 0,25 xuống **0,2 mm**. Áp cho dây nguồn đi trong courtyard linh kiện, để vào được chân IC bước 0,5–0,65 mm (U1 DFN-10, U4/U6 TSSOP/SSOP, J1 USB-C) mà không chạm chân bên cạnh.
+  - Dây 0,2 mm (đồng 35 µm) chịu khoảng 0,6–0,7 A liên tục. Các đoạn thắt này chỉ dài 1–2 mm, nên không nóng đáng kể.
+- **Vẽ lại 3 vùng rule theo vị trí mới, thêm 1 vùng:**
+  - KELVIN_CHG: x 32–37,2 × y 56,8–61,0 mm;
+  - VUSB_TAP_A: x 33,3–35,0 × y 55,3–59,4 mm;
+  - BMS_REF: x 16,5–21,5 × y 26,5–33,5 mm;
+  - **U1_FAN** (mới): x 9,5–16,0 × y 9,0–15,5 mm, cùng rule "U1 fan-out" cho dây ≥ 0,2 mm.
+  - Tọa độ tính từ góc board.
+- Các vùng chỉ bao quanh chỗ dây đo/dây thoát chân. Đường dòng chính không nằm trọn trong vùng nào, nên vẫn bị kiểm theo net class.
+- **Kết quả:** 14 lỗi độ rộng dây → 0; DRC không thêm lỗi khác.
+
 ## Áp dụng cho board này
 - Net class nằm trong `mach-nguon-tich-hop.kicad_pro`. Rule nằm cuối `mach-nguon-tich-hop.kicad_dru`.
 - Vùng rule trên board:

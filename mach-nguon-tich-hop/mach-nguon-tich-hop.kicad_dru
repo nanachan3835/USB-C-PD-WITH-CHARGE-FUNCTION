@@ -78,10 +78,10 @@
 	(condition "A.Type == 'Track' && A.NetClass == 'PWR_SW'")
 	(constraint track_width (min 0.8mm) (opt 1.2mm)))
 
-# --- Ngoai le: that co chai tai pad nho (chi trong courtyard linh kien) ---
+# --- Ngoai le: that co chai tai pad nho (chi trong courtyard linh kien); 0,2 mm cho chan IC buoc 0,5-0,65 mm (2026-12-03) ---
 (rule "Neck-down at component pads"
 	(condition "A.Type == 'Track' && (A.NetClass == 'PWR_VBUS' || A.NetClass == 'PWR_BATT' || A.NetClass == 'PWR_5V' || A.NetClass == 'PWR_VSYS' || A.NetClass == 'PWR_SW' || A.NetClass == 'PWR_GND' || A.NetClass == 'PWR_3V3') && A.intersectsCourtyard('*')")
-	(constraint track_width (min 0.25mm)))
+	(constraint track_width (min 0.2mm)))
 # --- Ngoai le: day do Kelvin cua CN3703 (CSP/BAT tai R15) ---
 (rule "Kelvin sense traces"
 	(condition "A.Type == 'Track' && (A.NetName == '/CHG_CSP' || A.NetName == '/P+') && A.enclosedByArea('KELVIN_CHG')")
@@ -126,3 +126,8 @@
 (rule "USB-C SMD pads solid"
 	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J4'))")
 	(constraint zone_connection solid))
+
+# --- Ngoai le: day thoat chan CH224Q (U1, DFN buoc 0,5 mm, mat duoi) ngay ngoai courtyard (2026-12-03) ---
+(rule "U1 fan-out"
+	(condition "A.Type == 'Track' && A.enclosedByArea('U1_FAN')")
+	(constraint track_width (min 0.2mm)))

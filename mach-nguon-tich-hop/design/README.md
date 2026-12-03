@@ -17,3 +17,4 @@
 | [danh-gia-bo-tri-linh-kien.md](danh-gia-bo-tri-linh-kien.md) | Đánh giá bố trí linh kiện hiện tại (chỉ kiểm tra): 4 lỗi nặng (lỗ vít, vòng buck LM2596, tụ vào CN3703, shunt R37), điểm cần cải thiện, điểm tốt | — |
 | [danh-gia-di-day.md](danh-gia-di-day.md) | Đánh giá dây người thiết kế tự đi (lần 1): GND chưa nối, via nguồn sai rule, vùng rule bị mất, dây trên In2, dây B.Cu cắt khe | — |
 | [kiem-tra-toan-mach.md](kiem-tra-toan-mach.md) | Kiểm tra độ chính xác và hoàn thiện toàn mạch sau đi dây: GND chưa nối 35 pad, via chồng, dây đo BMS_N/VCC dài, lỗi DRC | — |
+| [do-dong-gnd-mat-f-b.md](do-dong-gnd-mat-f-b.md) | Hướng dẫn đổ đồng GND F.Cu/B.Cu trong KiCad 10: thiết lập vùng, khu BMS dùng B−, pad công suất solid, khâu via | — |
