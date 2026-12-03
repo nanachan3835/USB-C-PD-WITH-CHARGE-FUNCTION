@@ -110,10 +110,10 @@
 	(constraint via_diameter (min 0.6mm))
 	(constraint hole_size (min 0.3mm))
 	(constraint annular_width (min 0.15mm)))
-(rule "Via power 0,8/0,4"
+(rule "Via power 0,6/0,3"
 	(condition "A.Type == 'Via' && (A.NetClass == 'PWR_VBUS' || A.NetClass == 'PWR_BATT' || A.NetClass == 'PWR_5V' || A.NetClass == 'PWR_VSYS' || A.NetClass == 'PWR_SW')")
-	(constraint via_diameter (min 0.8mm))
-	(constraint hole_size (min 0.4mm)))
+	(constraint via_diameter (min 0.6mm))
+	(constraint hole_size (min 0.3mm)))
 
 # --- Noi vao vung dong ---
 (rule "Vias solid to planes"

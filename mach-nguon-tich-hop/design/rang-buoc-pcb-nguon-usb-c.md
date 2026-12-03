@@ -9,7 +9,7 @@
 - **Độ rộng dây:** mỗi mức dòng có một net class, độ rộng tính theo IPC-2221 (lớp ngoài 1 oz, tăng 10 °C).
   - Dây nhỏ hơn mức min thì DRC báo lỗi.
   - Có hai ngoại lệ có kiểm soát: thắt dây trong courtyard (0,25 mm) và dây đo Kelvin trong vùng rule (0,2 mm).
-- **Via:** via nguồn 0,8/0,4 mm, chịu khoảng 1 A mỗi via.
+- **Via:** via nguồn tối thiểu 0,6/0,3 mm (hạ từ 0,8/0,4 ngày 2026-12-03). Via 0,3 mm mạ 25 µm chịu khoảng 0,7–1 A, nên đặt số via ≥ dòng (A).
 - **Clearance:** nút chuyển mạch cách dây đo ≥ 0,5 mm.
 - **Kiểm tra:** chèn dây/via cố ý đúng và sai vào bản sao board, rồi chạy DRC. Rule phải bắt đúng chỗ sai và không báo oan chỗ đúng.
 
@@ -31,7 +31,7 @@
 
 ### Via
 - Lỗ 0,3 mm chịu khoảng 0,7–0,9 A; lỗ 0,4 mm chịu khoảng 0,9–1,1 A (thành lỗ mạ 18–25 µm, ΔT 10 °C).
-- Số via ≥ dòng (A) ÷ 1 A. Ví dụ đoạn 3 A cần ≥ 3 via 0,8/0,4.
+- Số via ≥ dòng (A) ÷ 0,7–1 A. Ví dụ đoạn 3 A cần ≥ 3–4 via 0,6/0,3 (hoặc ≥ 3 via 0,8/0,4).
 - Nối via vào vùng đồng kiểu solid để không có chân thermal hẹp làm thắt dòng.
 
 ### Ngoại lệ có kiểm soát

@@ -527,7 +527,7 @@ Rule trong `mach-nguon-tich-hop.kicad_dru` (sau khối giới hạn của nhà s
       - +V_USB 0,3 mm trong TAP_A, TAP_B và hành lang.
   - DRC board thật sau Giai đoạn 1: không có lỗi mới.
 - **Khoảng cách nút chuyển mạch:** dây và vùng đồng của PWR_SW cách các dây đo ≥ 0,5 mm. Dây đo gồm BMS_VC3–5, CHG_COM1/2/3, Net-(C16-Pad1), CHG_TEMP, BMS_NTC, BMS_TRH, CC1/CC2, CC1_OUT/CC2_OUT, USB_P/N.
-- **Via:** mọi via ≥ 0,6/0,3 mm, vành ≥ 0,15 mm. Via net nguồn (VBUS, BATT, 5V, VSYS, SW) ≥ 0,8/0,4 mm (khoảng 1 A mỗi via). Đoạn 3 A cần ≥ 3 via, đoạn 2 A cần ≥ 2 via.
+- **Via:** mọi via ≥ 0,6/0,3 mm, vành ≥ 0,15 mm. Via net nguồn (VBUS, BATT, 5V, VSYS, SW) ≥ **0,6/0,3 mm** (hạ từ 0,8/0,4 ngày 2026-12-03, theo yêu cầu của người thiết kế; khoảng 0,7–1 A mỗi via). Mỗi đoạn cần số via ≥ dòng (A): 3 A cần ≥ 3–4 via, 2 A cần ≥ 2–3 via. Cột via của bảng net class (0,8/0,4) chỉ là kích thước mặc định khi đặt via mới, không phải mức tối thiểu.
 - **Nối vùng đồng:** via nối thẳng vào vùng (solid). Pad xuyên lỗ dùng thermal: chân ≥ 0,5 mm, khe ≥ 0,3 mm. Pad SMD của J1/J4 nối solid.
 - **Vùng U1 (CH224Q DFN-10):** clearance 0,15 mm.
 - **Giới hạn nhà sản xuất:** dây/khe ≥ 0,09 mm; lỗ via ≥ 0,2 mm; lỗ PTH tới đồng ≥ 0,28 mm.

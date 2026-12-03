@@ -32,6 +32,7 @@ Vị trí linh kiện và phần dây đã đi đã ổn chưa?
   - +V_USB: 5;
   - BAT+: 3.
 - Mỗi via 0,3 mm (mạ 25 µm) chịu khoảng 1 A. Các net này đã có nhiều via song song (ví dụ +5V có 12 via cho 2 A), nên **về dòng thì đủ**.
+- **Đã xử lý (2026-12-03):** theo cách (b), rule hạ xuống 0,6/0,3 mm, nên 84 lỗi via đã hết.
 - **Hai cách xử lý:**
   - (a) đổi các via này sang 0,8/0,4 bằng *Edit → Edit Track & Via Properties*;
   - (b) giữ 0,61/0,305 và hạ rule via nguồn xuống 0,6/0,3, với điều kiện mỗi đoạn có số via ≥ dòng (A).
