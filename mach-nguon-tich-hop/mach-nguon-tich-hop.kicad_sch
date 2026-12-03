@@ -19008,17 +19008,6 @@
 		)
 		(uuid "1fe5c8a0-a5a0-448d-8643-1c26d9ac1c9d")
 	)
-	(text "Design note:\nCC2 pull down resistor should not be needed if the right cable is used.\nBefore fitting this resistor, be sure you know what you are doing."
-		(exclude_from_sim no)
-		(at 62 138 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "22dad1c7-2400-47d7-b6dc-29d41ca1959c")
-	)
 	(text "+3V3 Power"
 		(exclude_from_sim no)
 		(at 38.1 152.4 0)
@@ -19103,17 +19092,6 @@
 		)
 		(uuid "53b61b86-c7c7-471f-9619-2d06ff3c3e20")
 	)
-	(text "Design note:\nAdapter present: Vg(Q3) = +V_USB > VSYS -> Q3 off, LM2596 runs from the adapter, the charger can terminate.\nAdapter removed: R21 pulls the gate low -> Q3 on, LM2596 runs from P+."
-		(exclude_from_sim no)
-		(at 430 210 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "57017e37-3d58-4926-8224-2a11b4a29ce7")
-	)
 	(text "DOIN/COIN"
 		(exclude_from_sim no)
 		(at 202 306 0)
@@ -19139,17 +19117,6 @@
 		)
 		(uuid "658eb91d-e8bf-4bf3-aec2-eeb1fb936bd6")
 	)
-	(text "Design note:\nThe unfitted resistors on CFG1 are for experimenting"
-		(exclude_from_sim no)
-		(at 196 138 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "691c1149-247c-47b1-b5ce-441490e3cc99")
-	)
 	(text "9V"
 		(exclude_from_sim no)
 		(at 304.8 194.31 0)
@@ -19160,17 +19127,6 @@
 			(justify left)
 		)
 		(uuid "6b706f6f-8aac-4987-94e9-b07effddb936")
-	)
-	(text "MH1-MH4: M2.5, pattern 42.128 x 36.304 mm = AIR_QUALITY_SENSOR board (stacking). MH5/MH6: far-end support."
-		(exclude_from_sim no)
-		(at 28 258.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6d5e8ff9-1720-46df-b0c0-d35125650d6b")
 	)
 	(text "Voltage LED Indicators"
 		(exclude_from_sim no)
@@ -19277,17 +19233,6 @@
 		)
 		(uuid "80966731-2dbc-4609-9b88-82092b543fa2")
 	)
-	(text "Design note:\nSW1 must be set to 20V (CFG1=0, CFG2=1, CFG3=1): CN3703 needs VCC >= 15V to reach 12.6V, max 28V.\nEOC to GND: IEOC = 1.278*(14350+0)/(RCS*1e6) = 0.14A. Connect battery first, then the adapter."
-		(exclude_from_sim no)
-		(at 430 160 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8bee86be-84bb-4d70-b776-466a48ef636e")
-	)
 	(text "USB-C Connector"
 		(exclude_from_sim no)
 		(at 38.1 48.26 0)
@@ -19385,17 +19330,6 @@
 		)
 		(uuid "bf3e4253-12fb-4353-86ca-c079b25329bc")
 	)
-	(text "Design note:\nSystem GND = P- (after Q7/Q8). B- exists only inside this block: never tie B- to GND elsewhere.\nBM3451 GND pin must never float: plug the B- wire first. Rsense R37 and VC3..VC5 are Kelvin-routed.\nThresholds (VJDC): OV 4.30V / 4.20V, UV 2.50V / 2.70V, balance 4.12V, OC1 4A (0.2s), short 32A (300us)."
-		(exclude_from_sim no)
-		(at 30 392 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c5a91f2f-0e61-4530-8607-8fad785e90a2")
-	)
 	(text "Cell balancing (bleed ~41 mA/cell)"
 		(exclude_from_sim no)
 		(at 259 299.3 0)
@@ -19409,17 +19343,6 @@
 			(justify left)
 		)
 		(uuid "c5abfdf3-c987-48ee-a0d5-aea8cb4f7594")
-	)
-	(text "Post LC filter (outside the FB loop): L3 2.2uH (Isat >= 3.5A, DCR < 25mR), C30 polymer. fc ~ 10 kHz -> about -47 dB at 150 kHz; polymer ESR damps the peak.\nUSB-C 5V source: Rp 22k on CC1/CC2 = 1.5A advertisement. VBUS is always on: connect only to a sink (the sensor board)."
-		(exclude_from_sim no)
-		(at 430 327 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d413e9fe-2b13-4a12-9063-f64275b7f384")
 	)
 	(text "28V"
 		(exclude_from_sim no)
@@ -39250,7 +39173,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 541.02 323.85 0)
+			(at 540.004 324.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42055,7 +41978,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 548.64 323.85 0)
+			(at 547.624 324.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43297,7 +43220,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 548.64 323.85 0)
+			(at 547.624 324.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
