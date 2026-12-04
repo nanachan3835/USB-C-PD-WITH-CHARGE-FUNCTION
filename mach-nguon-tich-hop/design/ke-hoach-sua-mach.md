@@ -56,6 +56,36 @@ Mạch hiện tại còn phải sửa gì, và sửa theo thứ tự nào cho h�
 2. **Giai đoạn B:** B1–B3 chỉ là thêm via, làm ngay. B4–B5 phải dời linh kiện, nên đi lại một ít dây. Chạy DRC.
 3. **Giai đoạn C:** dời R22, R36; đi lại dây đo; dọn in lụa. Chạy DRC, rồi xuất Gerber và kiểm tra (skill kicad-export / kicad-gerbers).
 
+## Kiểm tra via và dây nguồn (2026-12-04)
+**Rule U1:**
+- "U1 fan-out" nay bám theo **courtyard của U1** (vùng U1_FAN đã bị xóa khỏi board), áp cho mọi dây, kể cả +V_USB: tối thiểu **và mặc định 0,2 mm**.
+- Khi kéo dây từ chân U1, bộ đi dây tự lấy 0,2 mm, không lấy 1,4 mm của nhóm VBUS.
+- Đã thử: dây 0,2 mm nối U1.1 (+V_USB) với via ở (14,8; 12,0). Sau khi đổ vùng, không còn lỗi độ rộng hay clearance, và không còn chỗ chưa nối.
+
+**Dây nguồn:** không có đoạn nào nằm ngoài courtyard/vùng rule mà mảnh hơn mức IPC-2221 cần cho dòng thật (tính tăng 20 °C).
+- VSYS, +5V, +5V_OUT đi hoàn toàn trên F.Cu.
+- /BMS_N (22 mm) và /BAT+ (15 mm) có đoạn đi trên In2. Đây là dây đo, không phải đường dòng chính, nhưng xẻ rãnh vào vùng In2. Nên chuyển sang B.Cu.
+
+**Via:**
+- 282 via: 274 via 0,61/0,305 và 8 via 0,8/0,4 mm, đều đạt rule ≥ 0,6/0,3.
+- Mỗi via 0,3 mm tính khoảng 0,8 A.
+
+| Điểm phải chuyển lớp | Dòng | Cần | Có (≤ 3 mm) | Kết luận |
+|---|---|---|---|---|
+| /BMS_N: R37.2 (mặt trên) → Q7 S (mặt dưới) | 2,5 A (5 A ngắn hạn) | ≥ 4 | 3 | 🔴 Thêm 1–3 via |
+| /BAT+ tại F1.1 (J6 → B.Cu → F1) | 2,5 A | ≥ 4 | 3 cái khác vị trí, cộng **1 cái chồng trùng**, và 2 cái cách nhau 0,5 mm | 🔴 Xóa via trùng, giãn ≥ 1 mm, thêm 1 via |
+| /P+ tại R15.2 (dòng sạc đi qua In2 tới F1/Q3) | 1,6 A | ≥ 2 | 1 | 🟠 Thêm 1–2 via |
+| +V_USB tại J1 VBUS (xuống In2) | 1,8 A | ≥ 3 | 1 | 🟠 Thêm 2 via |
+| GND tại Q8 S (mặt dưới) | 2,5 A | ≥ 4 | 0 (dòng đi qua vùng B.Cu tới via xa hơn) | 🟠 Thêm 4 via sát chân S |
+| GND tại C10.2 (tụ vào mạch sạc) | xung | ≥ 2 | 0 | 🟠 Thêm 2 via |
+| GND tại J1, J4 (cổng USB) | 2 A | ≥ 3 | 0 (qua vùng F.Cu) | 🟠 Thêm 2–3 via mỗi cổng |
+| Đã đủ | | | | Tab U5 (6), D6 (6), D4 (6), C19 (2), C18 (6), L2/L3 (4–6), C10.1 (3), Q3 S (3) |
+
+**Lỗi via DRC còn lại:**
+- `holes_co_located`: 2 via BAT+ trùng ở (9,8; 53,5);
+- `hole_to_hole` (lỗ cách < 0,25 mm): BAT+ (9,8; 53,0/53,5), +5V (36,8; 71,0/71,5), +5V_OUT (12,8 / 13,3 / 13,8; 79,0);
+- via treo: BAT+ (10,7; 30,0), Net-(U3-X4) (25,4; 21,0).
+
 ## Áp dụng cho board này
 - **Lắp ráp hai mặt:** mặt dưới có C22, Q4–Q8, R26–R31, SW1, U1 (CH224Q vỏ DFN). Khi đặt hàng phải chọn lắp hai mặt.
 - **Phần tôi làm được ngay mà không đụng dây đã đi:** A1–A9 và B1–B3 (thêm, xóa via; dời MH6). B4–B5 và C1–C2 cần dời linh kiện; anh/chị quyết định trước.

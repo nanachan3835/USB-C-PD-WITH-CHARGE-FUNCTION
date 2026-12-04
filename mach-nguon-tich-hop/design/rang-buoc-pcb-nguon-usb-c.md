@@ -70,6 +70,7 @@
   - Tọa độ tính từ góc board.
 - Các vùng chỉ bao quanh chỗ dây đo/dây thoát chân. Đường dòng chính không nằm trọn trong vùng nào, nên vẫn bị kiểm theo net class.
 - **Kết quả:** 14 lỗi độ rộng dây → 0; DRC không thêm lỗi khác.
+- **2026-12-04:** rule "U1 fan-out" đổi điều kiện thành `A.intersectsCourtyard('U1') || A.enclosedByArea('U1_FAN')`, thêm `(opt 0.2mm)`. Lý do: vùng U1_FAN đã bị xóa, và độ rộng mặc định 1,4 mm của nhóm VBUS làm bộ đi dây không vào được pad 0,2 mm của CH224Q.
 
 ## Áp dụng cho board này
 - Net class nằm trong `mach-nguon-tich-hop.kicad_pro`. Rule nằm cuối `mach-nguon-tich-hop.kicad_dru`.

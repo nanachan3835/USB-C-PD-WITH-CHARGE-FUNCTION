@@ -127,7 +127,7 @@
 	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J4'))")
 	(constraint zone_connection solid))
 
-# --- Ngoai le: day thoat chan CH224Q (U1, DFN buoc 0,5 mm, mat duoi) ngay ngoai courtyard (2026-12-03) ---
+# --- Ngoai le: moi day cham courtyard U1 (CH224Q DFN-10, pad 0,2 mm, buoc 0,4 mm), ke ca +V_USB: toi thieu va mac dinh 0,2 mm (2026-12-03) ---
 (rule "U1 fan-out"
-	(condition "A.Type == 'Track' && A.enclosedByArea('U1_FAN')")
-	(constraint track_width (min 0.2mm)))
+	(condition "A.Type == 'Track' && (A.intersectsCourtyard('U1') || A.enclosedByArea('U1_FAN'))")
+	(constraint track_width (min 0.2mm) (opt 0.2mm)))
