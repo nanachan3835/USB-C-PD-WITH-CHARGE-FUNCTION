@@ -1,0 +1,13 @@
+﻿Reference planes: 14 void crossing(s), 0 on one of two reference layers, 10 reference change(s), 50.121 mm of 363.381 mm of referenced signal track over no pour copper; 5 pass(es) over one via's, hole's or pad's clearance (36.779 mm), not counted as voids; 379.981 mm on layers with no poured neighbour
+  /BMS_N: 4 crossing(s), 1 change(s), 12.686 mm over no copper
+  /USB_P: 2 crossing(s), 2 change(s), 1.279 mm over no copper
+  /BAT+: 2 crossing(s), 1 change(s), 14.572 mm over no copper
+  /CFG2_SCL: 1 crossing(s), 2 change(s), 0.754 mm over no copper
+  /CFG3_SDA: 1 crossing(s), 2 change(s), 0.497 mm over no copper
+  /CHG_DRV: 1 crossing(s), 1 change(s), 0.975 mm over no copper
+  /CFG1: 1 crossing(s), 1 change(s), 0.688 mm over no copper
+  /BMS_TRH: 1 crossing(s), 0 change(s), 2.470 mm over no copper
+  /BMS_NTC: 1 crossing(s), 0 change(s), 2.054 mm over no copper
+  /BMS_MID: 0 crossing(s), 0 change(s), 6.752 mm over no copper
+  /BMS_CO: 0 crossing(s), 0 change(s), 6.044 mm over no copper
+  /BMS_BD3: 0 crossing(s), 0 change(s), 1.350 mm over no copper

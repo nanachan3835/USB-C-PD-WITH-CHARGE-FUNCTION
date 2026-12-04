@@ -1,0 +1,452 @@
+{
+  "board": "D:\\PROTEUS AND ALTIUM AND MATLAB\\DO-AN-TOT-NGHIEP\\air-quality-sensor\\hardware\\pcb\\mach-nguon-tich-hop\\backup\\ana\\mach-nguon-tich-hop.kicad_pcb",
+  "nets": null,
+  "patterns_matching_no_net": [],
+  "distance_mm": 2.0,
+  "gnd_net": "GND",
+  "signal_vias": 50,
+  "power_vias": 114,
+  "power_nets": {
+    "+3V3": {
+      "vias": 10,
+      "why": "its name reads as a supply rail"
+    },
+    "+5V": {
+      "vias": 30,
+      "why": "its name reads as a supply rail"
+    },
+    "+V_USB": {
+      "vias": 26,
+      "why": "the board pours it"
+    },
+    "/+5V_OUT": {
+      "vias": 11,
+      "why": "its name reads as a supply rail"
+    },
+    "/B-": {
+      "vias": 19,
+      "why": "the board pours it"
+    },
+    "/BMS_VCC": {
+      "vias": 2,
+      "why": "its name reads as a supply rail"
+    },
+    "/P+": {
+      "vias": 6,
+      "why": "the board pours it"
+    },
+    "/VSYS": {
+      "vias": 10,
+      "why": "the board pours it"
+    }
+  },
+  "uncovered": 45,
+  "by_net": {
+    "/BMS_NTC": {
+      "signal_vias": 2,
+      "uncovered": 2
+    },
+    "/BMS_TRH": {
+      "signal_vias": 2,
+      "uncovered": 2
+    },
+    "/BMS_VM": {
+      "signal_vias": 2,
+      "uncovered": 2
+    },
+    "/BMS_CO": {
+      "signal_vias": 3,
+      "uncovered": 3
+    },
+    "/BMS_N": {
+      "signal_vias": 4,
+      "uncovered": 4
+    },
+    "/BMS_BAL3": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/BMS_BAL4": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/BMS_BAL5": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/CELL2": {
+      "signal_vias": 2,
+      "uncovered": 2
+    },
+    "/BAT+": {
+      "signal_vias": 8,
+      "uncovered": 7
+    },
+    "/CC1": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/USB_P": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/USB_N": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/CC2": {
+      "signal_vias": 1,
+      "uncovered": 0
+    },
+    "/CFG1": {
+      "signal_vias": 2,
+      "uncovered": 1
+    },
+    "/CHG_DRV": {
+      "signal_vias": 2,
+      "uncovered": 2
+    },
+    "/CFG3_SDA": {
+      "signal_vias": 3,
+      "uncovered": 3
+    },
+    "/CFG2_SCL": {
+      "signal_vias": 3,
+      "uncovered": 3
+    },
+    "/BMS_DOG": {
+      "signal_vias": 1,
+      "uncovered": 1
+    },
+    "/PG": {
+      "signal_vias": 3,
+      "uncovered": 1
+    },
+    "/CELL1": {
+      "signal_vias": 4,
+      "uncovered": 4
+    },
+    "/CHG_TEMP": {
+      "signal_vias": 2,
+      "uncovered": 2
+    }
+  },
+  "uncovered_vias": [
+    {
+      "net": "/BMS_NTC",
+      "x": 221.5,
+      "y": 98.5,
+      "return_net": "GND",
+      "nearest_mm": 6.021
+    },
+    {
+      "net": "/BMS_NTC",
+      "x": 219.5,
+      "y": 92.5,
+      "return_net": "GND",
+      "nearest_mm": 4.61
+    },
+    {
+      "net": "/BMS_TRH",
+      "x": 221.5,
+      "y": 92.5,
+      "return_net": "GND",
+      "nearest_mm": 3.64
+    },
+    {
+      "net": "/BMS_TRH",
+      "x": 222.5,
+      "y": 97.5,
+      "return_net": "GND",
+      "nearest_mm": 4.61
+    },
+    {
+      "net": "/BMS_VM",
+      "x": 223.5,
+      "y": 92.5,
+      "return_net": "GND",
+      "nearest_mm": 2.5
+    },
+    {
+      "net": "/BMS_VM",
+      "x": 222.5,
+      "y": 96.3316,
+      "return_net": "GND",
+      "nearest_mm": 3.8
+    },
+    {
+      "net": "/BMS_CO",
+      "x": 216.4132,
+      "y": 104.9132,
+      "return_net": "GND",
+      "nearest_mm": 13.322
+    },
+    {
+      "net": "/BMS_CO",
+      "x": 218.5,
+      "y": 96.5,
+      "return_net": "GND",
+      "nearest_mm": 7.433
+    },
+    {
+      "net": "/BMS_CO",
+      "x": 218.0,
+      "y": 103.0,
+      "return_net": "GND",
+      "nearest_mm": 11.715
+    },
+    {
+      "net": "/BMS_N",
+      "x": 217.4625,
+      "y": 113.9625,
+      "return_net": "GND",
+      "nearest_mm": 6.055
+    },
+    {
+      "net": "/BMS_N",
+      "x": 222.227,
+      "y": 94.0,
+      "return_net": "GND",
+      "nearest_mm": 3.273
+    },
+    {
+      "net": "/BMS_N",
+      "x": 217.5,
+      "y": 111.5,
+      "return_net": "GND",
+      "nearest_mm": 8.515
+    },
+    {
+      "net": "/BMS_N",
+      "x": 217.4625,
+      "y": 112.5,
+      "return_net": "GND",
+      "nearest_mm": 7.514
+    },
+    {
+      "net": "/BMS_BAL3",
+      "x": 216.0,
+      "y": 102.0,
+      "return_net": "GND",
+      "nearest_mm": 12.42
+    },
+    {
+      "net": "/BMS_BAL4",
+      "x": 215.3618,
+      "y": 100.1382,
+      "return_net": "GND",
+      "nearest_mm": 11.852
+    },
+    {
+      "net": "/BMS_BAL5",
+      "x": 215.5,
+      "y": 101.0,
+      "return_net": "GND",
+      "nearest_mm": 12.207
+    },
+    {
+      "net": "/CELL2",
+      "x": 204.5,
+      "y": 98.0,
+      "return_net": "GND",
+      "nearest_mm": 8.588
+    },
+    {
+      "net": "/CELL2",
+      "x": 211.0,
+      "y": 97.5875,
+      "return_net": "GND",
+      "nearest_mm": 8.549
+    },
+    {
+      "net": "/BAT+",
+      "x": 204.5,
+      "y": 118.5,
+      "return_net": "GND",
+      "nearest_mm": 4.528
+    },
+    {
+      "net": "/BAT+",
+      "x": 205.475,
+      "y": 95.5,
+      "return_net": "GND",
+      "nearest_mm": 6.165
+    },
+    {
+      "net": "/BAT+",
+      "x": 204.5,
+      "y": 119.0,
+      "return_net": "GND",
+      "nearest_mm": 4.5
+    },
+    {
+      "net": "/BAT+",
+      "x": 206.0,
+      "y": 119.3625,
+      "return_net": "GND",
+      "nearest_mm": 6.011
+    },
+    {
+      "net": "/BAT+",
+      "x": 215.0,
+      "y": 108.9125,
+      "return_net": "GND",
+      "nearest_mm": 11.266
+    },
+    {
+      "net": "/BAT+",
+      "x": 211.0,
+      "y": 101.0875,
+      "return_net": "GND",
+      "nearest_mm": 11.94
+    },
+    {
+      "net": "/BAT+",
+      "x": 204.5,
+      "y": 119.0,
+      "return_net": "GND",
+      "nearest_mm": 4.5
+    },
+    {
+      "net": "/CC1",
+      "x": 205.0,
+      "y": 77.25,
+      "return_net": "GND",
+      "nearest_mm": 3.288
+    },
+    {
+      "net": "/USB_P",
+      "x": 204.193,
+      "y": 80.0195,
+      "return_net": "GND",
+      "nearest_mm": 4.503
+    },
+    {
+      "net": "/USB_N",
+      "x": 204.2125,
+      "y": 78.2,
+      "return_net": "GND",
+      "nearest_mm": 4.21
+    },
+    {
+      "net": "/CFG1",
+      "x": 228.23,
+      "y": 80.69,
+      "return_net": "GND",
+      "nearest_mm": 5.351
+    },
+    {
+      "net": "/CHG_DRV",
+      "x": 215.5,
+      "y": 115.5,
+      "return_net": "GND",
+      "nearest_mm": 4.743
+    },
+    {
+      "net": "/CHG_DRV",
+      "x": 227.0,
+      "y": 121.5,
+      "return_net": "GND",
+      "nearest_mm": 6.5
+    },
+    {
+      "net": "/CFG3_SDA",
+      "x": 231.5,
+      "y": 78.0,
+      "return_net": "GND",
+      "nearest_mm": 2.915
+    },
+    {
+      "net": "/CFG3_SDA",
+      "x": 222.0,
+      "y": 80.0,
+      "return_net": "GND",
+      "nearest_mm": 5.25
+    },
+    {
+      "net": "/CFG3_SDA",
+      "x": 230.77,
+      "y": 80.69,
+      "return_net": "GND",
+      "nearest_mm": 3.236
+    },
+    {
+      "net": "/CFG2_SCL",
+      "x": 229.5,
+      "y": 78.0,
+      "return_net": "GND",
+      "nearest_mm": 4.434
+    },
+    {
+      "net": "/CFG2_SCL",
+      "x": 229.5,
+      "y": 80.69,
+      "return_net": "GND",
+      "nearest_mm": 4.504
+    },
+    {
+      "net": "/CFG2_SCL",
+      "x": 223.0,
+      "y": 80.0,
+      "return_net": "GND",
+      "nearest_mm": 4.643
+    },
+    {
+      "net": "/BMS_DOG",
+      "x": 227.0,
+      "y": 98.0,
+      "return_net": "GND",
+      "nearest_mm": 4.031
+    },
+    {
+      "net": "/PG",
+      "x": 221.5,
+      "y": 84.5,
+      "return_net": "GND",
+      "nearest_mm": 3.64
+    },
+    {
+      "net": "/CELL1",
+      "x": 211.0,
+      "y": 94.0875,
+      "return_net": "GND",
+      "nearest_mm": 5.301
+    },
+    {
+      "net": "/CELL1",
+      "x": 207.0,
+      "y": 100.5,
+      "return_net": "GND",
+      "nearest_mm": 11.099
+    },
+    {
+      "net": "/CELL1",
+      "x": 207.0875,
+      "y": 94.0875,
+      "return_net": "GND",
+      "nearest_mm": 4.712
+    },
+    {
+      "net": "/CELL1",
+      "x": 205.0,
+      "y": 101.0,
+      "return_net": "GND",
+      "nearest_mm": 11.598
+    },
+    {
+      "net": "/CHG_TEMP",
+      "x": 220.5,
+      "y": 127.0,
+      "return_net": "GND",
+      "nearest_mm": 4.528
+    },
+    {
+      "net": "/CHG_TEMP",
+      "x": 220.0,
+      "y": 124.5,
+      "return_net": "GND",
+      "nearest_mm": 4.031
+    }
+  ],
+  "caveat": "a raw count over-reads vias inside a BGA field, and a layer change between two layers that share one reference plane (no return via is needed there; the stackup is not consulted)"
+}

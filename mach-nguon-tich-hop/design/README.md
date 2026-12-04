@@ -19,3 +19,5 @@
 | [kiem-tra-toan-mach.md](kiem-tra-toan-mach.md) | Kiểm tra độ chính xác và hoàn thiện toàn mạch sau đi dây: GND chưa nối 35 pad, via chồng, dây đo BMS_N/VCC dài, lỗi DRC | — |
 | [do-dong-gnd-mat-f-b.md](do-dong-gnd-mat-f-b.md) | Hướng dẫn đổ đồng GND F.Cu/B.Cu trong KiCad 10: thiết lập vùng, khu BMS dùng B−, pad công suất solid, khâu via | — |
 | [ke-hoach-sua-mach.md](ke-hoach-sua-mach.md) | Kế hoạch sửa mạch sau đổ đồng/đi dây: giai đoạn A (bắt buộc), B (dòng lớn, vòng nóng), C (dây đo, in lụa) | — |
+| [bao-cao-kiem-tra-day-sut-ap-gnd-fb.md](bao-cao-kiem-tra-day-sut-ap-gnd-fb.md) | Báo cáo lệnh + kết quả + đánh giá: DRC có/không đổ vùng, mảnh GND_FB tách tại Q8 (âm pin hở), độ dài dây, KiPI sụt áp/via | — |
+| [kiem-tra-dong-via-bang-plugin.md](kiem-tra-dong-via-bang-plugin.md) | Kiểm tra dây/via/đường dòng bằng DRC, pcb-heatmap, KiCadRoutingTools, KiPI (DC IR drop): sụt áp, via đơn quá tải, điểm nóng D6/U5, mặt tham chiếu | — |

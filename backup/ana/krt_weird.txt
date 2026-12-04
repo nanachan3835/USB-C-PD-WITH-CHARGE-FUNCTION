@@ -1,0 +1,47 @@
+﻿Loading PCB file: D:\PROTEUS AND ALTIUM AND MATLAB\DO-AN-TOT-NGHIEP\air-quality-sensor\hardware\pcb\mach-nguon-tich-hop\backup\ana\mach-nguon-tich-hop.kicad_pcb
+Checking 77 nets (595 segments, 281 vias)...
+python.exe : Traceback (most recent call last):
+At line:2 char:1
++ & $py "$K\py_router\check_weird.py" $B --max-print 0 *> "$a\krt_weird ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\check_weird.py", line 1268, in 
+<module>
+    main()
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\check_weird.py", line 1260, in main
+    findings, skipped_nets = check_weird(pcb_data, args.nets,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\check_weird.py", line 1155, in 
+check_weird
+    removable = _strict_removable(net_id, name, net_segs, net_vias,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\check_weird.py", line 563, in 
+_strict_removable
+    model = StrictRemovalModel(net_id, net_segs, net_vias, net_pads,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\pcb_modification.py", line 2480, 
+in __init__
+    base = analyze_conn_excluding(g, ())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\check_connected.py", line 2027, in 
+analyze_conn_excluding
+    return _analyze_conn_labels(graph, excl, set(excluded_seg_indices),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\check_connected.py", line 1946, in 
+_analyze_conn_labels
+    component_labels = _kernels().component_labels
+                       ^^^^^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\routing_utils.py", line 518, in 
+_kernels
+    import grid_router
+ModuleNotFoundError: No module named 'grid_router'

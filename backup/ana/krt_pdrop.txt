@@ -1,0 +1,25 @@
+﻿python.exe : Traceback (most recent call last):
+At line:6 char:1
++ & $py "$K\py_tools\check_power_drop.py" $B --loads "$a\loads_pd.json" ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_tools\check_power_drop.py", line 159, in 
+<module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_tools\check_power_drop.py", line 78, in 
+main
+    import power_drop
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\power_drop.py", line 46, in 
+<module>
+    from plane_resistance import (COPPER_RESISTIVITY, OZ_TO_METERS, stackup_copper_oz,
+  File "C:\Users\duong\OneDrive\Tài 
+liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_router\plane_resistance.py", line 18, in 
+<module>
+    from shapely.geometry import Polygon as ShapelyPolygon, LineString, Point
+ModuleNotFoundError: No module named 'shapely'

@@ -1,0 +1,4972 @@
+{
+  "board_path": "D:\\PROTEUS AND ALTIUM AND MATLAB\\DO-AN-TOT-NGHIEP\\air-quality-sensor\\hardware\\pcb\\mach-nguon-tich-hop\\backup\\ana\\hm_orig.kicad_pcb",
+  "sha256": "2cce6edc323a3dce597ea7475dc2a0a7b8a7fabc339996a176817cc01463f98a",
+  "layers": [
+    {
+      "name": "F.Cu",
+      "thickness_mm": 0.035,
+      "z_mm": 0.0175
+    },
+    {
+      "name": "In1.Cu",
+      "thickness_mm": 0.0152,
+      "z_mm": 0.253
+    },
+    {
+      "name": "In2.Cu",
+      "thickness_mm": 0.0152,
+      "z_mm": 1.3332
+    },
+    {
+      "name": "B.Cu",
+      "thickness_mm": 0.035,
+      "z_mm": 1.5687
+    }
+  ],
+  "pads": [
+    {
+      "identifier": "188424f7-3db0-4b99-9249-98b991f43035",
+      "label": "U6.1",
+      "net": "unconnected-(U6-BALUP-Pad1)",
+      "x_mm": 219.8625,
+      "y_mm": 102.725,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "b0bd6433-c7bf-42ae-bd95-eae7dde305a9",
+      "label": "U6.2",
+      "net": "/BMS_DOIN",
+      "x_mm": 219.8625,
+      "y_mm": 102.075,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "cef492b4-6d6e-4d37-8a0a-211851c6be3b",
+      "label": "U6.3",
+      "net": "/BMS_COIN",
+      "x_mm": 219.8625,
+      "y_mm": 101.425,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "50d602b6-6e5b-44b0-8093-38806fb9a254",
+      "label": "U6.4",
+      "net": "/BMS_TOV",
+      "x_mm": 219.8625,
+      "y_mm": 100.775,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "e92c22cd-2139-465f-b2bf-76b30959d21d",
+      "label": "U6.5",
+      "net": "/BMS_TOVD",
+      "x_mm": 219.8625,
+      "y_mm": 100.125,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "96cdcffc-93c9-4095-bd8d-9a680dcbc149",
+      "label": "U6.6",
+      "net": "/BMS_TOC1",
+      "x_mm": 219.8625,
+      "y_mm": 99.475,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "cb8a5e41-926d-49f1-abe0-0120ed7a1f2a",
+      "label": "U6.7",
+      "net": "/BMS_TOC2",
+      "x_mm": 219.8625,
+      "y_mm": 98.825,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "27fea30e-e821-4a24-9d0f-2ec1bb1d298c",
+      "label": "U6.8",
+      "net": "/BMS_NTC",
+      "x_mm": 219.8625,
+      "y_mm": 98.175,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "3949ca22-558f-429f-a53a-bc1396fbd515",
+      "label": "U6.9",
+      "net": "/BMS_TRH",
+      "x_mm": 219.8625,
+      "y_mm": 97.525,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "32038a84-e805-4052-a8b5-a42b75f4a58b",
+      "label": "U6.10",
+      "net": "/BMS_VM",
+      "x_mm": 219.8625,
+      "y_mm": 96.875,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "2366de4b-1a8b-4976-bc58-b86cd8b7c2db",
+      "label": "U6.11",
+      "net": "/BMS_CO",
+      "x_mm": 219.8625,
+      "y_mm": 96.225,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "ff6fd0e8-18f2-41d6-92c4-019b26403951",
+      "label": "U6.12",
+      "net": "/BMS_DO",
+      "x_mm": 219.8625,
+      "y_mm": 95.575,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "891d128b-26a1-4be0-92be-b10ec977db4e",
+      "label": "U6.13",
+      "net": "unconnected-(U6-BALDN-Pad13)",
+      "x_mm": 219.8625,
+      "y_mm": 94.925,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "16e76fe0-5d82-4aff-9aa8-d075bab399de",
+      "label": "U6.14",
+      "net": "/BMS_N",
+      "x_mm": 219.8625,
+      "y_mm": 94.275,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "e02344e3-3ae2-4951-b45a-c358018641ac",
+      "label": "U6.15",
+      "net": "unconnected-(U6-OCCT-Pad15)",
+      "x_mm": 214.1375,
+      "y_mm": 94.275,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "ddd9db91-167e-485a-a10c-1fdcba0d8dc9",
+      "label": "U6.16",
+      "net": "/B-",
+      "x_mm": 214.1375,
+      "y_mm": 94.925,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "2e71f6e8-19fc-49fe-ae70-21f5af0793fe",
+      "label": "U6.17",
+      "net": "/B-",
+      "x_mm": 214.1375,
+      "y_mm": 95.575,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "6ccdcc12-8d07-4571-bdc8-413c9754966e",
+      "label": "U6.18",
+      "net": "unconnected-(U6-BAL1-Pad18)",
+      "x_mm": 214.1375,
+      "y_mm": 96.225,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "3db4c614-d4d3-439b-8c9a-771579feba0c",
+      "label": "U6.19",
+      "net": "/B-",
+      "x_mm": 214.1375,
+      "y_mm": 96.875,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "60bc022e-b0b6-4e61-a08b-19f2166f85bf",
+      "label": "U6.20",
+      "net": "unconnected-(U6-BAL2-Pad20)",
+      "x_mm": 214.1375,
+      "y_mm": 97.525,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "8a446079-ff0e-45cc-ac54-2fb42d47021b",
+      "label": "U6.21",
+      "net": "/B-",
+      "x_mm": 214.1375,
+      "y_mm": 98.175,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "a48e7265-2320-4bf9-a616-d4c8450ee2f1",
+      "label": "U6.22",
+      "net": "/BMS_BAL3",
+      "x_mm": 214.1375,
+      "y_mm": 98.825,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "7c33e39d-0ed9-4414-9fc5-347869671834",
+      "label": "U6.23",
+      "net": "/BMS_VC3",
+      "x_mm": 214.1375,
+      "y_mm": 99.475,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "aaa23341-de8e-4708-b141-18f9c594c4af",
+      "label": "U6.24",
+      "net": "/BMS_BAL4",
+      "x_mm": 214.1375,
+      "y_mm": 100.125,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "1afc0bf9-cf0f-4836-a9bd-ad969cf59910",
+      "label": "U6.25",
+      "net": "/BMS_VC4",
+      "x_mm": 214.1375,
+      "y_mm": 100.775,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "05a26536-75d6-472b-b4e8-875ac146c32c",
+      "label": "U6.26",
+      "net": "/BMS_BAL5",
+      "x_mm": 214.1375,
+      "y_mm": 101.425,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "3e95c1ce-345f-4987-a682-18e29d219d27",
+      "label": "U6.27",
+      "net": "/BMS_VC5",
+      "x_mm": 214.1375,
+      "y_mm": 102.075,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "8b491edd-594c-45c1-b963-675abd288a5a",
+      "label": "U6.28",
+      "net": "/BMS_VCC",
+      "x_mm": 214.1375,
+      "y_mm": 102.725,
+      "layers": [
+        0
+      ],
+      "reference": "U6",
+      "footprint": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "9e121f8f-3974-4063-a961-8db319d9ed97",
+      "label": "L2.1",
+      "net": "/BUCK_SW",
+      "x_mm": 221.5,
+      "y_mm": 143.55,
+      "layers": [
+        0
+      ],
+      "reference": "L2",
+      "footprint": "L_12x12mm_H8mm",
+      "description": "Choke, SMD, 12x12mm 8mm height"
+    },
+    {
+      "identifier": "f953d041-edf2-4131-a1e1-b36d8a7c58a4",
+      "label": "L2.2",
+      "net": "+5V",
+      "x_mm": 221.5,
+      "y_mm": 153.45,
+      "layers": [
+        0
+      ],
+      "reference": "L2",
+      "footprint": "L_12x12mm_H8mm",
+      "description": "Choke, SMD, 12x12mm 8mm height"
+    },
+    {
+      "identifier": "c03c8a0a-9b24-44c4-bf6c-48adeb522f43",
+      "label": "C12.1",
+      "net": "+V_USB",
+      "x_mm": 220.5,
+      "y_mm": 116.55,
+      "layers": [
+        0
+      ],
+      "reference": "C12",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "c2f9883e-e62a-4ae0-8994-20219ee84914",
+      "label": "C12.2",
+      "net": "/CHG_VG",
+      "x_mm": 220.5,
+      "y_mm": 118.45,
+      "layers": [
+        0
+      ],
+      "reference": "C12",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "7ad0793f-ea3e-4e57-8625-383ff6f0353c",
+      "label": "R24.1",
+      "net": "/CELL2",
+      "x_mm": 211.0,
+      "y_mm": 97.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R24",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "d3326591-fa14-42e1-b1b1-c498a59e3c7f",
+      "label": "R24.2",
+      "net": "/BMS_VC4",
+      "x_mm": 211.0,
+      "y_mm": 99.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R24",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "6120e1db-e496-4b92-9786-60cf75d41fce",
+      "label": "F1.1",
+      "net": "/BAT+",
+      "x_mm": 206.0,
+      "y_mm": 119.3625,
+      "layers": [
+        0
+      ],
+      "reference": "F1",
+      "footprint": "Fuse_1812_4532Metric",
+      "description": "Fuse SMD 1812 (4532 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.nikhef.nl/pub/departments/mt/projects/detectorR_D/dtddice/ERJ2G.pdf)"
+    },
+    {
+      "identifier": "ca0239b0-f46d-4f3c-a2fe-e9a68dc5a2cc",
+      "label": "F1.2",
+      "net": "/P+",
+      "x_mm": 206.0,
+      "y_mm": 123.6375,
+      "layers": [
+        0
+      ],
+      "reference": "F1",
+      "footprint": "Fuse_1812_4532Metric",
+      "description": "Fuse SMD 1812 (4532 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.nikhef.nl/pub/departments/mt/projects/detectorR_D/dtddice/ERJ2G.pdf)"
+    },
+    {
+      "identifier": "009a4c7e-8aef-46c7-9914-c628f5616172",
+      "label": "J1.A1",
+      "net": "GND",
+      "x_mm": 202.045,
+      "y_mm": 75.75,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "77772e13-4558-4e34-bdd8-d13413fa1daa",
+      "label": "J1.A4",
+      "net": "+V_USB",
+      "x_mm": 202.045,
+      "y_mm": 76.55,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "d8c2c8e4-1893-4772-a715-6c213bf4c2f2",
+      "label": "J1.A5",
+      "net": "/CC1",
+      "x_mm": 202.045,
+      "y_mm": 77.75,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "5d08583d-687f-4b81-811d-553b971f8f6c",
+      "label": "J1.A6",
+      "net": "/USB_P",
+      "x_mm": 202.045,
+      "y_mm": 78.75,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "993dc048-cd46-452a-8abd-2b114a8f43ae",
+      "label": "J1.A7",
+      "net": "/USB_N",
+      "x_mm": 202.045,
+      "y_mm": 79.25,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "c4c0f6bf-35db-4a19-838a-c628bc7f7504",
+      "label": "J1.A8",
+      "net": "unconnected-(J1-SBU1-PadA8)",
+      "x_mm": 202.045,
+      "y_mm": 80.25,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "b4631fbe-db4f-48ba-a683-f26819dec356",
+      "label": "J1.A9",
+      "net": "+V_USB",
+      "x_mm": 202.045,
+      "y_mm": 81.45,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "ab42867c-0163-4fb6-a887-b4933eadabc4",
+      "label": "J1.A12",
+      "net": "GND",
+      "x_mm": 202.045,
+      "y_mm": 82.25,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "bf7e8159-7d49-437c-a206-3f38c2c5b65f",
+      "label": "J1.B1",
+      "net": "GND",
+      "x_mm": 202.045,
+      "y_mm": 82.25,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "a62d705b-3124-4996-a688-0a48049d82ee",
+      "label": "J1.B4",
+      "net": "+V_USB",
+      "x_mm": 202.045,
+      "y_mm": 81.45,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "29a88298-1187-47a1-a38f-889307600489",
+      "label": "J1.B5",
+      "net": "/CC2",
+      "x_mm": 202.045,
+      "y_mm": 80.75,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "f72da1fd-22f9-4a95-ab25-d407d8819c6c",
+      "label": "J1.B6",
+      "net": "/USB_P",
+      "x_mm": 202.045,
+      "y_mm": 79.75,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "b129f8c2-dc4e-4641-b8d3-0fdf78db33de",
+      "label": "J1.B7",
+      "net": "/USB_N",
+      "x_mm": 202.045,
+      "y_mm": 78.25,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "0780ee2b-f25b-4dde-bc06-59984701bd6d",
+      "label": "J1.B8",
+      "net": "unconnected-(J1-SBU2-PadB8)",
+      "x_mm": 202.045,
+      "y_mm": 77.25,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "7126954d-9faa-44a3-a2b4-957d8a221ddd",
+      "label": "J1.B9",
+      "net": "+V_USB",
+      "x_mm": 202.045,
+      "y_mm": 76.55,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "0eb00139-cab8-4ccb-b93c-53fa1fe58c92",
+      "label": "J1.B12",
+      "net": "GND",
+      "x_mm": 202.045,
+      "y_mm": 75.75,
+      "layers": [
+        0
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "e8daea01-f454-405b-b173-9d242f143df1",
+      "label": "J1.SH",
+      "net": "GND",
+      "x_mm": 201.13,
+      "y_mm": 74.68,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "7d7badde-3ef0-43fb-bab3-2e119f2706b8",
+      "label": "J1.SH",
+      "net": "GND",
+      "x_mm": 196.95,
+      "y_mm": 74.68,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "0d394309-d2d2-4bb2-8108-0f2659d2556a",
+      "label": "J1.SH",
+      "net": "GND",
+      "x_mm": 201.13,
+      "y_mm": 83.32,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "0bef3b1b-64dc-42d5-a5cd-1b8ec675b679",
+      "label": "J1.SH",
+      "net": "GND",
+      "x_mm": 196.95,
+      "y_mm": 83.32,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J1",
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "description": "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
+    },
+    {
+      "identifier": "0b3d3e97-4866-4240-bc62-cd4d1b1af629",
+      "label": "R33.1",
+      "net": "/BMS_VM",
+      "x_mm": 223.5,
+      "y_mm": 91.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R33",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "07612b31-54a8-4f01-b053-faacc2c224e5",
+      "label": "R33.2",
+      "net": "GND",
+      "x_mm": 223.5,
+      "y_mm": 90.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R33",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "02d095a6-9da2-4089-a3a0-53483b339f71",
+      "label": "R11.1",
+      "net": "Net-(LED3-A)",
+      "x_mm": 222.5,
+      "y_mm": 76.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R11",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "5d0c5690-83ad-4625-86c6-ca3769554421",
+      "label": "R11.2",
+      "net": "Net-(U3-X3)",
+      "x_mm": 222.5,
+      "y_mm": 78.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R11",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "786c4cf2-3e78-4deb-a3a6-a1d8215470d0",
+      "label": "Q3.1",
+      "net": "/VSYS",
+      "x_mm": 211.525,
+      "y_mm": 124.095,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "b49a6424-ae01-4b8d-a96a-8a64937b4ada",
+      "label": "Q3.2",
+      "net": "/VSYS",
+      "x_mm": 211.525,
+      "y_mm": 125.365,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "668eec3a-7f3f-4747-84c0-69e259db885e",
+      "label": "Q3.3",
+      "net": "/VSYS",
+      "x_mm": 211.525,
+      "y_mm": 126.635,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "96fdf4df-cefa-47b0-b872-bc1133114fcd",
+      "label": "Q3.4",
+      "net": "/PP_G",
+      "x_mm": 211.525,
+      "y_mm": 127.905,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "612e9c2f-2f03-4e8e-bf80-4e75e16be34c",
+      "label": "Q3.5",
+      "net": "/P+",
+      "x_mm": 216.475,
+      "y_mm": 127.905,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "31dce2d9-5f7a-48f5-8f33-8bbf3367ddd1",
+      "label": "Q3.6",
+      "net": "/P+",
+      "x_mm": 216.475,
+      "y_mm": 126.635,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "ea81fdd4-11f5-4177-85a4-1b70ef63af60",
+      "label": "Q3.7",
+      "net": "/P+",
+      "x_mm": 216.475,
+      "y_mm": 125.365,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "381842f5-557c-453d-bc9f-0181f3570077",
+      "label": "Q3.8",
+      "net": "/P+",
+      "x_mm": 216.475,
+      "y_mm": 124.095,
+      "layers": [
+        0
+      ],
+      "reference": "Q3",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "41eb877b-78b2-403b-a8ff-0e61cfaf0781",
+      "label": "LED2.1",
+      "net": "GND",
+      "x_mm": 216.5,
+      "y_mm": 72.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED2",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "c38a4ce1-386d-404a-b57e-d1d9f2f899ba",
+      "label": "LED2.2",
+      "net": "Net-(LED2-A)",
+      "x_mm": 216.5,
+      "y_mm": 74.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED2",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "02296faf-b29c-4578-8875-9fa729da6341",
+      "label": "C31.1",
+      "net": "/+5V_OUT",
+      "x_mm": 206.9525,
+      "y_mm": 144.5,
+      "layers": [
+        0
+      ],
+      "reference": "C31",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "c027325e-21cc-473a-8318-0cba9bdc546f",
+      "label": "C31.2",
+      "net": "GND",
+      "x_mm": 205.0525,
+      "y_mm": 144.5,
+      "layers": [
+        0
+      ],
+      "reference": "C31",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "4bbdbf5a-a8a8-4093-9f55-6b39a2e4a721",
+      "label": "LED8.1",
+      "net": "/CHG_DONE",
+      "x_mm": 228.5,
+      "y_mm": 118.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED8",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "83459602-487b-4510-b707-bff5408c4a49",
+      "label": "LED8.2",
+      "net": "Net-(LED8-A)",
+      "x_mm": 228.5,
+      "y_mm": 116.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED8",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "7473399a-9b75-4beb-93db-49b307b4649a",
+      "label": "D2.1",
+      "net": "GND",
+      "x_mm": 205.7875,
+      "y_mm": 78.2,
+      "layers": [
+        0
+      ],
+      "reference": "D2",
+      "footprint": "D_0603_1608Metric",
+      "description": "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)"
+    },
+    {
+      "identifier": "267f57a6-c924-40cf-a1c6-898d77a6427c",
+      "label": "D2.2",
+      "net": "/USB_N",
+      "x_mm": 204.2125,
+      "y_mm": 78.2,
+      "layers": [
+        0
+      ],
+      "reference": "D2",
+      "footprint": "D_0603_1608Metric",
+      "description": "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)"
+    },
+    {
+      "identifier": "5fc8d583-0347-41cf-9635-6b47c6ac7815",
+      "label": "C18.1",
+      "net": "/VSYS",
+      "x_mm": 206.2,
+      "y_mm": 130.0,
+      "layers": [
+        0
+      ],
+      "reference": "C18",
+      "footprint": "CP_Elec_10x10.5",
+      "description": "SMD capacitor, aluminum electrolytic, Vishay 1010, 10.0x10.5mm, http://www.vishay.com/docs/28395/150crz.pdf"
+    },
+    {
+      "identifier": "bbb81ddd-6a54-4117-bf6e-223e70171eaf",
+      "label": "C18.2",
+      "net": "GND",
+      "x_mm": 197.8,
+      "y_mm": 130.0,
+      "layers": [
+        0
+      ],
+      "reference": "C18",
+      "footprint": "CP_Elec_10x10.5",
+      "description": "SMD capacitor, aluminum electrolytic, Vishay 1010, 10.0x10.5mm, http://www.vishay.com/docs/28395/150crz.pdf"
+    },
+    {
+      "identifier": "ffc13870-f74e-4e97-8566-a30cb9547aad",
+      "label": "R41.1",
+      "net": "/+5V_OUT",
+      "x_mm": 210.9125,
+      "y_mm": 146.5,
+      "layers": [
+        0
+      ],
+      "reference": "R41",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "0b3a4877-a2b2-41d8-8c1f-207af68a84da",
+      "label": "R41.2",
+      "net": "/CC2_OUT",
+      "x_mm": 209.0875,
+      "y_mm": 146.5,
+      "layers": [
+        0
+      ],
+      "reference": "R41",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "42398493-89d4-4176-b54c-eb63f6116f27",
+      "label": "C8.1",
+      "net": "+3V3",
+      "x_mm": 209.5,
+      "y_mm": 87.55,
+      "layers": [
+        0
+      ],
+      "reference": "C8",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "26f11660-193c-47ed-83a5-8556b2f8d00c",
+      "label": "C8.2",
+      "net": "GND",
+      "x_mm": 209.5,
+      "y_mm": 89.45,
+      "layers": [
+        0
+      ],
+      "reference": "C8",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "2f494b76-7464-432e-87fc-c01989911137",
+      "label": "R39.1",
+      "net": "/BMS_VCC",
+      "x_mm": 226.9125,
+      "y_mm": 101.0,
+      "layers": [
+        0
+      ],
+      "reference": "R39",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "93348912-cf1f-49c6-a3c0-d2061e75606d",
+      "label": "R39.2",
+      "net": "/BMS_COIN",
+      "x_mm": 225.0875,
+      "y_mm": 101.0,
+      "layers": [
+        0
+      ],
+      "reference": "R39",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3eda7bb0-6d68-4486-897e-50b3b9209a67",
+      "label": "U5.1",
+      "net": "/VSYS",
+      "x_mm": 229.225,
+      "y_mm": 131.6,
+      "layers": [
+        0
+      ],
+      "reference": "U5",
+      "footprint": "TO-263-5_TabPin3",
+      "description": "TO-263/D2PAK/DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-5-1/"
+    },
+    {
+      "identifier": "46062fb3-62f1-4bf0-8140-3da3ab0f1667",
+      "label": "U5.2",
+      "net": "/BUCK_SW",
+      "x_mm": 229.225,
+      "y_mm": 133.3,
+      "layers": [
+        0
+      ],
+      "reference": "U5",
+      "footprint": "TO-263-5_TabPin3",
+      "description": "TO-263/D2PAK/DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-5-1/"
+    },
+    {
+      "identifier": "62b16ee6-78a0-4b42-9c3f-c6b23f586883",
+      "label": "U5.3",
+      "net": "GND",
+      "x_mm": 229.225,
+      "y_mm": 135.0,
+      "layers": [
+        0
+      ],
+      "reference": "U5",
+      "footprint": "TO-263-5_TabPin3",
+      "description": "TO-263/D2PAK/DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-5-1/"
+    },
+    {
+      "identifier": "21309784-c4f9-4bc2-b9a4-a219472ba093",
+      "label": "U5.3",
+      "net": "GND",
+      "x_mm": 238.375,
+      "y_mm": 135.0,
+      "layers": [
+        0
+      ],
+      "reference": "U5",
+      "footprint": "TO-263-5_TabPin3",
+      "description": "TO-263/D2PAK/DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-5-1/"
+    },
+    {
+      "identifier": "b542ece9-4939-48c6-b283-ce065d478d9b",
+      "label": "U5.4",
+      "net": "+5V",
+      "x_mm": 229.225,
+      "y_mm": 136.7,
+      "layers": [
+        0
+      ],
+      "reference": "U5",
+      "footprint": "TO-263-5_TabPin3",
+      "description": "TO-263/D2PAK/DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-5-1/"
+    },
+    {
+      "identifier": "e0207aee-ff2c-48c0-bd5f-e076c64d9d2d",
+      "label": "U5.5",
+      "net": "GND",
+      "x_mm": 229.225,
+      "y_mm": 138.4,
+      "layers": [
+        0
+      ],
+      "reference": "U5",
+      "footprint": "TO-263-5_TabPin3",
+      "description": "TO-263/D2PAK/DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-5-1/"
+    },
+    {
+      "identifier": "613d6e57-3855-46c9-b488-8d4874a40ede",
+      "label": "MH1.1",
+      "net": "GND",
+      "x_mm": 199.0,
+      "y_mm": 70.0,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "MH1",
+      "footprint": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "description": "Mounting Hole 2.7mm, M2.5, generated by kicad-footprint-generator mountinghole.py"
+    },
+    {
+      "identifier": "9e3c4750-d7cf-4195-97b4-272a88457c87",
+      "label": "C2.1",
+      "net": "+V_USB",
+      "x_mm": 204.375972,
+      "y_mm": 82.612067,
+      "layers": [
+        0
+      ],
+      "reference": "C2",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "aa1f0b2f-543e-437c-ad14-99842b0c9b63",
+      "label": "C2.2",
+      "net": "GND",
+      "x_mm": 204.375972,
+      "y_mm": 84.512067,
+      "layers": [
+        0
+      ],
+      "reference": "C2",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "ba4671ec-66aa-4894-8f09-21f9d1bf4d2c",
+      "label": "C32.1",
+      "net": "/+5V_OUT",
+      "x_mm": 209.0525,
+      "y_mm": 144.5,
+      "layers": [
+        0
+      ],
+      "reference": "C32",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "9105f3e8-d72a-4ba2-97c0-6a27bd2cb7bf",
+      "label": "C32.2",
+      "net": "GND",
+      "x_mm": 210.9525,
+      "y_mm": 144.5,
+      "layers": [
+        0
+      ],
+      "reference": "C32",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "16a864f8-4aa5-487f-9542-2fdff7635ec4",
+      "label": "R7.1",
+      "net": "/CFG1",
+      "x_mm": 225.5,
+      "y_mm": 77.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R7",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "76384103-38af-4394-8f23-5aa15c2591fd",
+      "label": "R7.2",
+      "net": "GND",
+      "x_mm": 225.5,
+      "y_mm": 76.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R7",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "c9aa6dd1-7380-410c-8b17-7a9296292c8f",
+      "label": "Q2.1",
+      "net": "+V_USB",
+      "x_mm": 215.025,
+      "y_mm": 111.095,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "372ebd79-7921-4b1a-9ef1-98c24683127e",
+      "label": "Q2.2",
+      "net": "+V_USB",
+      "x_mm": 215.025,
+      "y_mm": 112.365,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "c4017c1e-2faf-477f-8a0a-b8a6bcd64287",
+      "label": "Q2.3",
+      "net": "+V_USB",
+      "x_mm": 215.025,
+      "y_mm": 113.635,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "1c6123dc-f3d0-462c-a217-25d1e9f443a7",
+      "label": "Q2.4",
+      "net": "/CHG_DRV",
+      "x_mm": 215.025,
+      "y_mm": 114.905,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "8851ef0d-8816-49a0-88c6-296d51525cda",
+      "label": "Q2.5",
+      "net": "Net-(D3-A)",
+      "x_mm": 219.975,
+      "y_mm": 114.905,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "85a19f74-76e1-4225-b81b-83f791efe1c6",
+      "label": "Q2.6",
+      "net": "Net-(D3-A)",
+      "x_mm": 219.975,
+      "y_mm": 113.635,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "435e2ac3-0ba0-47a9-a66b-b56828c3002f",
+      "label": "Q2.7",
+      "net": "Net-(D3-A)",
+      "x_mm": 219.975,
+      "y_mm": 112.365,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "c57bd079-2f32-488f-9cdf-f0c0323ef038",
+      "label": "Q2.8",
+      "net": "Net-(D3-A)",
+      "x_mm": 219.975,
+      "y_mm": 111.095,
+      "layers": [
+        0
+      ],
+      "reference": "Q2",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "34a723f6-f18c-48fa-97ce-5e66dbf07d55",
+      "label": "C20.1",
+      "net": "+5V",
+      "x_mm": 233.5,
+      "y_mm": 144.8,
+      "layers": [
+        0
+      ],
+      "reference": "C20",
+      "footprint": "CP_Elec_8x10.5",
+      "description": "SMD capacitor, aluminum electrolytic, Vishay 0810, 8.0x10.5mm, http://www.vishay.com/docs/28395/150crz.pdf"
+    },
+    {
+      "identifier": "cf5ff16f-8476-4ed2-8ffb-bf3df9e353d0",
+      "label": "C20.2",
+      "net": "GND",
+      "x_mm": 233.5,
+      "y_mm": 152.2,
+      "layers": [
+        0
+      ],
+      "reference": "C20",
+      "footprint": "CP_Elec_8x10.5",
+      "description": "SMD capacitor, aluminum electrolytic, Vishay 0810, 8.0x10.5mm, http://www.vishay.com/docs/28395/150crz.pdf"
+    },
+    {
+      "identifier": "90122af9-6ef6-4d81-b077-ba91dd8f8b9b",
+      "label": "MH4.1",
+      "net": "GND",
+      "x_mm": 241.2015,
+      "y_mm": 115.56,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "MH4",
+      "footprint": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "description": "Mounting Hole 2.7mm, M2.5, generated by kicad-footprint-generator mountinghole.py"
+    },
+    {
+      "identifier": "4457647b-b4a2-4615-99b3-44f73c61b762",
+      "label": "J4.A5",
+      "net": "/CC1_OUT",
+      "x_mm": 207.5,
+      "y_mm": 148.92,
+      "layers": [
+        0
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "34e566db-bdc6-4b80-956f-c203c6fcc74e",
+      "label": "J4.A9",
+      "net": "/+5V_OUT",
+      "x_mm": 209.52,
+      "y_mm": 148.92,
+      "layers": [
+        0
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "23477b13-ea4b-431a-9b7f-9bce02f07c6d",
+      "label": "J4.A12",
+      "net": "GND",
+      "x_mm": 210.75,
+      "y_mm": 148.92,
+      "layers": [
+        0
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "8eac581f-e567-4f6c-9356-7b55b71a4724",
+      "label": "J4.B5",
+      "net": "/CC2_OUT",
+      "x_mm": 208.5,
+      "y_mm": 148.92,
+      "layers": [
+        0
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "983248a7-78fa-42a4-94f5-7b4063e8c4d4",
+      "label": "J4.B9",
+      "net": "/+5V_OUT",
+      "x_mm": 206.48,
+      "y_mm": 148.92,
+      "layers": [
+        0
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "ae2a0750-3083-4a8e-9eeb-3d48999ef5d7",
+      "label": "J4.B12",
+      "net": "GND",
+      "x_mm": 205.25,
+      "y_mm": 148.92,
+      "layers": [
+        0
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "563cb19d-3a77-4188-ad1d-891cc75d74c2",
+      "label": "J4.SH",
+      "net": "GND",
+      "x_mm": 203.68,
+      "y_mm": 149.0,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "6d174878-97c1-459b-be20-5afc41256794",
+      "label": "J4.SH",
+      "net": "GND",
+      "x_mm": 203.68,
+      "y_mm": 152.8,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "2d671ceb-0bde-4f87-b04e-6d5c21a0ac35",
+      "label": "J4.SH",
+      "net": "GND",
+      "x_mm": 212.32,
+      "y_mm": 149.0,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "c540e6d3-17c5-4f23-bde4-90846088fc3e",
+      "label": "J4.SH",
+      "net": "GND",
+      "x_mm": 212.32,
+      "y_mm": 152.8,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+      "description": "USB Type C Receptacle, GCT, power-only, 6P, top mounted, horizontal, 3A, 1mm stake: https://gct.co/files/drawings/usb4125.pdf"
+    },
+    {
+      "identifier": "180e0861-e29f-40ee-94e3-656b69538cc5",
+      "label": "J3.1",
+      "net": "/CFG3_SDA",
+      "x_mm": 238.615,
+      "y_mm": 77.46,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J3",
+      "footprint": "PinHeader_1x03_P2.54mm_Horizontal",
+      "description": "Through hole angled pin header, 1x03, 2.54mm pitch, 6mm pin length, single row"
+    },
+    {
+      "identifier": "f1718018-8ade-4ee0-9a3a-ba1c36624718",
+      "label": "J3.2",
+      "net": "GND",
+      "x_mm": 238.615,
+      "y_mm": 80.0,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J3",
+      "footprint": "PinHeader_1x03_P2.54mm_Horizontal",
+      "description": "Through hole angled pin header, 1x03, 2.54mm pitch, 6mm pin length, single row"
+    },
+    {
+      "identifier": "bc5e8efa-bced-4e22-910d-0d2426f48d42",
+      "label": "J3.3",
+      "net": "/CFG2_SCL",
+      "x_mm": 238.615,
+      "y_mm": 82.54,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J3",
+      "footprint": "PinHeader_1x03_P2.54mm_Horizontal",
+      "description": "Through hole angled pin header, 1x03, 2.54mm pitch, 6mm pin length, single row"
+    },
+    {
+      "identifier": "71701686-8def-4b3f-bbd9-294f371ed8f1",
+      "label": "D6.1",
+      "net": "/BUCK_SW",
+      "x_mm": 224.9,
+      "y_mm": 137.5,
+      "layers": [
+        0
+      ],
+      "reference": "D6",
+      "footprint": "D_SMC",
+      "description": "Diode SMC (DO-214AB)"
+    },
+    {
+      "identifier": "192435e0-5d0c-4c10-b670-f03c36acb0a6",
+      "label": "D6.2",
+      "net": "GND",
+      "x_mm": 218.1,
+      "y_mm": 137.5,
+      "layers": [
+        0
+      ],
+      "reference": "D6",
+      "footprint": "D_SMC",
+      "description": "Diode SMC (DO-214AB)"
+    },
+    {
+      "identifier": "a9e809cb-1621-429d-a4b5-3074fe864d10",
+      "label": "R25.1",
+      "net": "/BAT+",
+      "x_mm": 211.0,
+      "y_mm": 101.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R25",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "b45e0aa6-9b65-4178-af07-679c27d54764",
+      "label": "R25.2",
+      "net": "/BMS_VC5",
+      "x_mm": 211.0,
+      "y_mm": 102.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R25",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "e2f0c1d8-beec-47b0-bbc1-cd8253deac73",
+      "label": "MH5.1",
+      "net": "GND",
+      "x_mm": 199.0735,
+      "y_mm": 151.864,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "MH5",
+      "footprint": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "description": "Mounting Hole 2.7mm, M2.5, generated by kicad-footprint-generator mountinghole.py"
+    },
+    {
+      "identifier": "94096c41-77b5-46c3-ad68-d512ca5f373e",
+      "label": "R36.1",
+      "net": "GND",
+      "x_mm": 223.9125,
+      "y_mm": 94.0,
+      "layers": [
+        0
+      ],
+      "reference": "R36",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "cf591d26-5b38-47a2-aefe-c10c66b1ee88",
+      "label": "R36.2",
+      "net": "/BMS_N",
+      "x_mm": 222.0875,
+      "y_mm": 94.0,
+      "layers": [
+        0
+      ],
+      "reference": "R36",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "97d5ef8f-07f8-48bb-8a05-46983e5bf845",
+      "label": "R35.1",
+      "net": "/BMS_DO",
+      "x_mm": 224.0875,
+      "y_mm": 96.0,
+      "layers": [
+        0
+      ],
+      "reference": "R35",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "fdf3b544-8626-49a6-9317-2faaa0eac477",
+      "label": "R35.2",
+      "net": "/BMS_DOG",
+      "x_mm": 225.9125,
+      "y_mm": 96.0,
+      "layers": [
+        0
+      ],
+      "reference": "R35",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3f21d1a8-256d-4ca5-8a20-9992acf52fd4",
+      "label": "R13.1",
+      "net": "Net-(LED5-A)",
+      "x_mm": 220.5,
+      "y_mm": 76.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R13",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "4b491e3d-dff1-4e42-8084-5d866782372a",
+      "label": "R13.2",
+      "net": "Net-(U3-X0)",
+      "x_mm": 220.5,
+      "y_mm": 78.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R13",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "d166a933-291c-4697-b913-456c887536da",
+      "label": "C25.1",
+      "net": "/BMS_VC5",
+      "x_mm": 209.0,
+      "y_mm": 101.05,
+      "layers": [
+        0
+      ],
+      "reference": "C25",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "cfcddfe0-47db-4881-954e-5374de127f53",
+      "label": "C25.2",
+      "net": "/B-",
+      "x_mm": 209.0,
+      "y_mm": 102.95,
+      "layers": [
+        0
+      ],
+      "reference": "C25",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "1b1f96cb-a902-44b3-a75f-1072e353ca8f",
+      "label": "C9.1",
+      "net": "+3V3",
+      "x_mm": 205.5,
+      "y_mm": 87.55,
+      "layers": [
+        0
+      ],
+      "reference": "C9",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "903195dc-384b-41e6-8fc0-254bef92f836",
+      "label": "C9.2",
+      "net": "GND",
+      "x_mm": 205.5,
+      "y_mm": 89.45,
+      "layers": [
+        0
+      ],
+      "reference": "C9",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "ace8344f-27b8-4a1b-b4da-ae2bad74e577",
+      "label": "C17.1",
+      "net": "/CHG_COM3",
+      "x_mm": 230.1375,
+      "y_mm": 126.0,
+      "layers": [
+        0
+      ],
+      "reference": "C17",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "062d0437-6109-4093-a41c-8ba489a1b633",
+      "label": "C17.2",
+      "net": "GND",
+      "x_mm": 232.0375,
+      "y_mm": 126.0,
+      "layers": [
+        0
+      ],
+      "reference": "C17",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "e7960d64-a0ee-410e-a444-34f2c043ade7",
+      "label": "LED4.1",
+      "net": "GND",
+      "x_mm": 218.5,
+      "y_mm": 72.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED4",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "b7ed6d2d-f4b8-4cb9-bc63-fc749abae611",
+      "label": "LED4.2",
+      "net": "Net-(LED4-A)",
+      "x_mm": 218.5,
+      "y_mm": 74.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED4",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "acf168c6-3183-48ee-bdf5-810aea2bc0cb",
+      "label": "R4.1",
+      "net": "+3V3",
+      "x_mm": 227.5,
+      "y_mm": 76.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R4",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "1f62e711-c3ad-4927-83f5-dd33ee625d23",
+      "label": "R4.2",
+      "net": "/CFG1",
+      "x_mm": 227.5,
+      "y_mm": 77.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R4",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "62075286-a297-4cfe-9a4d-5a49f057ffc9",
+      "label": "D4.1",
+      "net": "/CHG_SW",
+      "x_mm": 227.5,
+      "y_mm": 110.0,
+      "layers": [
+        0
+      ],
+      "reference": "D4",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "99a90795-645e-4eb5-833a-c05fb68308e6",
+      "label": "D4.2",
+      "net": "GND",
+      "x_mm": 227.5,
+      "y_mm": 114.0,
+      "layers": [
+        0
+      ],
+      "reference": "D4",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "d7b33f3a-c2a1-4413-b859-06e9fa4727a9",
+      "label": "D7.1",
+      "net": "/+5V_OUT",
+      "x_mm": 204.0,
+      "y_mm": 140.0,
+      "layers": [
+        0
+      ],
+      "reference": "D7",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "fad8f822-2a97-413d-889a-872eb5379001",
+      "label": "D7.2",
+      "net": "GND",
+      "x_mm": 200.0,
+      "y_mm": 140.0,
+      "layers": [
+        0
+      ],
+      "reference": "D7",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "c48b8f8d-c760-4df6-ac1e-c08f24957d85",
+      "label": "R18.1",
+      "net": "+V_USB",
+      "x_mm": 224.5,
+      "y_mm": 116.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R18",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "69852a3a-b7e6-4e6d-8a76-feea9e3ebaa0",
+      "label": "R18.2",
+      "net": "Net-(LED7-A)",
+      "x_mm": 224.5,
+      "y_mm": 118.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R18",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "bf2898d5-6edf-4b02-8ab1-1842fd764291",
+      "label": "R20.1",
+      "net": "+V_USB",
+      "x_mm": 216.5,
+      "y_mm": 116.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R20",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "a3f32440-a856-4bca-bf6e-5b6c0ec6d3cf",
+      "label": "R20.2",
+      "net": "/PP_G",
+      "x_mm": 216.5,
+      "y_mm": 118.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R20",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "46fedffe-4ce9-4751-8db1-6709ffb54b1e",
+      "label": "C29.1",
+      "net": "/BMS_TOC2",
+      "x_mm": 217.5,
+      "y_mm": 91.95,
+      "layers": [
+        0
+      ],
+      "reference": "C29",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "f30d5f44-1eb2-45d8-b603-ff0154c38deb",
+      "label": "C29.2",
+      "net": "/B-",
+      "x_mm": 217.5,
+      "y_mm": 90.05,
+      "layers": [
+        0
+      ],
+      "reference": "C29",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "83e9509f-2eeb-4ae9-b3b2-674dd3892d2c",
+      "label": "R9.1",
+      "net": "/EN_3V3",
+      "x_mm": 203.5,
+      "y_mm": 87.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R9",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "9a0d596e-5c27-4f63-bcaa-9fe99d0e6241",
+      "label": "R9.2",
+      "net": "GND",
+      "x_mm": 203.5,
+      "y_mm": 89.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R9",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "a038a30c-3a61-4bba-834f-60255a60373b",
+      "label": "C24.1",
+      "net": "/BMS_VC4",
+      "x_mm": 209.0,
+      "y_mm": 99.45,
+      "layers": [
+        0
+      ],
+      "reference": "C24",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "10732fc9-7d17-4c5c-af83-cb469d242581",
+      "label": "C24.2",
+      "net": "/B-",
+      "x_mm": 209.0,
+      "y_mm": 97.55,
+      "layers": [
+        0
+      ],
+      "reference": "C24",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "704a2d1e-01ee-4920-97f6-523aa07c31cb",
+      "label": "LED1.1",
+      "net": "Net-(LED1-K)",
+      "x_mm": 212.0,
+      "y_mm": 77.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED1",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "2cbf7b0d-a959-4ff6-a811-f31b17f86020",
+      "label": "LED1.2",
+      "net": "Net-(LED1-A)",
+      "x_mm": 212.0,
+      "y_mm": 75.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED1",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "adcd8162-4bbf-4eef-8b34-683106feae28",
+      "label": "J2.1",
+      "net": "GND",
+      "x_mm": 242.5,
+      "y_mm": 94.045,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J2",
+      "footprint": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "description": "Terminal Block Phoenix MKDS-1,5-2-5.08, 2 pins, pitch 5.08mm, size 10.2x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf"
+    },
+    {
+      "identifier": "5d3e05b2-b8f3-41a2-810c-c3c311413b34",
+      "label": "J2.2",
+      "net": "+V_USB",
+      "x_mm": 242.5,
+      "y_mm": 88.965,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J2",
+      "footprint": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "description": "Terminal Block Phoenix MKDS-1,5-2-5.08, 2 pins, pitch 5.08mm, size 10.2x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf"
+    },
+    {
+      "identifier": "2e9a9438-f85f-4fe4-9dd1-75c94ad9e83f",
+      "label": "C4.1",
+      "net": "+V_USB",
+      "x_mm": 235.5,
+      "y_mm": 91.55,
+      "layers": [
+        0
+      ],
+      "reference": "C4",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "e8781c69-f3b5-4cc3-aacf-0445a4477f29",
+      "label": "C4.2",
+      "net": "GND",
+      "x_mm": 235.5,
+      "y_mm": 93.45,
+      "layers": [
+        0
+      ],
+      "reference": "C4",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "196b4a72-b7e1-4685-ac90-aaff16fe7b34",
+      "label": "C23.1",
+      "net": "/BMS_VC3",
+      "x_mm": 209.0,
+      "y_mm": 94.05,
+      "layers": [
+        0
+      ],
+      "reference": "C23",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "1f21755e-305c-4d3c-bc8f-85b092ca0b23",
+      "label": "C23.2",
+      "net": "/B-",
+      "x_mm": 209.0,
+      "y_mm": 95.95,
+      "layers": [
+        0
+      ],
+      "reference": "C23",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "f662592b-ef0b-4328-a1ad-2bb06d2511e1",
+      "label": "U2.1",
+      "net": "+V_USB",
+      "x_mm": 208.45,
+      "y_mm": 83.3625,
+      "layers": [
+        0
+      ],
+      "reference": "U2",
+      "footprint": "SOT-23-5",
+      "description": "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)"
+    },
+    {
+      "identifier": "411c0ca2-96de-4a12-8538-59827dbd9215",
+      "label": "U2.2",
+      "net": "GND",
+      "x_mm": 207.5,
+      "y_mm": 83.3625,
+      "layers": [
+        0
+      ],
+      "reference": "U2",
+      "footprint": "SOT-23-5",
+      "description": "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)"
+    },
+    {
+      "identifier": "eed97232-6fcc-4b9d-ac43-54d760d016b6",
+      "label": "U2.3",
+      "net": "/EN_3V3",
+      "x_mm": 206.55,
+      "y_mm": 83.3625,
+      "layers": [
+        0
+      ],
+      "reference": "U2",
+      "footprint": "SOT-23-5",
+      "description": "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)"
+    },
+    {
+      "identifier": "d843b2c7-cea1-4209-b390-cb701bd92256",
+      "label": "U2.4",
+      "net": "unconnected-(U2-NC-Pad4)",
+      "x_mm": 206.55,
+      "y_mm": 85.6375,
+      "layers": [
+        0
+      ],
+      "reference": "U2",
+      "footprint": "SOT-23-5",
+      "description": "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)"
+    },
+    {
+      "identifier": "f3f48e06-9bd3-4848-9564-0691dd2a9a16",
+      "label": "U2.5",
+      "net": "+3V3",
+      "x_mm": 208.45,
+      "y_mm": 85.6375,
+      "layers": [
+        0
+      ],
+      "reference": "U2",
+      "footprint": "SOT-23-5",
+      "description": "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)"
+    },
+    {
+      "identifier": "6e157997-1ca6-4963-9433-881492fa5be8",
+      "label": "R32.1",
+      "net": "/BMS_TRH",
+      "x_mm": 221.5,
+      "y_mm": 91.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R32",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "93704109-5625-4f10-9420-253fd0f8cc1c",
+      "label": "R32.2",
+      "net": "/B-",
+      "x_mm": 221.5,
+      "y_mm": 90.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R32",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "e6d3ee04-1c95-47ca-928a-01b1826061e0",
+      "label": "R2.1",
+      "net": "+3V3",
+      "x_mm": 211.5,
+      "y_mm": 82.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R2",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "26111e1b-7ec0-4012-baa9-df45f3573791",
+      "label": "R2.2",
+      "net": "/PG",
+      "x_mm": 211.5,
+      "y_mm": 84.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R2",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "2d98465e-c27e-41a9-9612-dfca32bf953c",
+      "label": "C10.1",
+      "net": "+V_USB",
+      "x_mm": 223.0,
+      "y_mm": 114.475,
+      "layers": [
+        0
+      ],
+      "reference": "C10",
+      "footprint": "C_1210_3225Metric",
+      "description": "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "267c8d21-fd8c-415c-9e4c-afed17fbfe62",
+      "label": "C10.2",
+      "net": "GND",
+      "x_mm": 223.0,
+      "y_mm": 111.525,
+      "layers": [
+        0
+      ],
+      "reference": "C10",
+      "footprint": "C_1210_3225Metric",
+      "description": "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "a89fa363-f213-4424-bf3d-ef14c1744435",
+      "label": "R23.1",
+      "net": "/CELL1",
+      "x_mm": 211.0,
+      "y_mm": 94.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R23",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "fce2c741-ae35-4071-8096-88f95f1ec016",
+      "label": "R23.2",
+      "net": "/BMS_VC3",
+      "x_mm": 211.0,
+      "y_mm": 95.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R23",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "c462a028-c771-434e-81b0-9661544bc25c",
+      "label": "RT1.1",
+      "net": "/CHG_TEMP",
+      "x_mm": 219.0,
+      "y_mm": 123.9125,
+      "layers": [
+        0
+      ],
+      "reference": "RT1",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3c503ec4-8e9d-48b5-b57e-1e03d2918ddf",
+      "label": "RT1.2",
+      "net": "GND",
+      "x_mm": 219.0,
+      "y_mm": 122.0875,
+      "layers": [
+        0
+      ],
+      "reference": "RT1",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "291a1248-d656-49a4-9a58-a7b00df4a8f3",
+      "label": "C27.1",
+      "net": "/BMS_TOVD",
+      "x_mm": 213.5,
+      "y_mm": 91.95,
+      "layers": [
+        0
+      ],
+      "reference": "C27",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "d25fd609-b471-49b9-9b74-016572c53647",
+      "label": "C27.2",
+      "net": "/B-",
+      "x_mm": 213.5,
+      "y_mm": 90.05,
+      "layers": [
+        0
+      ],
+      "reference": "C27",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "7567444b-5c29-4b36-9436-898cf44762c6",
+      "label": "R5.1",
+      "net": "+3V3",
+      "x_mm": 229.5,
+      "y_mm": 76.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R5",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "1547f044-bff5-4885-8562-55ecb770d109",
+      "label": "R5.2",
+      "net": "/CFG2_SCL",
+      "x_mm": 229.5,
+      "y_mm": 77.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R5",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "81ba6595-03af-4f04-b222-767f9fb760de",
+      "label": "C16.1",
+      "net": "Net-(C16-Pad1)",
+      "x_mm": 234.0875,
+      "y_mm": 127.95,
+      "layers": [
+        0
+      ],
+      "reference": "C16",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "b8c5c977-550e-4e36-89fd-3313cbbddb0e",
+      "label": "C16.2",
+      "net": "GND",
+      "x_mm": 234.0875,
+      "y_mm": 126.05,
+      "layers": [
+        0
+      ],
+      "reference": "C16",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "5d3e9690-e28e-4d62-a29b-d0cd448931ae",
+      "label": "C3.1",
+      "net": "+V_USB",
+      "x_mm": 203.05,
+      "y_mm": 72.0,
+      "layers": [
+        0
+      ],
+      "reference": "C3",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "a1d1b3c9-ddb0-40bf-b3bf-8daa4722f4bc",
+      "label": "C3.2",
+      "net": "GND",
+      "x_mm": 204.95,
+      "y_mm": 72.0,
+      "layers": [
+        0
+      ],
+      "reference": "C3",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "f3b75c85-8c60-430a-8de8-28cfd82be418",
+      "label": "D1.1",
+      "net": "GND",
+      "x_mm": 205.7875,
+      "y_mm": 80.0,
+      "layers": [
+        0
+      ],
+      "reference": "D1",
+      "footprint": "D_0603_1608Metric",
+      "description": "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)"
+    },
+    {
+      "identifier": "b6fcdc15-acc1-4067-a1d7-bfbb693cdfc4",
+      "label": "D1.2",
+      "net": "/USB_P",
+      "x_mm": 204.2125,
+      "y_mm": 80.0,
+      "layers": [
+        0
+      ],
+      "reference": "D1",
+      "footprint": "D_0603_1608Metric",
+      "description": "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)"
+    },
+    {
+      "identifier": "64af8c44-e523-4640-8473-53dae0f5da9e",
+      "label": "R10.1",
+      "net": "Net-(LED2-A)",
+      "x_mm": 216.5,
+      "y_mm": 76.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R10",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "ddc603e6-ba37-44a1-ad12-cb15c94e4902",
+      "label": "R10.2",
+      "net": "Net-(U3-X2)",
+      "x_mm": 216.5,
+      "y_mm": 78.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R10",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "baa1b116-ad5e-4a10-af2c-1fa9a116b212",
+      "label": "R17.1",
+      "net": "/CHG_COM2",
+      "x_mm": 230.175,
+      "y_mm": 128.0,
+      "layers": [
+        0
+      ],
+      "reference": "R17",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "21352b39-0aa9-4d66-b329-fc030c4c990d",
+      "label": "R17.2",
+      "net": "Net-(C16-Pad1)",
+      "x_mm": 232.0,
+      "y_mm": 128.0,
+      "layers": [
+        0
+      ],
+      "reference": "R17",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "b748811f-e4a1-4711-8056-e3ba77e6a4b1",
+      "label": "R1.1",
+      "net": "+3V3",
+      "x_mm": 211.5875,
+      "y_mm": 87.0,
+      "layers": [
+        0
+      ],
+      "reference": "R1",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "9469935b-f6c9-4c1e-8180-9e3b7f9d40fd",
+      "label": "R1.2",
+      "net": "Net-(LED1-A)",
+      "x_mm": 213.4125,
+      "y_mm": 87.0,
+      "layers": [
+        0
+      ],
+      "reference": "R1",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "cf1cdc93-39c4-477b-a45d-646352fb7a0c",
+      "label": "MH6.1",
+      "net": "GND",
+      "x_mm": 241.2015,
+      "y_mm": 152.0,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "MH6",
+      "footprint": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "description": "Mounting Hole 2.7mm, M2.5, generated by kicad-footprint-generator mountinghole.py"
+    },
+    {
+      "identifier": "e7aa76a6-e326-402a-a650-7b12c0d84661",
+      "label": "R21.1",
+      "net": "/PP_G",
+      "x_mm": 209.0,
+      "y_mm": 127.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R21",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "14bf3337-1252-43a9-ae14-ee3d64c7f446",
+      "label": "R21.2",
+      "net": "GND",
+      "x_mm": 209.0,
+      "y_mm": 125.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R21",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "7eddd388-a1a3-4379-a83c-2f6da69d999f",
+      "label": "J5.1",
+      "net": "/B-",
+      "x_mm": 197.475,
+      "y_mm": 96.75,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J5",
+      "footprint": "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "description": "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)"
+    },
+    {
+      "identifier": "88b09216-1d2e-48d0-9783-2bdb38c86a13",
+      "label": "J5.2",
+      "net": "/CELL1",
+      "x_mm": 197.475,
+      "y_mm": 94.25,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J5",
+      "footprint": "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "description": "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)"
+    },
+    {
+      "identifier": "ecd866cc-9c1f-49a5-9263-5d724d00034e",
+      "label": "J5.3",
+      "net": "/CELL2",
+      "x_mm": 197.475,
+      "y_mm": 91.75,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J5",
+      "footprint": "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "description": "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)"
+    },
+    {
+      "identifier": "a6ceb8b6-332a-45a2-b588-4f6457d4f273",
+      "label": "J5.4",
+      "net": "/BAT+",
+      "x_mm": 197.475,
+      "y_mm": 89.25,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J5",
+      "footprint": "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "description": "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)"
+    },
+    {
+      "identifier": "692efdd6-1a32-4d72-83b7-4f5fab4800c4",
+      "label": "C6.1",
+      "net": "+V_USB",
+      "x_mm": 207.0,
+      "y_mm": 76.45,
+      "layers": [
+        0
+      ],
+      "reference": "C6",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "79137053-56ba-4844-9344-22aefb3f0365",
+      "label": "C6.2",
+      "net": "GND",
+      "x_mm": 207.0,
+      "y_mm": 74.55,
+      "layers": [
+        0
+      ],
+      "reference": "C6",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "da6c83f5-aa7e-4b75-9308-a31fd2a3a90a",
+      "label": "D5.1",
+      "net": "/VSYS",
+      "x_mm": 210.5,
+      "y_mm": 121.5,
+      "layers": [
+        0
+      ],
+      "reference": "D5",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "e5e10094-1d4a-44b2-8545-d8d5e8b033e0",
+      "label": "D5.2",
+      "net": "+V_USB",
+      "x_mm": 210.5,
+      "y_mm": 117.5,
+      "layers": [
+        0
+      ],
+      "reference": "D5",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "93bacfd1-57da-44fd-841b-a56e5a3f339e",
+      "label": "U3.1",
+      "net": "Net-(U3-X4)",
+      "x_mm": 215.055,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "384b0645-8588-4c62-9f38-cb02e525741e",
+      "label": "U3.2",
+      "net": "Net-(U3-X4)",
+      "x_mm": 216.325,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "c99f5b9e-7efd-4bb0-9c9d-3bc56c87417c",
+      "label": "U3.3",
+      "net": "+3V3",
+      "x_mm": 217.595,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "13df8eae-cff4-48ab-bcb7-1bf513aa7df2",
+      "label": "U3.4",
+      "net": "Net-(U3-X4)",
+      "x_mm": 218.865,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "fe5639f9-197e-4b1e-89f3-c8d8d47bbbec",
+      "label": "U3.5",
+      "net": "Net-(U3-X4)",
+      "x_mm": 220.135,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "9f2461d3-97e6-431f-bc1d-293fd75ba2a0",
+      "label": "U3.6",
+      "net": "/PG",
+      "x_mm": 221.405,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "3d93a051-1dfc-4e71-b5d2-7c63508bfcd7",
+      "label": "U3.7",
+      "net": "GND",
+      "x_mm": 222.675,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "8571d28c-c4a1-4350-bfd7-92a4054e8627",
+      "label": "U3.8",
+      "net": "GND",
+      "x_mm": 223.945,
+      "y_mm": 86.475,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "6f4aac7a-5ac2-486a-94f8-7184053781e1",
+      "label": "U3.9",
+      "net": "/CFG1",
+      "x_mm": 223.945,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "1cd48891-659c-4270-9139-9c487d500de2",
+      "label": "U3.10",
+      "net": "/CFG2_SCL",
+      "x_mm": 222.675,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "fc6982a2-0f63-43f1-861c-4bb2215dd28c",
+      "label": "U3.11",
+      "net": "/CFG3_SDA",
+      "x_mm": 221.405,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "1ac9f665-c9be-47a6-ad68-09938d217610",
+      "label": "U3.12",
+      "net": "Net-(U3-X3)",
+      "x_mm": 220.135,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "c9f43e96-b889-4fb0-8c72-f8e52bc08d07",
+      "label": "U3.13",
+      "net": "Net-(U3-X0)",
+      "x_mm": 218.865,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "09e47558-4d14-419f-b639-6fdf0747853f",
+      "label": "U3.14",
+      "net": "Net-(U3-X1)",
+      "x_mm": 217.595,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "53724a92-b730-43b3-9e0e-3b77e32d733f",
+      "label": "U3.15",
+      "net": "Net-(U3-X2)",
+      "x_mm": 216.325,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "649fe413-129a-4e9d-b57c-d7311c1cc055",
+      "label": "U3.16",
+      "net": "+3V3",
+      "x_mm": 215.055,
+      "y_mm": 81.525,
+      "layers": [
+        0
+      ],
+      "reference": "U3",
+      "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)"
+    },
+    {
+      "identifier": "e3e87540-2eea-42f2-999d-a11b9e7252f8",
+      "label": "R38.1",
+      "net": "/BMS_VCC",
+      "x_mm": 226.9125,
+      "y_mm": 103.0,
+      "layers": [
+        0
+      ],
+      "reference": "R38",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "b4c7e1f5-e9b4-49c8-aad6-66ed06269704",
+      "label": "R38.2",
+      "net": "/BMS_DOIN",
+      "x_mm": 225.0875,
+      "y_mm": 103.0,
+      "layers": [
+        0
+      ],
+      "reference": "R38",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "ddb323fb-8e94-447a-9996-a7db898dda2a",
+      "label": "R8.1",
+      "net": "/CC2",
+      "x_mm": 207.5875,
+      "y_mm": 81.5,
+      "layers": [
+        0
+      ],
+      "reference": "R8",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "121d064e-3e9f-4587-9431-4edb2876a841",
+      "label": "R8.2",
+      "net": "GND",
+      "x_mm": 209.4125,
+      "y_mm": 81.5,
+      "layers": [
+        0
+      ],
+      "reference": "R8",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "ca71b3e1-cce6-49aa-8dfc-d96dc61a75c6",
+      "label": "R15.1",
+      "net": "/CHG_CSP",
+      "x_mm": 232.6875,
+      "y_mm": 123.0,
+      "layers": [
+        0
+      ],
+      "reference": "R15",
+      "footprint": "R_2010_5025Metric",
+      "description": "Resistor SMD 2010 (5025 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "8f14ea10-70f2-4bbc-b5f5-660823c11927",
+      "label": "R15.2",
+      "net": "/P+",
+      "x_mm": 237.3125,
+      "y_mm": 123.0,
+      "layers": [
+        0
+      ],
+      "reference": "R15",
+      "footprint": "R_2010_5025Metric",
+      "description": "Resistor SMD 2010 (5025 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "d0db803b-f25a-4941-b7c3-56c532706728",
+      "label": "C26.1",
+      "net": "/BMS_TOV",
+      "x_mm": 223.0,
+      "y_mm": 100.95,
+      "layers": [
+        0
+      ],
+      "reference": "C26",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "f4849e7d-7e3b-43d8-a7b7-b0e9a83fb522",
+      "label": "C26.2",
+      "net": "/B-",
+      "x_mm": 223.0,
+      "y_mm": 99.05,
+      "layers": [
+        0
+      ],
+      "reference": "C26",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "4de5c7ce-967f-4c1d-bedc-d3332e6bed3f",
+      "label": "R6.1",
+      "net": "+3V3",
+      "x_mm": 231.5,
+      "y_mm": 76.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R6",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "a4559183-67fe-4fa6-b28a-9d96912510c9",
+      "label": "R6.2",
+      "net": "/CFG3_SDA",
+      "x_mm": 231.5,
+      "y_mm": 77.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R6",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "cf52f47c-c0a0-4805-8d89-0947cfa4ed2b",
+      "label": "LED3.1",
+      "net": "GND",
+      "x_mm": 222.5,
+      "y_mm": 72.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED3",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "d460d1c4-0d17-43db-aa8d-59320ef4b32b",
+      "label": "LED3.2",
+      "net": "Net-(LED3-A)",
+      "x_mm": 222.5,
+      "y_mm": 74.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED3",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "ae9986ee-5c51-4a12-bcb7-2730cfd8a22d",
+      "label": "MH2.1",
+      "net": "GND",
+      "x_mm": 242.0,
+      "y_mm": 70.0,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "MH2",
+      "footprint": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "description": "Mounting Hole 2.7mm, M2.5, generated by kicad-footprint-generator mountinghole.py"
+    },
+    {
+      "identifier": "9bcf3674-a644-4736-9afb-e6d9a920f5b0",
+      "label": "C5.1",
+      "net": "+3V3",
+      "x_mm": 211.5,
+      "y_mm": 80.95,
+      "layers": [
+        0
+      ],
+      "reference": "C5",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "4aca6663-b565-424d-a9a2-e510f608d9dc",
+      "label": "C5.2",
+      "net": "GND",
+      "x_mm": 211.5,
+      "y_mm": 79.05,
+      "layers": [
+        0
+      ],
+      "reference": "C5",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "093b0c7d-3c8a-477b-990b-c868e987d377",
+      "label": "LED7.1",
+      "net": "/CHG_CHRG",
+      "x_mm": 226.5,
+      "y_mm": 118.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED7",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "5c4cc7f7-eb46-4185-8b57-b6440fe47a7e",
+      "label": "LED7.2",
+      "net": "Net-(LED7-A)",
+      "x_mm": 226.5,
+      "y_mm": 116.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED7",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "37a24bcb-fde1-4e80-aae0-d3ae57aa23d1",
+      "label": "C15.1",
+      "net": "/CHG_COM1",
+      "x_mm": 219.0,
+      "y_mm": 127.95,
+      "layers": [
+        0
+      ],
+      "reference": "C15",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "5eb7b5e7-5091-4e30-99e8-b0d53256fd7c",
+      "label": "C15.2",
+      "net": "GND",
+      "x_mm": 219.0,
+      "y_mm": 126.05,
+      "layers": [
+        0
+      ],
+      "reference": "C15",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "41b4a696-124e-4762-9d09-c7d60cd07bcb",
+      "label": "C30.1",
+      "net": "/+5V_OUT",
+      "x_mm": 202.54,
+      "y_mm": 143.5,
+      "layers": [
+        0
+      ],
+      "reference": "C30",
+      "footprint": "CP_EIA-3528-21_Kemet-B",
+      "description": "Tantalum Capacitor SMD Kemet-B (3528-21 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)"
+    },
+    {
+      "identifier": "5a7ad0d2-7614-4b89-b2be-291ae774c131",
+      "label": "C30.2",
+      "net": "GND",
+      "x_mm": 199.46,
+      "y_mm": 143.5,
+      "layers": [
+        0
+      ],
+      "reference": "C30",
+      "footprint": "CP_EIA-3528-21_Kemet-B",
+      "description": "Tantalum Capacitor SMD Kemet-B (3528-21 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)"
+    },
+    {
+      "identifier": "ed5281df-6fe9-4c87-8664-9985aafc9c15",
+      "label": "C21.1",
+      "net": "+5V",
+      "x_mm": 243.0,
+      "y_mm": 143.05,
+      "layers": [
+        0
+      ],
+      "reference": "C21",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "af721d85-def8-4872-9723-934b41d0ee50",
+      "label": "C21.2",
+      "net": "GND",
+      "x_mm": 243.0,
+      "y_mm": 144.95,
+      "layers": [
+        0
+      ],
+      "reference": "C21",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "b9566224-69c7-4ee9-a568-ef1e3def5e95",
+      "label": "R40.1",
+      "net": "/+5V_OUT",
+      "x_mm": 205.09,
+      "y_mm": 146.5,
+      "layers": [
+        0
+      ],
+      "reference": "R40",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3bd35186-762d-477e-b0d1-c26467cd2f36",
+      "label": "R40.2",
+      "net": "/CC1_OUT",
+      "x_mm": 206.915,
+      "y_mm": 146.5,
+      "layers": [
+        0
+      ],
+      "reference": "R40",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "6b0d0a6a-efec-46e5-98f9-24d4f79e14a5",
+      "label": "C14.1",
+      "net": "/P+",
+      "x_mm": 236.5,
+      "y_mm": 127.95,
+      "layers": [
+        0
+      ],
+      "reference": "C14",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "17e34e4d-5fcc-4892-9190-3748f392087a",
+      "label": "C14.2",
+      "net": "GND",
+      "x_mm": 236.5,
+      "y_mm": 126.05,
+      "layers": [
+        0
+      ],
+      "reference": "C14",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "ce1a835e-0b65-4c57-8937-3cbb673d9c3a",
+      "label": "R19.1",
+      "net": "+V_USB",
+      "x_mm": 230.5,
+      "y_mm": 116.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R19",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3c1635e4-23fa-4de6-93a2-972753e206f0",
+      "label": "R19.2",
+      "net": "Net-(LED8-A)",
+      "x_mm": 230.5,
+      "y_mm": 118.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R19",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "1603619e-d27e-4de9-9b68-781d7e10703c",
+      "label": "C19.1",
+      "net": "/VSYS",
+      "x_mm": 225.45,
+      "y_mm": 131.5,
+      "layers": [
+        0
+      ],
+      "reference": "C19",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "5c9f41b8-b1e8-41a1-8363-cab86f0c3731",
+      "label": "C19.2",
+      "net": "GND",
+      "x_mm": 223.55,
+      "y_mm": 131.5,
+      "layers": [
+        0
+      ],
+      "reference": "C19",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "5d53b4d0-b7e9-430c-b1d2-cb454f84a81c",
+      "label": "Q1.1",
+      "net": "/PG",
+      "x_mm": 208.855,
+      "y_mm": 74.5,
+      "layers": [
+        0
+      ],
+      "reference": "Q1",
+      "footprint": "SOT-523",
+      "description": "SOT523, https://www.diodes.com/assets/Package-Files/SOT523.pdf"
+    },
+    {
+      "identifier": "5f868430-ec62-4d7b-a7d4-09450906583e",
+      "label": "Q1.2",
+      "net": "GND",
+      "x_mm": 208.855,
+      "y_mm": 75.5,
+      "layers": [
+        0
+      ],
+      "reference": "Q1",
+      "footprint": "SOT-523",
+      "description": "SOT523, https://www.diodes.com/assets/Package-Files/SOT523.pdf"
+    },
+    {
+      "identifier": "1a13644a-8d0a-45e9-aaa3-691429a91461",
+      "label": "Q1.3",
+      "net": "Net-(LED1-K)",
+      "x_mm": 210.145,
+      "y_mm": 75.0,
+      "layers": [
+        0
+      ],
+      "reference": "Q1",
+      "footprint": "SOT-523",
+      "description": "SOT523, https://www.diodes.com/assets/Package-Files/SOT523.pdf"
+    },
+    {
+      "identifier": "5b654dd8-85d3-40ac-8b18-fad6a17f6a38",
+      "label": "J6.1",
+      "net": "/BAT+",
+      "x_mm": 197.8275,
+      "y_mm": 103.455,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J6",
+      "footprint": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "description": "Terminal Block Phoenix MKDS-1,5-2-5.08, 2 pins, pitch 5.08mm, size 10.2x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf"
+    },
+    {
+      "identifier": "a6192258-7302-4736-8df7-3aab344cd9f9",
+      "label": "J6.2",
+      "net": "/B-",
+      "x_mm": 197.8275,
+      "y_mm": 108.535,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "J6",
+      "footprint": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "description": "Terminal Block Phoenix MKDS-1,5-2-5.08, 2 pins, pitch 5.08mm, size 10.2x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf"
+    },
+    {
+      "identifier": "cd76eb57-8bac-4610-bf8f-cc34b7289c65",
+      "label": "C11.1",
+      "net": "+V_USB",
+      "x_mm": 212.0,
+      "y_mm": 114.475,
+      "layers": [
+        0
+      ],
+      "reference": "C11",
+      "footprint": "C_1210_3225Metric",
+      "description": "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "558001ed-f020-42c7-aaf2-ccf143e2dd0f",
+      "label": "C11.2",
+      "net": "GND",
+      "x_mm": 212.0,
+      "y_mm": 111.525,
+      "layers": [
+        0
+      ],
+      "reference": "C11",
+      "footprint": "C_1210_3225Metric",
+      "description": "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "5c719017-f143-4f63-9680-4c5261e1209a",
+      "label": "C28.1",
+      "net": "/BMS_TOC1",
+      "x_mm": 215.5,
+      "y_mm": 91.95,
+      "layers": [
+        0
+      ],
+      "reference": "C28",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "5f97ed2c-b400-4565-9aaf-fee00d61c716",
+      "label": "C28.2",
+      "net": "/B-",
+      "x_mm": 215.5,
+      "y_mm": 90.05,
+      "layers": [
+        0
+      ],
+      "reference": "C28",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "1bacc234-8e00-43fa-8299-d6d7e7f6b221",
+      "label": "R16.1",
+      "net": "+V_USB",
+      "x_mm": 218.5,
+      "y_mm": 116.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R16",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "6c52e5f6-c04f-4048-ae7e-9bd63d39e9b2",
+      "label": "R16.2",
+      "net": "GND",
+      "x_mm": 218.5,
+      "y_mm": 118.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R16",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "2a2ad1d7-ce83-4f0b-9828-657a4699f5c6",
+      "label": "R14.1",
+      "net": "Net-(LED6-A)",
+      "x_mm": 214.5,
+      "y_mm": 76.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R14",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "06ad12d4-ec4c-4ba8-9355-aee0a00c591b",
+      "label": "R14.2",
+      "net": "Net-(U3-X4)",
+      "x_mm": 214.5,
+      "y_mm": 78.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R14",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3ffd114d-fd5c-4434-970b-f29b683e26bf",
+      "label": "C1.1",
+      "net": "+V_USB",
+      "x_mm": 204.5,
+      "y_mm": 75.95,
+      "layers": [
+        0
+      ],
+      "reference": "C1",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "92797bd9-1f6e-4828-986a-61985ffede1d",
+      "label": "C1.2",
+      "net": "GND",
+      "x_mm": 204.5,
+      "y_mm": 74.05,
+      "layers": [
+        0
+      ],
+      "reference": "C1",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "ae7f0610-f6d4-4721-93de-edbcdd5f07d7",
+      "label": "C13.1",
+      "net": "/P+",
+      "x_mm": 238.5,
+      "y_mm": 127.95,
+      "layers": [
+        0
+      ],
+      "reference": "C13",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "e7d33749-d2ba-4658-b739-8a8f488563f2",
+      "label": "C13.2",
+      "net": "GND",
+      "x_mm": 238.5,
+      "y_mm": 126.05,
+      "layers": [
+        0
+      ],
+      "reference": "C13",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "a4f75865-95cf-4106-8b5c-8eb40ced17b6",
+      "label": "L3.1",
+      "net": "+5V",
+      "x_mm": 214.575,
+      "y_mm": 138.0,
+      "layers": [
+        0
+      ],
+      "reference": "L3",
+      "footprint": "L_Bourns_SRN6045TA",
+      "description": "http://www.bourns.com/docs/product-datasheets/srn6045ta.pdf"
+    },
+    {
+      "identifier": "60637d07-6f3e-43a5-86c1-3b09affa3402",
+      "label": "L3.2",
+      "net": "/+5V_OUT",
+      "x_mm": 210.425,
+      "y_mm": 138.0,
+      "layers": [
+        0
+      ],
+      "reference": "L3",
+      "footprint": "L_Bourns_SRN6045TA",
+      "description": "http://www.bourns.com/docs/product-datasheets/srn6045ta.pdf"
+    },
+    {
+      "identifier": "28d7836f-a4c7-4334-9183-73db3df16ae7",
+      "label": "C7.1",
+      "net": "+3V3",
+      "x_mm": 207.5,
+      "y_mm": 87.55,
+      "layers": [
+        0
+      ],
+      "reference": "C7",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "2cc047cf-a415-40bf-a6fb-ac9231a36a6b",
+      "label": "C7.2",
+      "net": "GND",
+      "x_mm": 207.5,
+      "y_mm": 89.45,
+      "layers": [
+        0
+      ],
+      "reference": "C7",
+      "footprint": "C_0805_2012Metric",
+      "description": "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "d15925c6-d784-4b98-95b2-3c9eb516bb9e",
+      "label": "L1.1",
+      "net": "/CHG_SW",
+      "x_mm": 237.5,
+      "y_mm": 100.55,
+      "layers": [
+        0
+      ],
+      "reference": "L1",
+      "footprint": "L_12x12mm_H8mm",
+      "description": "Choke, SMD, 12x12mm 8mm height"
+    },
+    {
+      "identifier": "be08a9be-6c1c-4cff-b3cc-f1e0c26c26b3",
+      "label": "L1.2",
+      "net": "/CHG_CSP",
+      "x_mm": 237.5,
+      "y_mm": 110.45,
+      "layers": [
+        0
+      ],
+      "reference": "L1",
+      "footprint": "L_12x12mm_H8mm",
+      "description": "Choke, SMD, 12x12mm 8mm height"
+    },
+    {
+      "identifier": "8613f860-b1ea-41c3-9aa3-fb61f57a1926",
+      "label": "LED6.1",
+      "net": "GND",
+      "x_mm": 214.5,
+      "y_mm": 72.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED6",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "9f97f657-ea64-49fe-95a9-6629ebb4c4c3",
+      "label": "LED6.2",
+      "net": "Net-(LED6-A)",
+      "x_mm": 214.5,
+      "y_mm": 74.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED6",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "43746f66-f2c6-435c-8e57-8b1f29275896",
+      "label": "MH3.1",
+      "net": "GND",
+      "x_mm": 199.0735,
+      "y_mm": 115.56,
+      "layers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference": "MH3",
+      "footprint": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "description": "Mounting Hole 2.7mm, M2.5, generated by kicad-footprint-generator mountinghole.py"
+    },
+    {
+      "identifier": "451da604-d4ab-4468-8468-7898b653d56b",
+      "label": "RT2.1",
+      "net": "/BMS_NTC",
+      "x_mm": 219.5,
+      "y_mm": 91.9125,
+      "layers": [
+        0
+      ],
+      "reference": "RT2",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "49cacc9a-32b2-4409-91c4-b3d608f61393",
+      "label": "RT2.2",
+      "net": "/B-",
+      "x_mm": 219.5,
+      "y_mm": 90.0875,
+      "layers": [
+        0
+      ],
+      "reference": "RT2",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "c54a0fb9-3c23-4a02-8a8d-ab493a9152ad",
+      "label": "U4.1",
+      "net": "/CHG_VG",
+      "x_mm": 221.6375,
+      "y_mm": 123.725,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "2bb8c1c1-0873-4f81-a393-958cbbb9003c",
+      "label": "U4.2",
+      "net": "GND",
+      "x_mm": 221.6375,
+      "y_mm": 124.375,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "85d746e7-9ce9-41d0-b915-4b83ea72de79",
+      "label": "U4.3",
+      "net": "GND",
+      "x_mm": 221.6375,
+      "y_mm": 125.025,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "af22ef68-dd53-480d-88c8-54142fdd0617",
+      "label": "U4.4",
+      "net": "/CHG_CHRG",
+      "x_mm": 221.6375,
+      "y_mm": 125.675,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "8ae35d57-9c51-461f-ba72-8d56532d8cfd",
+      "label": "U4.5",
+      "net": "/CHG_DONE",
+      "x_mm": 221.6375,
+      "y_mm": 126.325,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "da7315ff-a569-4378-9af6-2688fa47098e",
+      "label": "U4.6",
+      "net": "/CHG_TEMP",
+      "x_mm": 221.6375,
+      "y_mm": 126.975,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "e7fafaf3-3484-4dd3-a6cc-13789f85b139",
+      "label": "U4.7",
+      "net": "GND",
+      "x_mm": 221.6375,
+      "y_mm": 127.625,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "33765938-a448-4d3a-b39f-ef7ed38be55e",
+      "label": "U4.8",
+      "net": "/CHG_COM1",
+      "x_mm": 221.6375,
+      "y_mm": 128.275,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "1d5a0e9d-8892-4932-95c4-5400a2bfb0bf",
+      "label": "U4.9",
+      "net": "/CHG_COM2",
+      "x_mm": 227.3625,
+      "y_mm": 128.275,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "f69586b9-456e-4d57-a5ea-cae08e9aa758",
+      "label": "U4.10",
+      "net": "GND",
+      "x_mm": 227.3625,
+      "y_mm": 127.625,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "4846c2e7-96ae-4a45-9363-a2b9af65f965",
+      "label": "U4.11",
+      "net": "/CHG_COM3",
+      "x_mm": 227.3625,
+      "y_mm": 126.975,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "b704aff8-2e0e-4b9f-a31b-10bba8e5e09a",
+      "label": "U4.12",
+      "net": "unconnected-(U4-NC-Pad12)",
+      "x_mm": 227.3625,
+      "y_mm": 126.325,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "922236d6-7c00-4152-93ec-827d8755a347",
+      "label": "U4.13",
+      "net": "/CHG_CSP",
+      "x_mm": 227.3625,
+      "y_mm": 125.675,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "bd22d059-84f3-4cf2-8aed-7158f3efb7ff",
+      "label": "U4.14",
+      "net": "/P+",
+      "x_mm": 227.3625,
+      "y_mm": 125.025,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "0b812126-ad2b-4c2c-a7c9-06b6b727e19f",
+      "label": "U4.15",
+      "net": "+V_USB",
+      "x_mm": 227.3625,
+      "y_mm": 124.375,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "85769cf5-89a4-4a7b-a807-82fd8dbee817",
+      "label": "U4.16",
+      "net": "/CHG_DRV",
+      "x_mm": 227.3625,
+      "y_mm": 123.725,
+      "layers": [
+        0
+      ],
+      "reference": "U4",
+      "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+      "description": "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)"
+    },
+    {
+      "identifier": "4e24aafd-7f52-4014-92fb-b01661875ead",
+      "label": "R12.1",
+      "net": "Net-(LED4-A)",
+      "x_mm": 218.5,
+      "y_mm": 76.5875,
+      "layers": [
+        0
+      ],
+      "reference": "R12",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "2634f447-251e-4728-918a-ed26313729e8",
+      "label": "R12.2",
+      "net": "Net-(U3-X1)",
+      "x_mm": 218.5,
+      "y_mm": 78.4125,
+      "layers": [
+        0
+      ],
+      "reference": "R12",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "54f6868d-27ab-42f6-9090-0b1878f9e139",
+      "label": "LED5.1",
+      "net": "GND",
+      "x_mm": 220.5,
+      "y_mm": 72.5625,
+      "layers": [
+        0
+      ],
+      "reference": "LED5",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "cf2e3c21-e3eb-4caa-9234-59dc8b549dbb",
+      "label": "LED5.2",
+      "net": "Net-(LED5-A)",
+      "x_mm": 220.5,
+      "y_mm": 74.4375,
+      "layers": [
+        0
+      ],
+      "reference": "LED5",
+      "footprint": "LED_0805_2012Metric",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)"
+    },
+    {
+      "identifier": "7e95623e-b5dd-4ee5-a8e3-184cb809be87",
+      "label": "R22.1",
+      "net": "/BAT+",
+      "x_mm": 215.0,
+      "y_mm": 108.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R22",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "b17f0e44-13f7-4368-ac45-1de7830c21a8",
+      "label": "R22.2",
+      "net": "/BMS_VCC",
+      "x_mm": 215.0,
+      "y_mm": 107.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R22",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "7483ec9b-dcce-4a5d-bfaf-9b1488df8f10",
+      "label": "D3.1",
+      "net": "/CHG_SW",
+      "x_mm": 228.5,
+      "y_mm": 106.0,
+      "layers": [
+        0
+      ],
+      "reference": "D3",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "c4c986b1-326a-4232-a712-a1fd89771dc1",
+      "label": "D3.2",
+      "net": "Net-(D3-A)",
+      "x_mm": 224.5,
+      "y_mm": 106.0,
+      "layers": [
+        0
+      ],
+      "reference": "D3",
+      "footprint": "D_SMA",
+      "description": "Diode SMA (DO-214AC)"
+    },
+    {
+      "identifier": "a44625c0-9731-47d6-a37b-7b7c72e385d6",
+      "label": "R34.1",
+      "net": "/BMS_CO",
+      "x_mm": 221.0,
+      "y_mm": 105.0875,
+      "layers": [
+        0
+      ],
+      "reference": "R34",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "14193736-89d4-4cfd-903a-9d30419b8833",
+      "label": "R34.2",
+      "net": "GND",
+      "x_mm": 221.0,
+      "y_mm": 106.9125,
+      "layers": [
+        0
+      ],
+      "reference": "R34",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "9282d6db-7765-4315-bc14-ff9ef91f2599",
+      "label": "C22.1",
+      "net": "/BMS_VCC",
+      "x_mm": 221.025,
+      "y_mm": 103.5,
+      "layers": [
+        3
+      ],
+      "reference": "C22",
+      "footprint": "C_1206_3216Metric",
+      "description": "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "43ab0f8a-992d-4029-ab2d-8c9a21b950db",
+      "label": "C22.2",
+      "net": "/B-",
+      "x_mm": 223.975,
+      "y_mm": 103.5,
+      "layers": [
+        3
+      ],
+      "reference": "C22",
+      "footprint": "C_1206_3216Metric",
+      "description": "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "aaaba49d-7979-418a-8acb-76041a0c6c09",
+      "label": "Q4.1",
+      "net": "/BMS_G3",
+      "x_mm": 212.375,
+      "y_mm": 101.55,
+      "layers": [
+        3
+      ],
+      "reference": "Q4",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "6dc0455f-9782-44b5-abdd-200785d6b863",
+      "label": "Q4.2",
+      "net": "/B-",
+      "x_mm": 212.375,
+      "y_mm": 103.45,
+      "layers": [
+        3
+      ],
+      "reference": "Q4",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "d74f1e3a-64fb-4c04-b771-45228b5ef709",
+      "label": "Q4.3",
+      "net": "/BMS_BD3",
+      "x_mm": 210.5,
+      "y_mm": 102.5,
+      "layers": [
+        3
+      ],
+      "reference": "Q4",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "3d452052-a113-4b77-88d7-858105c95a8c",
+      "label": "R30.1",
+      "net": "/BMS_BAL5",
+      "x_mm": 216.35,
+      "y_mm": 95.5,
+      "layers": [
+        3
+      ],
+      "reference": "R30",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "f01110a4-183c-49cc-8d17-9e0a54f5b543",
+      "label": "R30.2",
+      "net": "/BMS_G5",
+      "x_mm": 214.525,
+      "y_mm": 95.5,
+      "layers": [
+        3
+      ],
+      "reference": "R30",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "67b68361-a624-4995-b14d-caa1936329c1",
+      "label": "R37.1",
+      "net": "/B-",
+      "x_mm": 211.5375,
+      "y_mm": 112.5,
+      "layers": [
+        3
+      ],
+      "reference": "R37",
+      "footprint": "R_2512_6332Metric",
+      "description": "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "c499fda9-baf2-4797-a326-69e4054574cd",
+      "label": "R37.2",
+      "net": "/BMS_N",
+      "x_mm": 217.4625,
+      "y_mm": 112.5,
+      "layers": [
+        3
+      ],
+      "reference": "R37",
+      "footprint": "R_2512_6332Metric",
+      "description": "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "54ca69d9-33f5-4274-b679-ed0610db0b86",
+      "label": "R31.1",
+      "net": "/BAT+",
+      "x_mm": 205.475,
+      "y_mm": 95.5,
+      "layers": [
+        3
+      ],
+      "reference": "R31",
+      "footprint": "R_1206_3216Metric",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "4999aa16-25e6-4865-a092-b8a8c118ffc2",
+      "label": "R31.2",
+      "net": "/BMS_BD5",
+      "x_mm": 208.4,
+      "y_mm": 95.5,
+      "layers": [
+        3
+      ],
+      "reference": "R31",
+      "footprint": "R_1206_3216Metric",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "3ac64456-12ed-48dc-8cff-c49dcf21c691",
+      "label": "Q5.1",
+      "net": "/BMS_G4",
+      "x_mm": 212.375,
+      "y_mm": 98.05,
+      "layers": [
+        3
+      ],
+      "reference": "Q5",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "9a2f4ad8-5d7b-4ea9-97be-befb380ef003",
+      "label": "Q5.2",
+      "net": "/CELL1",
+      "x_mm": 212.375,
+      "y_mm": 99.95,
+      "layers": [
+        3
+      ],
+      "reference": "Q5",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "00b0aff0-12ea-488d-8739-d9f17df6432c",
+      "label": "Q5.3",
+      "net": "/BMS_BD4",
+      "x_mm": 210.5,
+      "y_mm": 99.0,
+      "layers": [
+        3
+      ],
+      "reference": "Q5",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "b9163a1f-f939-4a71-96ad-9d5484af9423",
+      "label": "R26.1",
+      "net": "/BMS_BAL3",
+      "x_mm": 216.35,
+      "y_mm": 102.5,
+      "layers": [
+        3
+      ],
+      "reference": "R26",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "002b0edb-2c4e-42a9-ab45-d66a664ed203",
+      "label": "R26.2",
+      "net": "/BMS_G3",
+      "x_mm": 214.525,
+      "y_mm": 102.5,
+      "layers": [
+        3
+      ],
+      "reference": "R26",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "40ec73dc-92ab-42e8-8e29-7a07397c03b2",
+      "label": "U1.1",
+      "net": "+V_USB",
+      "x_mm": 209.5125,
+      "y_mm": 78.7,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "c2084c81-f728-48fe-92a8-4767357125df",
+      "label": "U1.2",
+      "net": "/CFG2_SCL",
+      "x_mm": 209.5125,
+      "y_mm": 79.1,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "bc56e631-79b3-4e3f-9f5b-933cca82cc68",
+      "label": "U1.3",
+      "net": "/CFG3_SDA",
+      "x_mm": 209.5125,
+      "y_mm": 79.5,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "4da8da2e-8fb4-452a-8ce0-c30c7ba0ce0e",
+      "label": "U1.4",
+      "net": "/USB_P",
+      "x_mm": 209.5125,
+      "y_mm": 79.9,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "71a85243-759a-4a39-b6ba-afe5bd86cd48",
+      "label": "U1.5",
+      "net": "/USB_N",
+      "x_mm": 209.5125,
+      "y_mm": 80.3,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "8708ab07-7297-421b-a9af-40e68a0b30ac",
+      "label": "U1.6",
+      "net": "/CC2",
+      "x_mm": 207.4875,
+      "y_mm": 80.3,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "20d30667-39d9-417c-8d3e-95049eced97f",
+      "label": "U1.7",
+      "net": "/CC1",
+      "x_mm": 207.4875,
+      "y_mm": 79.9,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "876a7feb-d7c4-48c1-9a69-245294e7ca04",
+      "label": "U1.8",
+      "net": "+V_USB",
+      "x_mm": 207.4875,
+      "y_mm": 79.5,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "051d6486-c554-40ba-aa1d-713ecbc82cff",
+      "label": "U1.9",
+      "net": "/CFG1",
+      "x_mm": 207.4875,
+      "y_mm": 79.1,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "cd48ad52-3a12-479d-936c-0acca64198b3",
+      "label": "U1.10",
+      "net": "/PG",
+      "x_mm": 207.4875,
+      "y_mm": 78.7,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "aefcdf7c-175d-4bcd-83d5-16dfa237693a",
+      "label": "U1.11",
+      "net": "GND",
+      "x_mm": 208.5,
+      "y_mm": 79.5,
+      "layers": [
+        3
+      ],
+      "reference": "U1",
+      "footprint": "Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm",
+      "description": "Texas DSQ0010A WSON, 10 Pin (https://www.ti.com/lit/pdf/mpds335b)"
+    },
+    {
+      "identifier": "80890315-45ec-4290-88ef-483db346c9c0",
+      "label": "R27.1",
+      "net": "/CELL1",
+      "x_mm": 205.475,
+      "y_mm": 102.5,
+      "layers": [
+        3
+      ],
+      "reference": "R27",
+      "footprint": "R_1206_3216Metric",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "cbf0fd57-c465-4560-843f-1d5aaa3b2e4f",
+      "label": "R27.2",
+      "net": "/BMS_BD3",
+      "x_mm": 208.4,
+      "y_mm": 102.5,
+      "layers": [
+        3
+      ],
+      "reference": "R27",
+      "footprint": "R_1206_3216Metric",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "e251308f-f334-47f9-80a2-04c4990b35f8",
+      "label": "SW1.1",
+      "net": "/CFG1",
+      "x_mm": 228.23,
+      "y_mm": 80.69,
+      "layers": [
+        3
+      ],
+      "reference": "SW1",
+      "footprint": "SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm",
+      "description": "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)"
+    },
+    {
+      "identifier": "f13c2b05-9f51-4de0-a29d-e3a59c7d7d20",
+      "label": "SW1.2",
+      "net": "/CFG2_SCL",
+      "x_mm": 229.5,
+      "y_mm": 80.69,
+      "layers": [
+        3
+      ],
+      "reference": "SW1",
+      "footprint": "SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm",
+      "description": "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)"
+    },
+    {
+      "identifier": "d1215f4f-02fa-4fdb-8581-029145b2a278",
+      "label": "SW1.3",
+      "net": "/CFG3_SDA",
+      "x_mm": 230.77,
+      "y_mm": 80.69,
+      "layers": [
+        3
+      ],
+      "reference": "SW1",
+      "footprint": "SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm",
+      "description": "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)"
+    },
+    {
+      "identifier": "ff736a0e-04e7-4a34-b447-d570b5a84f0a",
+      "label": "SW1.4",
+      "net": "GND",
+      "x_mm": 230.77,
+      "y_mm": 88.31,
+      "layers": [
+        3
+      ],
+      "reference": "SW1",
+      "footprint": "SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm",
+      "description": "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)"
+    },
+    {
+      "identifier": "0bd04491-babd-479d-9bbd-0143d2edc7c7",
+      "label": "SW1.5",
+      "net": "GND",
+      "x_mm": 229.5,
+      "y_mm": 88.31,
+      "layers": [
+        3
+      ],
+      "reference": "SW1",
+      "footprint": "SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm",
+      "description": "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)"
+    },
+    {
+      "identifier": "3cf5ff45-ae5e-4121-8231-39348de44e13",
+      "label": "SW1.6",
+      "net": "GND",
+      "x_mm": 228.23,
+      "y_mm": 88.31,
+      "layers": [
+        3
+      ],
+      "reference": "SW1",
+      "footprint": "SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm",
+      "description": "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)"
+    },
+    {
+      "identifier": "033e3ee7-ba18-4674-8471-a65efbbab84a",
+      "label": "Q8.1",
+      "net": "GND",
+      "x_mm": 213.025,
+      "y_mm": 109.405,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "b2749b0f-74ef-4613-93d9-027ee7697f3b",
+      "label": "Q8.2",
+      "net": "GND",
+      "x_mm": 213.025,
+      "y_mm": 108.135,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "ab158548-1c9b-4027-b761-0afb9024c9a3",
+      "label": "Q8.3",
+      "net": "GND",
+      "x_mm": 213.025,
+      "y_mm": 106.865,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "baac5a1a-1530-4710-9af3-4a8640974ae8",
+      "label": "Q8.4",
+      "net": "/BMS_CO",
+      "x_mm": 213.025,
+      "y_mm": 105.595,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "4cb613b9-9a07-4127-bbea-79e718c27a62",
+      "label": "Q8.5",
+      "net": "/BMS_MID",
+      "x_mm": 217.975,
+      "y_mm": 105.595,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "1eb0f187-b58d-4d43-9ea4-ab97169c75fa",
+      "label": "Q8.6",
+      "net": "/BMS_MID",
+      "x_mm": 217.975,
+      "y_mm": 106.865,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "b28dd49c-3454-487a-a0f7-bfe7dd4ebd90",
+      "label": "Q8.7",
+      "net": "/BMS_MID",
+      "x_mm": 217.975,
+      "y_mm": 108.135,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "a7a05a85-6705-4ce6-b99c-423ac875ad84",
+      "label": "Q8.8",
+      "net": "/BMS_MID",
+      "x_mm": 217.975,
+      "y_mm": 109.405,
+      "layers": [
+        3
+      ],
+      "reference": "Q8",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "f21e98ba-f20e-4227-ac1e-5fb3deddc0eb",
+      "label": "R29.1",
+      "net": "/CELL2",
+      "x_mm": 205.475,
+      "y_mm": 99.0,
+      "layers": [
+        3
+      ],
+      "reference": "R29",
+      "footprint": "R_1206_3216Metric",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "37e37431-6f27-4813-a67a-962d14e16c01",
+      "label": "R29.2",
+      "net": "/BMS_BD4",
+      "x_mm": 208.4,
+      "y_mm": 99.0,
+      "layers": [
+        3
+      ],
+      "reference": "R29",
+      "footprint": "R_1206_3216Metric",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "7ce7745f-9f82-4abc-9506-72495c07b2af",
+      "label": "R3.1",
+      "net": "+V_USB",
+      "x_mm": 207.5,
+      "y_mm": 72.5875,
+      "layers": [
+        3
+      ],
+      "reference": "R3",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "59c1832f-acf9-487d-a92e-57f8b581e4e2",
+      "label": "R3.2",
+      "net": "/CFG1",
+      "x_mm": 207.5,
+      "y_mm": 74.4125,
+      "layers": [
+        3
+      ],
+      "reference": "R3",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "6cc4185b-7b40-4a6e-9af7-581c72f09620",
+      "label": "Q7.1",
+      "net": "/BMS_N",
+      "x_mm": 225.475,
+      "y_mm": 105.595,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "f86edf6b-42ed-4762-8d2c-bcb58978a2fa",
+      "label": "Q7.2",
+      "net": "/BMS_N",
+      "x_mm": 225.475,
+      "y_mm": 106.865,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "ff080148-6667-41f4-b83c-f1a6e1f6d4c3",
+      "label": "Q7.3",
+      "net": "/BMS_N",
+      "x_mm": 225.475,
+      "y_mm": 108.135,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "76582f95-760c-46cc-9c24-a3db25257fb2",
+      "label": "Q7.4",
+      "net": "/BMS_DOG",
+      "x_mm": 225.475,
+      "y_mm": 109.405,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "7a931328-6dd8-4b34-8d5a-64a80ab04140",
+      "label": "Q7.5",
+      "net": "/BMS_MID",
+      "x_mm": 220.525,
+      "y_mm": 109.405,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "3dc1861a-2c2d-41fe-8081-f21cdb720fd3",
+      "label": "Q7.6",
+      "net": "/BMS_MID",
+      "x_mm": 220.525,
+      "y_mm": 108.135,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "730d593f-78ac-4a88-9138-c4aeb8b3a329",
+      "label": "Q7.7",
+      "net": "/BMS_MID",
+      "x_mm": 220.525,
+      "y_mm": 106.865,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "af3f4ffc-a9d5-4998-9e8f-c4df50123f79",
+      "label": "Q7.8",
+      "net": "/BMS_MID",
+      "x_mm": 220.525,
+      "y_mm": 105.595,
+      "layers": [
+        3
+      ],
+      "reference": "Q7",
+      "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)"
+    },
+    {
+      "identifier": "f34569ad-7bda-40ef-8a22-1b6102abb8ee",
+      "label": "R28.1",
+      "net": "/BMS_BAL4",
+      "x_mm": 216.35,
+      "y_mm": 99.0,
+      "layers": [
+        3
+      ],
+      "reference": "R28",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "accdb7b3-a58b-42d0-a025-65d0f1ca8aa7",
+      "label": "R28.2",
+      "net": "/BMS_G4",
+      "x_mm": 214.525,
+      "y_mm": 99.0,
+      "layers": [
+        3
+      ],
+      "reference": "R28",
+      "footprint": "R_0805_2012Metric",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+    },
+    {
+      "identifier": "585afd2f-adcc-413e-bc4b-8e567355e57a",
+      "label": "Q6.1",
+      "net": "/BMS_G5",
+      "x_mm": 212.375,
+      "y_mm": 94.55,
+      "layers": [
+        3
+      ],
+      "reference": "Q6",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "745c076b-d15b-46c9-b1dd-efa6870c471b",
+      "label": "Q6.2",
+      "net": "/CELL2",
+      "x_mm": 212.375,
+      "y_mm": 96.45,
+      "layers": [
+        3
+      ],
+      "reference": "Q6",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    },
+    {
+      "identifier": "c6cae473-8dbd-40e9-a60e-34e8a6d78d9f",
+      "label": "Q6.3",
+      "net": "/BMS_BD5",
+      "x_mm": 210.5,
+      "y_mm": 95.5,
+      "layers": [
+        3
+      ],
+      "reference": "Q6",
+      "footprint": "SOT-23",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)"
+    }
+  ],
+  "warnings": [],
+  "board_thickness_mm": 1.5861999999999998,
+  "nets": [
+    "+3V3",
+    "+5V",
+    "+V_USB",
+    "/+5V_OUT",
+    "/B-",
+    "/BAT+",
+    "/BMS_BAL3",
+    "/BMS_BAL4",
+    "/BMS_BAL5",
+    "/BMS_BD3",
+    "/BMS_BD4",
+    "/BMS_BD5",
+    "/BMS_CO",
+    "/BMS_COIN",
+    "/BMS_DO",
+    "/BMS_DOG",
+    "/BMS_DOIN",
+    "/BMS_G3",
+    "/BMS_G4",
+    "/BMS_G5",
+    "/BMS_MID",
+    "/BMS_N",
+    "/BMS_NTC",
+    "/BMS_TOC1",
+    "/BMS_TOC2",
+    "/BMS_TOV",
+    "/BMS_TOVD",
+    "/BMS_TRH",
+    "/BMS_VC3",
+    "/BMS_VC4",
+    "/BMS_VC5",
+    "/BMS_VCC",
+    "/BMS_VM",
+    "/BUCK_SW",
+    "/CC1",
+    "/CC1_OUT",
+    "/CC2",
+    "/CC2_OUT",
+    "/CELL1",
+    "/CELL2",
+    "/CFG1",
+    "/CFG2_SCL",
+    "/CFG3_SDA",
+    "/CHG_CHRG",
+    "/CHG_COM1",
+    "/CHG_COM2",
+    "/CHG_COM3",
+    "/CHG_CSP",
+    "/CHG_DONE",
+    "/CHG_DRV",
+    "/CHG_SW",
+    "/CHG_TEMP",
+    "/CHG_VG",
+    "/EN_3V3",
+    "/P+",
+    "/PG",
+    "/PP_G",
+    "/USB_N",
+    "/USB_P",
+    "/VSYS",
+    "GND",
+    "Net-(C16-Pad1)",
+    "Net-(D3-A)",
+    "Net-(LED1-A)",
+    "Net-(LED1-K)",
+    "Net-(LED2-A)",
+    "Net-(LED3-A)",
+    "Net-(LED4-A)",
+    "Net-(LED5-A)",
+    "Net-(LED6-A)",
+    "Net-(LED7-A)",
+    "Net-(LED8-A)",
+    "Net-(U3-X0)",
+    "Net-(U3-X1)",
+    "Net-(U3-X2)",
+    "Net-(U3-X3)",
+    "Net-(U3-X4)",
+    "unconnected-(J1-SBU1-PadA8)",
+    "unconnected-(J1-SBU2-PadB8)",
+    "unconnected-(U2-NC-Pad4)",
+    "unconnected-(U4-NC-Pad12)",
+    "unconnected-(U6-BAL1-Pad18)",
+    "unconnected-(U6-BAL2-Pad20)",
+    "unconnected-(U6-BALDN-Pad13)",
+    "unconnected-(U6-BALUP-Pad1)",
+    "unconnected-(U6-OCCT-Pad15)"
+  ],
+  "stats": {
+    "footprints": 121,
+    "pads": 367,
+    "tracks": 595,
+    "vias": 281,
+    "copper_zones": 8,
+    "filled_copper_zones": 8
+  }
+}

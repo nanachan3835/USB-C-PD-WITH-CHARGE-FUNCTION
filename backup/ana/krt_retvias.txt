@@ -1,0 +1,32 @@
+﻿Return vias: 45 of 50 signal via(s) have no GND-domain via or drilled pad within 2 mm (114 power-rail via(s) left out)
+  /BAT+: 7 of 8
+  /BMS_N: 4 of 4
+  /CELL1: 4 of 4
+  /BMS_CO: 3 of 3
+  /CFG2_SCL: 3 of 3
+  /CFG3_SDA: 3 of 3
+  /BMS_NTC: 2 of 2
+  /BMS_TRH: 2 of 2
+  /BMS_VM: 2 of 2
+  /CELL2: 2 of 2
+  /CHG_DRV: 2 of 2
+  /CHG_TEMP: 2 of 2
+  /BMS_BAL3: 1 of 1
+  /BMS_BAL4: 1 of 1
+  /BMS_BAL5: 1 of 1
+  /BMS_DOG: 1 of 1
+  /CC1: 1 of 1
+  /CFG1: 1 of 2
+  /PG: 1 of 3
+  /USB_N: 1 of 1
+  ... 1 more net(s) (every one in --json)
+Left out as power, not examined: 8 net(s)
+  +5V: 30 via(s) -- its name reads as a supply rail
+  +V_USB: 26 via(s) -- the board pours it
+  /B-: 19 via(s) -- the board pours it
+  /+5V_OUT: 11 via(s) -- its name reads as a supply rail
+  +3V3: 10 via(s) -- its name reads as a supply rail
+  /VSYS: 10 via(s) -- the board pours it
+  /P+: 6 via(s) -- the board pours it
+  /BMS_VCC: 2 via(s) -- its name reads as a supply rail
+Note: a raw count over-reads vias inside a BGA field, and a layer change between two layers that share one reference plane (no return via is needed there; the stackup is not consulted).

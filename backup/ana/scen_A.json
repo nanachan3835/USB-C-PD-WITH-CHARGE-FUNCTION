@@ -1,0 +1,300 @@
+{
+ "sources": [
+  {
+   "pad_ids": [
+    "77772e13-4558-4e34-bdd8-d13413fa1daa",
+    "7126954d-9faa-44a3-a2b4-957d8a221ddd",
+    "b4631fbe-db4f-48ba-a683-f26819dec356",
+    "a62d705b-3124-4996-a688-0a48049d82ee"
+   ],
+   "voltage_v": 20.0
+  },
+  {
+   "pad_ids": [
+    "da6c83f5-aa7e-4b75-9308-a31fd2a3a90a"
+   ],
+   "voltage_v": 19.5
+  },
+  {
+   "pad_ids": [
+    "f953d041-edf2-4131-a1e1-b36d8a7c58a4"
+   ],
+   "voltage_v": 5.0
+  },
+  {
+   "pad_ids": [
+    "60637d07-6f3e-43a5-86c1-3b09affa3402"
+   ],
+   "voltage_v": 5.0
+  },
+  {
+   "pad_ids": [
+    "8f14ea10-70f2-4bbc-b5f5-660823c11927"
+   ],
+   "voltage_v": 12.6
+  },
+  {
+   "pad_ids": [
+    "6120e1db-e496-4b92-9786-60cf75d41fce"
+   ],
+   "voltage_v": 12.6
+  },
+  {
+   "pad_ids": [
+    "a6192258-7302-4736-8df7-3aab344cd9f9"
+   ],
+   "voltage_v": 0.0
+  },
+  {
+   "pad_ids": [
+    "c499fda9-baf2-4797-a326-69e4054574cd"
+   ],
+   "voltage_v": 0.0
+  },
+  {
+   "pad_ids": [
+    "7a931328-6dd8-4b34-8d5a-64a80ab04140",
+    "3dc1861a-2c2d-41fe-8081-f21cdb720fd3",
+    "730d593f-78ac-4a88-9138-c4aeb8b3a329",
+    "af3f4ffc-a9d5-4998-9e8f-c4df50123f79"
+   ],
+   "voltage_v": 0.0
+  },
+  {
+   "pad_ids": [
+    "009a4c7e-8aef-46c7-9914-c628f5616172",
+    "ab42867c-0163-4fb6-a887-b4933eadabc4",
+    "bf7e8159-7d49-437c-a206-3f38c2c5b65f",
+    "0eb00139-cab8-4ccb-b93c-53fa1fe58c92"
+   ],
+   "voltage_v": 0.0
+  }
+ ],
+ "loads": [
+  {
+   "pad_ids": [
+    "c9aa6dd1-7380-410c-8b17-7a9296292c8f",
+    "372ebd79-7921-4b1a-9ef1-98c24683127e",
+    "c4017c1e-2faf-477f-8a0a-b8a6bcd64287"
+   ],
+   "current_a": 1.1
+  },
+  {
+   "pad_ids": [
+    "e5e10094-1d4a-44b2-8545-d8d5e8b033e0"
+   ],
+   "current_a": 0.74
+  },
+  {
+   "pad_ids": [
+    "3eda7bb0-6d68-4486-897e-50b3b9209a67"
+   ],
+   "current_a": 0.74
+  },
+  {
+   "pad_ids": [
+    "a4f75865-95cf-4106-8b5c-8eb40ced17b6"
+   ],
+   "current_a": 2.0
+  },
+  {
+   "pad_ids": [
+    "34e566db-bdc6-4b80-956f-c203c6fcc74e",
+    "983248a7-78fa-42a4-94f5-7b4063e8c4d4"
+   ],
+   "current_a": 2.0
+  },
+  {
+   "pad_ids": [
+    "ca0239b0-f46d-4f3c-a2fe-e9a68dc5a2cc"
+   ],
+   "current_a": 1.54
+  },
+  {
+   "pad_ids": [
+    "5b654dd8-85d3-40ac-8b18-fad6a17f6a38"
+   ],
+   "current_a": 1.54
+  },
+  {
+   "pad_ids": [
+    "67b68361-a624-4995-b14d-caa1936329c1"
+   ],
+   "current_a": 1.54
+  },
+  {
+   "pad_ids": [
+    "6cc4185b-7b40-4a6e-9af7-581c72f09620",
+    "f86edf6b-42ed-4762-8d2c-bcb58978a2fa",
+    "ff080148-6667-41f4-b83c-f1a6e1f6d4c3"
+   ],
+   "current_a": 1.54
+  },
+  {
+   "pad_ids": [
+    "4cb613b9-9a07-4127-bbea-79e718c27a62",
+    "1eb0f187-b58d-4d43-9ea4-ab97169c75fa",
+    "b28dd49c-3454-487a-a0f7-bfe7dd4ebd90",
+    "a7a05a85-6705-4ce6-b99c-423ac875ad84"
+   ],
+   "current_a": 1.54
+  },
+  {
+   "pad_ids": [
+    "23477b13-ea4b-431a-9b7f-9bce02f07c6d",
+    "ae2a0750-3083-4a8e-9eeb-3d48999ef5d7"
+   ],
+   "current_a": -2.0
+  },
+  {
+   "pad_ids": [
+    "62b16ee6-78a0-4b42-9c3f-c6b23f586883",
+    "21309784-c4f9-4bc2-b9a4-a219472ba093"
+   ],
+   "current_a": 1.26
+  },
+  {
+   "pad_ids": [
+    "033e3ee7-ba18-4674-8471-a65efbbab84a",
+    "b2749b0f-74ef-4613-93d9-027ee7697f3b",
+    "ab158548-1c9b-4027-b761-0afb9024c9a3"
+   ],
+   "current_a": -1.54
+  },
+  {
+   "pad_ids": [
+    "99a90795-645e-4eb5-833a-c05fb68308e6"
+   ],
+   "current_a": 0.44
+  }
+ ],
+ "heaters": [
+  {
+   "pad_ids": [
+    "3eda7bb0-6d68-4486-897e-50b3b9209a67",
+    "46062fb3-62f1-4bf0-8140-3da3ab0f1667",
+    "62b16ee6-78a0-4b42-9c3f-c6b23f586883",
+    "21309784-c4f9-4bc2-b9a4-a219472ba093",
+    "b542ece9-4939-48c6-b283-ce065d478d9b",
+    "e0207aee-ff2c-48c0-bd5f-e076c64d9d2d"
+   ],
+   "power_w": 1.6
+  },
+  {
+   "pad_ids": [
+    "71701686-8def-4b3f-bbd9-294f371ed8f1",
+    "192435e0-5d0c-4c10-b670-f03c36acb0a6"
+   ],
+   "power_w": 0.67
+  },
+  {
+   "pad_ids": [
+    "9e121f8f-3974-4063-a961-8db319d9ed97",
+    "f953d041-edf2-4131-a1e1-b36d8a7c58a4"
+   ],
+   "power_w": 0.2
+  },
+  {
+   "pad_ids": [
+    "7483ec9b-dcce-4a5d-bfaf-9b1488df8f10",
+    "c4c986b1-326a-4232-a712-a1fd89771dc1"
+   ],
+   "power_w": 0.45
+  },
+  {
+   "pad_ids": [
+    "62075286-a297-4cfe-9a4d-5a49f057ffc9",
+    "99a90795-645e-4eb5-833a-c05fb68308e6"
+   ],
+   "power_w": 0.24
+  },
+  {
+   "pad_ids": [
+    "d15925c6-d784-4b98-95b2-3c9eb516bb9e",
+    "be08a9be-6c1c-4cff-b3cc-f1e0c26c26b3"
+   ],
+   "power_w": 0.24
+  },
+  {
+   "pad_ids": [
+    "ca71b3e1-cce6-49aa-8dfc-d96dc61a75c6",
+    "8f14ea10-70f2-4bbc-b5f5-660823c11927"
+   ],
+   "power_w": 0.31
+  },
+  {
+   "pad_ids": [
+    "da6c83f5-aa7e-4b75-9308-a31fd2a3a90a",
+    "e5e10094-1d4a-44b2-8545-d8d5e8b033e0"
+   ],
+   "power_w": 0.33
+  },
+  {
+   "pad_ids": [
+    "c9aa6dd1-7380-410c-8b17-7a9296292c8f",
+    "372ebd79-7921-4b1a-9ef1-98c24683127e",
+    "c4017c1e-2faf-477f-8a0a-b8a6bcd64287",
+    "1c6123dc-f3d0-462c-a217-25d1e9f443a7",
+    "8851ef0d-8816-49a0-88c6-296d51525cda",
+    "85a19f74-76e1-4225-b81b-83f791efe1c6",
+    "435e2ac3-0ba0-47a9-a66b-b56828c3002f",
+    "c57bd079-2f32-488f-9cdf-f0c0323ef038"
+   ],
+   "power_w": 0.09
+  },
+  {
+   "pad_ids": [
+    "6120e1db-e496-4b92-9786-60cf75d41fce",
+    "ca0239b0-f46d-4f3c-a2fe-e9a68dc5a2cc"
+   ],
+   "power_w": 0.12
+  },
+  {
+   "pad_ids": [
+    "67b68361-a624-4995-b14d-caa1936329c1",
+    "c499fda9-baf2-4797-a326-69e4054574cd"
+   ],
+   "power_w": 0.05
+  },
+  {
+   "pad_ids": [
+    "6cc4185b-7b40-4a6e-9af7-581c72f09620",
+    "f86edf6b-42ed-4762-8d2c-bcb58978a2fa",
+    "ff080148-6667-41f4-b83c-f1a6e1f6d4c3",
+    "76582f95-760c-46cc-9c24-a3db25257fb2",
+    "7a931328-6dd8-4b34-8d5a-64a80ab04140",
+    "3dc1861a-2c2d-41fe-8081-f21cdb720fd3",
+    "730d593f-78ac-4a88-9138-c4aeb8b3a329",
+    "af3f4ffc-a9d5-4998-9e8f-c4df50123f79"
+   ],
+   "power_w": 0.03
+  },
+  {
+   "pad_ids": [
+    "033e3ee7-ba18-4674-8471-a65efbbab84a",
+    "b2749b0f-74ef-4613-93d9-027ee7697f3b",
+    "ab158548-1c9b-4027-b761-0afb9024c9a3",
+    "baac5a1a-1530-4710-9af3-4a8640974ae8",
+    "4cb613b9-9a07-4127-bbea-79e718c27a62",
+    "1eb0f187-b58d-4d43-9ea4-ab97169c75fa",
+    "b28dd49c-3454-487a-a0f7-bfe7dd4ebd90",
+    "a7a05a85-6705-4ce6-b99c-423ac875ad84"
+   ],
+   "power_w": 0.03
+  },
+  {
+   "pad_ids": [
+    "f662592b-ef0b-4328-a1ad-2bb06d2511e1",
+    "411c0ca2-96de-4a12-8538-59827dbd9215",
+    "eed97232-6fcc-4b9d-ac43-54d760d016b6",
+    "d843b2c7-cea1-4209-b390-cb701bd92256",
+    "f3f48e06-9bd3-4848-9564-0691dd2a9a16"
+   ],
+   "power_w": 0.08
+  }
+ ],
+ "settings": {
+  "ambient_c": 25.0,
+  "max_delta_v": 0.5
+ }
+}

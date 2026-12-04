@@ -1,0 +1,10 @@
+﻿CMD: python.exe "C:\Users\duong\OneDrive\Tài liệu\KiCad\10.0\3rdparty\plugins\com_github_drandyhaas_kicadroutingtools\py_tools\check_orphan_stubs.py" "D:\PROTEUS AND ALTIUM AND MATLAB\DO-AN-TOT-NGHIEP\air-quality-sensor\hardware\pcb\mach-nguon-tich-hop\backup\ana\mach-nguon-tich-hop.kicad_pcb"
+ENV KNOBS: none
+Loading D:\PROTEUS AND ALTIUM AND MATLAB\DO-AN-TOT-NGHIEP\air-quality-sensor\hardware\pcb\mach-nguon-tich-hop\backup\ana\mach-nguon-tich-hop.kicad_pcb...
+
+Checking for orphan trace stubs...
+
+============================================================
+NO ORPHAN STUBS FOUND!
+============================================================
+EXIT=0

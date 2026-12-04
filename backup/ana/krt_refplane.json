@@ -1,0 +1,1099 @@
+{
+  "board": "D:\\PROTEUS AND ALTIUM AND MATLAB\\DO-AN-TOT-NGHIEP\\air-quality-sensor\\hardware\\pcb\\mach-nguon-tich-hop\\backup\\ana\\mach-nguon-tich-hop.kicad_pcb",
+  "nets": null,
+  "patterns_matching_no_net": [],
+  "step_mm": 0.1,
+  "reference_layers": {
+    "In1.Cu": [
+      "F.Cu",
+      "In2.Cu"
+    ],
+    "In2.Cu": [
+      "B.Cu"
+    ],
+    "B.Cu": [
+      "In2.Cu"
+    ]
+  },
+  "totals": {
+    "length_mm": 363.3812,
+    "void_mm": 50.1211,
+    "crossings": 14,
+    "partial_crossings": 0,
+    "hole_crossings": 5,
+    "hole_mm": 36.7785,
+    "reference_changes": 10,
+    "unreferenced_mm": 379.9807
+  },
+  "by_net": {
+    "/BAT+": {
+      "length_mm": 71.0934,
+      "void_mm": 14.5722,
+      "crossings": 2,
+      "partial_crossings": 0,
+      "hole_crossings": 1,
+      "hole_mm": 5.9907,
+      "reference_changes": 1,
+      "unreferenced_mm": 6.7861
+    },
+    "/BMS_BAL3": {
+      "length_mm": 0.645,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.6075,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.071
+    },
+    "/BMS_BAL4": {
+      "length_mm": 1.5476,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.549,
+      "reference_changes": 0,
+      "unreferenced_mm": 1.2297
+    },
+    "/BMS_BAL5": {
+      "length_mm": 7.6835,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.55,
+      "reference_changes": 0,
+      "unreferenced_mm": 1.5385
+    },
+    "/BMS_BD3": {
+      "length_mm": 2.1,
+      "void_mm": 1.35,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_BD4": {
+      "length_mm": 2.1,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_BD5": {
+      "length_mm": 2.1,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_CO": {
+      "length_mm": 10.3777,
+      "void_mm": 6.0442,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.1738,
+      "reference_changes": 0,
+      "unreferenced_mm": 7.9116
+    },
+    "/BMS_COIN": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.8774
+    },
+    "/BMS_DO": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 4.4632
+    },
+    "/BMS_DOG": {
+      "length_mm": 14.0513,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.6128,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.4505
+    },
+    "/BMS_DOIN": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.6081
+    },
+    "/BMS_G3": {
+      "length_mm": 2.5435,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_G4": {
+      "length_mm": 2.5435,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_G5": {
+      "length_mm": 2.5435,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_MID": {
+      "length_mm": 17.82,
+      "void_mm": 6.7523,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 0.0
+    },
+    "/BMS_N": {
+      "length_mm": 37.7219,
+      "void_mm": 12.6857,
+      "crossings": 4,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 4.1349,
+      "reference_changes": 1,
+      "unreferenced_mm": 2.2975
+    },
+    "/BMS_NTC": {
+      "length_mm": 6.8284,
+      "void_mm": 2.0535,
+      "crossings": 1,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.2294,
+      "reference_changes": 0,
+      "unreferenced_mm": 1.7721
+    },
+    "/BMS_TOC1": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 10.1448
+    },
+    "/BMS_TOC2": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 8.5199
+    },
+    "/BMS_TOV": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.21
+    },
+    "/BMS_TOVD": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 11.8282
+    },
+    "/BMS_TRH": {
+      "length_mm": 5.8284,
+      "void_mm": 2.4696,
+      "crossings": 1,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.2013,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.6479
+    },
+    "/BMS_VC3": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 7.8145
+    },
+    "/BMS_VC4": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.2174
+    },
+    "/BMS_VC5": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.7559
+    },
+    "/BMS_VM": {
+      "length_mm": 4.6374,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.2178,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.8626
+    },
+    "/BUCK_SW": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 14.7971
+    },
+    "/CC1": {
+      "length_mm": 4.8396,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.65,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.1621
+    },
+    "/CC1_OUT": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.6623
+    },
+    "/CC2": {
+      "length_mm": 1.1697,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.602,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.8952
+    },
+    "/CC2_OUT": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.6634
+    },
+    "/CELL1": {
+      "length_mm": 14.8301,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 2.9295,
+      "reference_changes": 0,
+      "unreferenced_mm": 17.5981
+    },
+    "/CELL2": {
+      "length_mm": 12.4154,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 2.0535,
+      "reference_changes": 0,
+      "unreferenced_mm": 10.1996
+    },
+    "/CFG1": {
+      "length_mm": 23.7511,
+      "void_mm": 0.6875,
+      "crossings": 1,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.5402,
+      "reference_changes": 1,
+      "unreferenced_mm": 11.2144
+    },
+    "/CFG2_SCL": {
+      "length_mm": 32.3533,
+      "void_mm": 0.7542,
+      "crossings": 1,
+      "partial_crossings": 0,
+      "hole_crossings": 1,
+      "hole_mm": 3.5649,
+      "reference_changes": 2,
+      "unreferenced_mm": 4.4371
+    },
+    "/CFG3_SDA": {
+      "length_mm": 31.8972,
+      "void_mm": 0.4975,
+      "crossings": 1,
+      "partial_crossings": 0,
+      "hole_crossings": 2,
+      "hole_mm": 3.6244,
+      "reference_changes": 2,
+      "unreferenced_mm": 4.9388
+    },
+    "/CHG_CHRG": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 9.6543
+    },
+    "/CHG_COM1": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.7721
+    },
+    "/CHG_COM2": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.3153
+    },
+    "/CHG_COM3": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.1789
+    },
+    "/CHG_CSP": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 21.1629
+    },
+    "/CHG_DONE": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 11.3378
+    },
+    "/CHG_DRV": {
+      "length_mm": 14.4246,
+      "void_mm": 0.9753,
+      "crossings": 1,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.2433,
+      "reference_changes": 1,
+      "unreferenced_mm": 2.3752
+    },
+    "/CHG_SW": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 16.814
+    },
+    "/CHG_TEMP": {
+      "length_mm": 2.7071,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.1245,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.3912
+    },
+    "/CHG_VG": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 5.7462
+    },
+    "/EN_3V3": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 6.0741
+    },
+    "/PG": {
+      "length_mm": 13.5093,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 1.8632,
+      "reference_changes": 0,
+      "unreferenced_mm": 13.0224
+    },
+    "/PP_G": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 15.2019
+    },
+    "/USB_N": {
+      "length_mm": 8.9368,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 1,
+      "hole_mm": 0.6974,
+      "reference_changes": 0,
+      "unreferenced_mm": 4.7906
+    },
+    "/USB_P": {
+      "length_mm": 10.3819,
+      "void_mm": 1.2791,
+      "crossings": 2,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.6184,
+      "reference_changes": 2,
+      "unreferenced_mm": 6.0957
+    },
+    "Net-(C16-Pad1)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.1082
+    },
+    "Net-(D3-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 10.7793
+    },
+    "Net-(LED1-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 12.0226
+    },
+    "Net-(LED1-K)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.2059
+    },
+    "Net-(LED2-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.15
+    },
+    "Net-(LED3-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.15
+    },
+    "Net-(LED4-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.15
+    },
+    "Net-(LED5-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.15
+    },
+    "Net-(LED6-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.15
+    },
+    "Net-(LED7-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.7663
+    },
+    "Net-(LED8-A)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 2.7663
+    },
+    "Net-(U3-X0)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.7897
+    },
+    "Net-(U3-X1)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.4874
+    },
+    "Net-(U3-X2)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 3.185
+    },
+    "Net-(U3-X3)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 4.0921
+    },
+    "Net-(U3-X4)": {
+      "length_mm": 0.0,
+      "void_mm": 0.0,
+      "crossings": 0,
+      "partial_crossings": 0,
+      "hole_crossings": 0,
+      "hole_mm": 0.0,
+      "reference_changes": 0,
+      "unreferenced_mm": 16.5203
+    }
+  },
+  "rows": [
+    {
+      "net": "/BMS_NTC",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        220.603,
+        97.453
+      ],
+      "to": [
+        219.5,
+        95.955
+      ],
+      "length_mm": 2.0535
+    },
+    {
+      "net": "/BMS_TRH",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        221.545,
+        96.545
+      ],
+      "to": [
+        221.0,
+        94.4
+      ],
+      "length_mm": 2.4696
+    },
+    {
+      "net": "/BMS_N",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        223.0,
+        110.0
+      ],
+      "to": [
+        223.0,
+        109.5
+      ],
+      "length_mm": 0.5982
+    },
+    {
+      "net": "/BMS_N",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+V_USB",
+      "to_net": "/B-",
+      "at": [
+        223.0,
+        109.4
+      ]
+    },
+    {
+      "net": "/BMS_N",
+      "layer": "In2.Cu",
+      "kind": "void",
+      "at": [
+        217.463,
+        110.297
+      ],
+      "to": [
+        219.5,
+        103.507
+      ],
+      "length_mm": 7.7329
+    },
+    {
+      "net": "/BMS_N",
+      "layer": "In2.Cu",
+      "kind": "void",
+      "at": [
+        219.71,
+        97.086
+      ],
+      "to": [
+        220.199,
+        96.597
+      ],
+      "length_mm": 0.7911
+    },
+    {
+      "net": "/BMS_N",
+      "layer": "In2.Cu",
+      "kind": "void",
+      "at": [
+        220.619,
+        96.177
+      ],
+      "to": [
+        221.388,
+        95.408
+      ],
+      "length_mm": 1.1866
+    },
+    {
+      "net": "/BAT+",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        208.059,
+        117.5
+      ],
+      "to": [
+        208.451,
+        117.5
+      ],
+      "length_mm": 0.4902
+    },
+    {
+      "net": "/BAT+",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "/B-",
+      "to_net": "+V_USB",
+      "at": [
+        208.549,
+        117.5
+      ]
+    },
+    {
+      "net": "/BAT+",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        201.0,
+        105.293
+      ],
+      "to": [
+        198.108,
+        101.892
+      ],
+      "length_mm": 5.884
+    },
+    {
+      "net": "/BAT+",
+      "layer": "B.Cu",
+      "kind": "hole",
+      "at": [
+        204.988,
+        95.5
+      ],
+      "to": [
+        205.475,
+        95.013
+      ],
+      "length_mm": 1.0725
+    },
+    {
+      "net": "/USB_P",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        209.967,
+        82.033
+      ],
+      "to": [
+        210.433,
+        81.567
+      ],
+      "length_mm": 0.7542
+    },
+    {
+      "net": "/USB_P",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        210.447,
+        79.947
+      ],
+      "to": [
+        210.027,
+        79.894
+      ],
+      "length_mm": 0.5248
+    },
+    {
+      "net": "/USB_P",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+V_USB",
+      "to_net": "+3V3",
+      "at": [
+        210.5,
+        81.5
+      ]
+    },
+    {
+      "net": "/USB_P",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+3V3",
+      "to_net": "+V_USB",
+      "at": [
+        209.936,
+        79.894
+      ]
+    },
+    {
+      "net": "/USB_N",
+      "layer": "B.Cu",
+      "kind": "hole",
+      "at": [
+        204.493,
+        79.493
+      ],
+      "to": [
+        204.493,
+        79.493
+      ],
+      "length_mm": 0.0991
+    },
+    {
+      "net": "/CFG1",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        222.472,
+        75.472
+      ],
+      "to": [
+        222.056,
+        75.056
+      ],
+      "length_mm": 0.6875
+    },
+    {
+      "net": "/CFG1",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+3V3",
+      "to_net": "+V_USB",
+      "at": [
+        221.986,
+        74.986
+      ]
+    },
+    {
+      "net": "/CHG_DRV",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        225.207,
+        119.707
+      ],
+      "to": [
+        225.828,
+        120.328
+      ],
+      "length_mm": 0.9753
+    },
+    {
+      "net": "/CHG_DRV",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+V_USB",
+      "to_net": "/P+",
+      "at": [
+        225.897,
+        120.397
+      ]
+    },
+    {
+      "net": "/CFG3_SDA",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        210.01,
+        79.5
+      ],
+      "to": [
+        210.408,
+        79.5
+      ],
+      "length_mm": 0.4975
+    },
+    {
+      "net": "/CFG3_SDA",
+      "layer": "B.Cu",
+      "kind": "hole",
+      "at": [
+        221.6,
+        79.6
+      ],
+      "to": [
+        222.062,
+        80.562
+      ],
+      "length_mm": 1.2454
+    },
+    {
+      "net": "/CFG3_SDA",
+      "layer": "B.Cu",
+      "kind": "hole",
+      "at": [
+        231.1,
+        78.4
+      ],
+      "to": [
+        231.905,
+        77.595
+      ],
+      "length_mm": 1.2333
+    },
+    {
+      "net": "/CFG3_SDA",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+V_USB",
+      "to_net": "+3V3",
+      "at": [
+        210.507,
+        79.5
+      ]
+    },
+    {
+      "net": "/CFG3_SDA",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+3V3",
+      "to_net": "+V_USB",
+      "at": [
+        233.534,
+        77.46
+      ]
+    },
+    {
+      "net": "/CFG2_SCL",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+3V3",
+      "to_net": "+V_USB",
+      "at": [
+        233.579,
+        82.54
+      ]
+    },
+    {
+      "net": "/CFG2_SCL",
+      "layer": "B.Cu",
+      "kind": "hole",
+      "at": [
+        223.417,
+        79.583
+      ],
+      "to": [
+        222.591,
+        79.591
+      ],
+      "length_mm": 1.2651
+    },
+    {
+      "net": "/CFG2_SCL",
+      "layer": "B.Cu",
+      "kind": "void",
+      "at": [
+        210.434,
+        78.567
+      ],
+      "to": [
+        209.967,
+        79.033
+      ],
+      "length_mm": 0.7542
+    },
+    {
+      "net": "/CFG2_SCL",
+      "layer": "B.Cu",
+      "kind": "change",
+      "reference_layer": "In2.Cu",
+      "from": "+3V3",
+      "to_net": "+V_USB",
+      "at": [
+        209.901,
+        79.1
+      ]
+    }
+  ],
+  "unmodelled_zones": []
+}
