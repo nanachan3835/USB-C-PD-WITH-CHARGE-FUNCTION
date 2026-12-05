@@ -1,0 +1,63 @@
+PCB statistics report
+=====================
+- Date: 05/12/2026 9:36:26 CH
+- Project: mach-nguon-tich-hop
+- Board name: mach-nguon-tich-hop
+
+Board
+-----
+- Width: 50,8000 mm
+- Height: 90,5781 mm
+- Area: 4589,245 mm²
+- Front copper area: 4566,941 mm²
+- Back copper area: 4400,558 mm²
+- Min track clearance: 0,1524 mm
+- Min track width: 0,2000 mm
+- Min drill diameter: 0,3050 mm
+- Board stackup thickness: 1,6062 mm
+
+- Front footprint area: 2525,529 mm²
+- Back footprint area: 480,596 mm²
+- Front component density: 55,03 %
+- Back component density: 10,47 %
+Pads
+----
+- Through hole: 25
+- SMD: 347
+- Connector: 0
+- NPTH: 2
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 295
+- Blind vias: 0
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |          4 |         0 |     4 |
+|SMD:          |         94 |        17 |   111 |
+|Unspecified:  |          6 |         0 |     6 |
+|Total:        |        104 |        17 |   121 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|   286 | Round | 0,3050 mm | 0,3050 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|     8 | Round | 0,4000 mm | 0,4000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|     6 |  Slot | 0,6000 mm | 1,2000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     6 | Round | 2,7000 mm | 2,7000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 1,3000 mm | 1,3000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 0,9500 mm | 0,9500 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     3 | Round | 1,0000 mm | 1,0000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 | Round | 0,6500 mm | 0,6500 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 0,6000 mm | 1,7000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     1 | Round | 0,5050 mm | 0,5050 mm |    PTH |     Via |        F.Cu |       B.Cu |

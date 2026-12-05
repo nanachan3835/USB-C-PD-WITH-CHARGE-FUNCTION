@@ -10,7 +10,8 @@ from kipi.core.progress import ProgressReporter
 import setups
 out = sys.argv[4]; prog = ProgressReporter()
 snap = registry.open_board(sys.argv[1]).load()
-st = PISetup.from_dict(setups.scenario("B", "ac"))
+d0 = setups.scenario("B", "ac"); d0["noise"]["scan"] = False
+st = PISetup.from_dict(d0)
 from kipi.noise.solver import solve_noise
 from kipi.noise.html_report import write_noise_report
 def dump(o, d=0):
@@ -23,10 +24,19 @@ def dump(o, d=0):
 for agg in [a.name for a in st.aggressors]:
     t = time.time()
     res = solve_noise(snap, copy.deepcopy(st), agg, prog, None)
-    print("=====", agg, "%.0fs" % (time.time()-t))
-    for l in getattr(res, "summary_lines", []) or []: print("  ", l)
+    print("=====", agg, "%.0fs" % (time.time()-t), flush=True)
+    try: pickle.dump(res, open(os.path.join(out, f"res_{agg}.pkl"), "wb"))
+    except Exception as e: print("pickle loi", e)
+    sl = getattr(res, "summary_lines", None)
+    try: sl = sl() if callable(sl) else sl
+    except Exception as e: sl = ["summary_lines loi: %s" % e]
+    for l in sl or []: print("  ", l, flush=True)
     print("WARN", getattr(res, "warnings", None))
-    D = {k: dump(getattr(res, k)) for k in ("hot_loops","loop_paths","emi","victims","operating","board_note","scan")}
+    D = {}
+    for k in ("hot_loops","loop_paths","emi","victims","operating","board_note","scan"):
+        try:
+            v = getattr(res, k, None); v = v() if callable(v) else v; D[k] = dump(v)
+        except Exception as e: D[k] = "loi %s" % e
     json.dump(D, open(os.path.join(out, f"noise_{agg}.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False, default=str)
     res.solved_setup = st
     try: write_noise_report(os.path.join(out, f"KiPI_Noise_{agg}.html"), res, snap, st, prog)

@@ -1,0 +1,21 @@
+FILE SẢN XUẤT – mach-nguon-tich-hop  (commit dab0022, xuất bằng kicad-cli 10.0.7, 2026-12-05)
+DRC: 0 lỗi, 0 unconnected · ERC: 0 lỗi (xem 5-kiem-tra/)
+
+1-gia-cong-pcb/   -> gửi nhà làm mạch
+  mach-nguon-tich-hop-gerber-drill.zip   Gerber X2 (4 lớp đồng + mask/paste/silk/Edge) + Excellon PTH/NPTH + bản đồ khoan + .gbrjob
+  gerber/                                các file giống trong zip (để xem), drill-report.txt
+  mach-nguon-tich-hop-netlist.ipc        IPC-D-356 cho test điện (E-test)
+  Thứ tự lớp: L1 F.Cu (.gtl) / L2 In1 GND1 (.g1) / L3 In2 PWR (.g2) / L4 B.Cu (.gbl)
+  Thông số đặt: 4 lớp, 50,8 x 90,58 mm, dày 1,6 mm, track/khe nhỏ nhất 0,20/0,1524 mm, lỗ via nhỏ nhất 0,305 mm,
+                linh kiện 2 mặt. Gốc tọa độ gerber/khoan/CPL = drill origin (100; 204).
+
+2-lap-rap/        -> gửi xưởng lắp ráp (SMT)
+  *-BOM.csv           BOM đầy đủ (gộp theo Value/Footprint/MPN), có cột DNP
+  *-BOM-JLCPCB.csv    BOM theo mẫu JLCPCB (Comment, Designator, Footprint, LCSC Part #), đã bỏ DNP
+  *-CPL-top.csv / *-CPL-bottom.csv   tọa độ đặt linh kiện (mm), đã bỏ DNP; *-CPL-all.pos dạng ASCII của KiCad
+  DNP (không lắp): R3, R7, R8, R9, J3
+
+3-tai-lieu/       sơ đồ nguyên lý PDF, bản vẽ lắp ráp mặt trên/dưới (mặt dưới đã lật gương), PDF 4 lớp đồng,
+                  thống kê board, ảnh 3D (trên, dưới, nghiêng)
+4-dinh-dang-khac/ IPC-2581 (.xml), ODB++ (.zip), mô hình 3D STEP
+5-kiem-tra/       báo cáo DRC/ERC của commit dab0022

@@ -21,3 +21,4 @@
 | [ke-hoach-sua-mach.md](ke-hoach-sua-mach.md) | Kế hoạch sửa mạch sau đổ đồng/đi dây: giai đoạn A (bắt buộc), B (dòng lớn, vòng nóng), C (dây đo, in lụa) | — |
 | [bao-cao-kiem-tra-day-sut-ap-gnd-fb.md](bao-cao-kiem-tra-day-sut-ap-gnd-fb.md) | Báo cáo lệnh + kết quả + đánh giá: DRC có/không đổ vùng, mảnh GND_FB tách tại Q8 (âm pin hở), độ dài dây, KiPI sụt áp/via | — |
 | [kiem-tra-dong-via-bang-plugin.md](kiem-tra-dong-via-bang-plugin.md) | Kiểm tra dây/via/đường dòng bằng DRC, pcb-heatmap, KiCadRoutingTools, KiPI (DC IR drop): sụt áp, via đơn quá tải, điểm nóng D6/U5, mặt tham chiếu | — |
+| [danh-gia-vong-nong-kipi.md](danh-gia-vong-nong-kipi.md) | Vòng nóng LM2596/CN3703 bằng KiPI (2,2/2,0 nH), nhiễu lên net nhạy, đường hồi, mức đạt chuẩn PCB | — |
