@@ -1,0 +1,927 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-04T15:00:43",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "mach-nguon-tich-hop.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/BAT+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 205.475,
+                        "y": 95.5
+                    },
+                    "uuid": "1aab21a2-289d-426d-9183-fc71ae38ac51"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 194.7375,
+                        "y": 153.46
+                    },
+                    "uuid": "f4a9baab-8b2c-48d8-a577-9005bbb812cf"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 74.3
+                    },
+                    "uuid": "6b540d50-0f95-48ae-9512-b660c9af2e67"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 194.7375,
+                        "y": 153.46
+                    },
+                    "uuid": "f4a9baab-8b2c-48d8-a577-9005bbb812cf"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 83.7
+                    },
+                    "uuid": "9904dae2-f9cd-4c9f-9158-66c552ba9540"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 242.765,
+                        "y": 79.57
+                    },
+                    "uuid": "4f20badd-2305-40f3-b991-9a90a910c1b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 242.765,
+                        "y": 82.11
+                    },
+                    "uuid": "700f81b8-35c7-4cf0-b4be-e9db5eb5029b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 248.765,
+                        "y": 80.43
+                    },
+                    "uuid": "fdecc40e-b24e-4ecc-9aeb-2aef43430e10"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 248.765,
+                        "y": 82.97
+                    },
+                    "uuid": "f01d017b-8199-4a3f-aaaf-55074715ffca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Rectangle of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 242.765,
+                        "y": 77.03
+                    },
+                    "uuid": "aa795b33-739f-4571-aa2b-8ff0d4d80662"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Segment of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 237.18,
+                        "y": 86.305
+                    },
+                    "uuid": "9b7533cf-ea76-43c1-8576-2021667a8140"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4feb3969-1b79-4dd1-9bad-e4ac69474cee"
+                },
+                {
+                    "description": "Segment of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 247.22,
+                        "y": 96.705
+                    },
+                    "uuid": "e0eb495c-71f5-4090-a744-aa07ac7022c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 194.7375,
+                        "y": 153.46
+                    },
+                    "uuid": "f4a9baab-8b2c-48d8-a577-9005bbb812cf"
+                },
+                {
+                    "description": "Segment of J5 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.725,
+                        "y": 98.35
+                    },
+                    "uuid": "ff30beae-95b7-4fa5-ae9a-890551665615"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 194.7375,
+                        "y": 153.46
+                    },
+                    "uuid": "f4a9baab-8b2c-48d8-a577-9005bbb812cf"
+                },
+                {
+                    "description": "Segment of J5 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.725,
+                        "y": 99.6
+                    },
+                    "uuid": "bf7d3930-da69-44e9-9595-915cb8284120"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 194.7375,
+                        "y": 153.46
+                    },
+                    "uuid": "f4a9baab-8b2c-48d8-a577-9005bbb812cf"
+                },
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 193.1075,
+                        "y": 100.795
+                    },
+                    "uuid": "4e38d310-2037-4f64-a3c9-a72c98c674c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 194.7375,
+                        "y": 153.46
+                    },
+                    "uuid": "f4a9baab-8b2c-48d8-a577-9005bbb812cf"
+                },
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.1475,
+                        "y": 111.195
+                    },
+                    "uuid": "50808294-861d-48c3-9d8a-e93a8d05ab88"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2500 mm; actual 0,1950 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 231.5,
+                        "y": 137.0
+                    },
+                    "uuid": "5f2f4177-f3c8-47ea-b588-7554dc68770f"
+                },
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 231.5,
+                        "y": 136.5
+                    },
+                    "uuid": "93319b87-140e-4632-bda9-2cc44082bf7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2500 mm; actual 0,1950 mm)",
+            "items": [
+                {
+                    "description": "Via [/+5V_OUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 208.5,
+                        "y": 144.5
+                    },
+                    "uuid": "2d27440e-092d-427a-a5e7-dd485af143cd"
+                },
+                {
+                    "description": "Via [/+5V_OUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 144.5
+                    },
+                    "uuid": "fa63e20b-db29-419f-bba1-2fc71636cbaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2500 mm; actual 0,1950 mm)",
+            "items": [
+                {
+                    "description": "Via [/+5V_OUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 144.5
+                    },
+                    "uuid": "ba887baa-5893-457b-b342-26820b79ecb8"
+                },
+                {
+                    "description": "Via [/+5V_OUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 144.5
+                    },
+                    "uuid": "fa63e20b-db29-419f-bba1-2fc71636cbaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED7 on F.Silkscreen",
+                    "pos": {
+                        "x": 225.54,
+                        "y": 119.185
+                    },
+                    "uuid": "8f464fe4-4657-4421-9b32-2e15a7e14c7c"
+                },
+                {
+                    "description": "Segment of LED8 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.54,
+                        "y": 116.5
+                    },
+                    "uuid": "9bc3d44f-09be-4a36-af77-35338c44c795"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED7 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.46,
+                        "y": 119.185
+                    },
+                    "uuid": "226fc732-61bb-4e33-a351-569d36455bfa"
+                },
+                {
+                    "description": "Segment of LED8 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.54,
+                        "y": 116.5
+                    },
+                    "uuid": "9bc3d44f-09be-4a36-af77-35338c44c795"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED8 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.54,
+                        "y": 119.185
+                    },
+                    "uuid": "26bec35d-2971-4f21-a547-81c26e4029fd"
+                },
+                {
+                    "description": "Segment of LED7 on F.Silkscreen",
+                    "pos": {
+                        "x": 225.54,
+                        "y": 119.185
+                    },
+                    "uuid": "8f464fe4-4657-4421-9b32-2e15a7e14c7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED7 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.46,
+                        "y": 119.185
+                    },
+                    "uuid": "226fc732-61bb-4e33-a351-569d36455bfa"
+                },
+                {
+                    "description": "Segment of LED8 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.54,
+                        "y": 119.185
+                    },
+                    "uuid": "26bec35d-2971-4f21-a547-81c26e4029fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.54,
+                        "y": 71.815
+                    },
+                    "uuid": "3dd97c4c-3ec8-4905-a6d8-f0b436194ecc"
+                },
+                {
+                    "description": "Segment of LED6 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.46,
+                        "y": 71.815
+                    },
+                    "uuid": "efd9bac6-72b9-4e12-a837-8ede9262035f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.54,
+                        "y": 71.815
+                    },
+                    "uuid": "3dd97c4c-3ec8-4905-a6d8-f0b436194ecc"
+                },
+                {
+                    "description": "Segment of LED6 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.46,
+                        "y": 74.5
+                    },
+                    "uuid": "a0e83528-dc8c-4f30-af44-2dfa96b0c006"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.54,
+                        "y": 71.815
+                    },
+                    "uuid": "6520a42e-fe16-4f70-9347-0c20e63757bd"
+                },
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.46,
+                        "y": 71.815
+                    },
+                    "uuid": "f24e2bce-9c9e-4ac5-ba99-6ea638db59f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.46,
+                        "y": 71.815
+                    },
+                    "uuid": "baba8237-c3a0-458b-83a6-7cd60a63344c"
+                },
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.46,
+                        "y": 71.815
+                    },
+                    "uuid": "f24e2bce-9c9e-4ac5-ba99-6ea638db59f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED6 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.46,
+                        "y": 71.815
+                    },
+                    "uuid": "efd9bac6-72b9-4e12-a837-8ede9262035f"
+                },
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.46,
+                        "y": 71.815
+                    },
+                    "uuid": "f24e2bce-9c9e-4ac5-ba99-6ea638db59f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED6 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.46,
+                        "y": 74.5
+                    },
+                    "uuid": "a0e83528-dc8c-4f30-af44-2dfa96b0c006"
+                },
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.46,
+                        "y": 71.815
+                    },
+                    "uuid": "f24e2bce-9c9e-4ac5-ba99-6ea638db59f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.46,
+                        "y": 74.5
+                    },
+                    "uuid": "639c722f-d449-439c-82f1-e19242b240af"
+                },
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.54,
+                        "y": 71.815
+                    },
+                    "uuid": "6520a42e-fe16-4f70-9347-0c20e63757bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.54,
+                        "y": 71.815
+                    },
+                    "uuid": "6bb0288b-e60f-48c0-8d2f-bcdaf89b1a91"
+                },
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.46,
+                        "y": 71.815
+                    },
+                    "uuid": "baba8237-c3a0-458b-83a6-7cd60a63344c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.46,
+                        "y": 71.815
+                    },
+                    "uuid": "baba8237-c3a0-458b-83a6-7cd60a63344c"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.46,
+                        "y": 71.815
+                    },
+                    "uuid": "fff639d4-b918-411b-9a43-a886f9b30c25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.46,
+                        "y": 74.5
+                    },
+                    "uuid": "639c722f-d449-439c-82f1-e19242b240af"
+                },
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.46,
+                        "y": 71.815
+                    },
+                    "uuid": "baba8237-c3a0-458b-83a6-7cd60a63344c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.46,
+                        "y": 74.5
+                    },
+                    "uuid": "36731521-af92-435a-a917-8e19a8876f8a"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.54,
+                        "y": 71.815
+                    },
+                    "uuid": "6bb0288b-e60f-48c0-8d2f-bcdaf89b1a91"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED4 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.46,
+                        "y": 74.5
+                    },
+                    "uuid": "36731521-af92-435a-a917-8e19a8876f8a"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.46,
+                        "y": 71.815
+                    },
+                    "uuid": "fff639d4-b918-411b-9a43-a886f9b30c25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED3 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.54,
+                        "y": 71.815
+                    },
+                    "uuid": "bd75bbb9-324b-4319-9c80-b1a951c4bb7b"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.46,
+                        "y": 71.815
+                    },
+                    "uuid": "fff639d4-b918-411b-9a43-a886f9b30c25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED3 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.54,
+                        "y": 71.815
+                    },
+                    "uuid": "bd75bbb9-324b-4319-9c80-b1a951c4bb7b"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.46,
+                        "y": 74.5
+                    },
+                    "uuid": "bfdc9b1b-3880-476f-9b05-94a179e7edfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED3 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.46,
+                        "y": 71.815
+                    },
+                    "uuid": "7c267553-0d49-4248-8bf9-0ee21092b114"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.46,
+                        "y": 71.815
+                    },
+                    "uuid": "fff639d4-b918-411b-9a43-a886f9b30c25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED3 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.46,
+                        "y": 71.815
+                    },
+                    "uuid": "7c267553-0d49-4248-8bf9-0ee21092b114"
+                },
+                {
+                    "description": "Segment of LED5 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.46,
+                        "y": 74.5
+                    },
+                    "uuid": "bfdc9b1b-3880-476f-9b05-94a179e7edfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 236.18,
+                        "y": 91.505
+                    },
+                    "uuid": "ac776a29-0137-4caf-a366-1844241bf314"
+                },
+                {
+                    "description": "Pad 1 [+V_USB] of C4 on F.Cu",
+                    "pos": {
+                        "x": 235.5,
+                        "y": 91.55
+                    },
+                    "uuid": "2e9a9438-f85f-4fe4-9dd1-75c94ad9e83f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 200.86,
+                        "y": 71.69
+                    },
+                    "uuid": "1a034d68-1290-430e-a59b-04788d180dc8"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of MH1",
+                    "pos": {
+                        "x": 199.0,
+                        "y": 70.0
+                    },
+                    "uuid": "613d6e57-3855-46c9-b488-8d4874a40ede"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
