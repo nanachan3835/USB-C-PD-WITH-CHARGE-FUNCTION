@@ -1,0 +1,72 @@
+group,group_kind,terminal,role,part,pin,x_mm,y_mm,v_V,nominal_V,deviation_mV,deviation_pct,deviation_is,current_A,current_is
++3V3,rail,LDO_3V3,source,U2,5,208.45,85.6375,3.30032831,3.30032831,6.7208461e-09,2.03641743e-10,drop,-0.005,solved
++3V3,rail,LOGIC_3V3,load,U3,16,215.055,81.525,3.30030683,3.30032831,0.0214755431,0.000650709295,drop,0.005,equal share
+/P+ (+3 nets),rail,CN3703,source,D3,1,228.5,106,12.9035311,12.6019046,301.626499,2.39349931,boost,-1.54,solved
+/P+ (+3 nets),rail,PIN_3S_SAC,load,J6,1,197.8275,103.455,12.5504593,12.6019046,51.4453262,0.408234532,drop,1.54,equal share
+/P+ (+3 nets),rail,CN3703 (sense),load,U4,14,227.3625,125.025,12.6019046,12.6019046,8.94928576e-08,7.1015343e-10,drop,0,equal share
+/P+ (+3 nets),rail,L1_33uH,DC connection,L1,1,237.5,100.55,12.9012258,12.6019046,299.321262,2.37520654,boost,1.54,equal share
+/P+ (+3 nets),rail,L1_33uH,DC connection,L1,2,237.5,110.45,12.8088258,12.6019046,206.921262,1.64198404,boost,-1.54,equal share
+/P+ (+3 nets),rail,R15_Rcs,DC connection,R15,1,232.6875,123,12.806119,12.6019046,204.214392,1.6205042,boost,1.54,equal share
+/P+ (+3 nets),rail,R15_Rcs,DC connection,R15,2,237.3125,123,12.605919,12.6019046,4.01439272,0.0318554445,boost,-1.54,equal share
+/P+ (+3 nets),rail,F1_5A,DC connection,F1,2,206,123.6375,12.5945183,12.6019046,7.38627702,0.0586123865,drop,1.54,equal share
+/P+ (+3 nets),rail,F1_5A,DC connection,F1,1,206,119.3625,12.5560183,12.6019046,45.886277,0.364121762,drop,-1.54,equal share
+/+5V_OUT (+2 nets),rail,LM2596,source,U5,2,229.225,133.3,5.14492059,5.00165547,143.265117,2.86435397,boost,-3,solved
+/+5V_OUT (+2 nets),rail,J4_USB_5V,load,J4,A9,209.52,148.92,4.93607204,5.00165547,65.5834274,1.31123441,drop,1.5,equal share
+/+5V_OUT (+2 nets),rail,J4_USB_5V,load,J4,B9,206.48,148.92,4.93641906,5.00165547,65.2364135,1.30429643,drop,1.5,equal share
+/+5V_OUT (+2 nets),rail,LM2596 (sense),load,U5,4,229.225,136.7,5.00165547,5.00165547,5.03090902e-08,1.00584877e-09,drop,0,equal share
+/+5V_OUT (+2 nets),rail,L2_47uH,DC connection,L2,1,221.5,143.55,5.13740178,5.00165547,135.746305,2.71402751,boost,3,equal share
+/+5V_OUT (+2 nets),rail,L2_47uH,DC connection,L2,2,221.5,153.45,5.00240178,5.00165547,0.746305393,0.0149211675,boost,-3,equal share
+/+5V_OUT (+2 nets),rail,L3_2u2H,DC connection,L3,1,214.575,138,4.99968102,5.00165547,1.97444746,0.0394758789,drop,3,equal share
+/+5V_OUT (+2 nets),rail,L3_2u2H,DC connection,L3,2,210.425,138,4.94568102,5.00165547,55.9744475,1.11911842,drop,-3,equal share
++V_USB (+1 net),rail,USB_PD_20V,source,J1,A4,202.045,76.55,20,20,0,0,drop,-0.625299407,solved
++V_USB (+1 net),rail,USB_PD_20V,source,J1,A9,202.045,81.45,20,20,0,0,drop,-0.427563157,solved
++V_USB (+1 net),rail,USB_PD_20V,source,J1,B4,202.045,81.45,20,20,0,0,drop,-0.427563157,solved
++V_USB (+1 net),rail,USB_PD_20V,source,J1,B9,202.045,76.55,20,20,0,0,drop,-0.625299407,solved
++V_USB (+1 net),rail,LDO_3V3 (input),load,U2,1,208.45,83.3625,19.998529,20,1.47096023,0.00735480117,drop,0.005001,equal share
++V_USB (+1 net),rail,CN3703 (input),load,Q2,1,215.025,111.095,19.966202,20,33.7980484,0.168990242,drop,0.369257361,equal share
++V_USB (+1 net),rail,CN3703 (input),load,Q2,2,215.025,112.365,19.9663065,20,33.6934505,0.168467252,drop,0.369257361,equal share
++V_USB (+1 net),rail,CN3703 (input),load,Q2,3,215.025,113.635,19.9665145,20,33.4855008,0.167427504,drop,0.369257361,equal share
++V_USB (+1 net),rail,LM2596 (input),load,U5,1,229.225,131.6,19.5241053,20,475.894743,2.37947371,drop,0.992952045,equal share
++V_USB (+1 net),rail,D5_SS34,DC connection,D5,2,210.5,117.5,19.966243,20,33.7569782,0.168784891,drop,0.992952045,equal share
++V_USB (+1 net),rail,D5_SS34,DC connection,D5,1,210.5,121.5,19.5320798,20,467.920176,2.33960088,drop,-0.992952045,equal share
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,A1,202.045,75.75,0,0,0,,drop,0.0365645536,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,B1,202.045,82.25,0,0,0,,drop,0.0150912422,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,SH,201.13,74.68,0,0,0,,drop,0.375500195,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,SH,196.95,74.68,0,0,0,,drop,0.255971775,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,SH,201.13,83.32,0,0,0,,drop,0.695283399,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,SH,196.95,83.32,0,0,0,,drop,0.675658169,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,A12,202.045,82.25,0,0,0,,drop,0.0150912422,solved
+GND (+3 nets),ground,USB_PD_20V (gnd),source,J1,B12,202.045,75.75,0,0,0,,drop,0.0365645536,solved
+GND (+3 nets),ground,J4_USB_5V (return),load,J4,SH,203.68,149,0.00390266075,0,3.90266075,,boost,-0.5,equal share
+GND (+3 nets),ground,J4_USB_5V (return),load,J4,SH,203.68,152.8,0.00390835785,0,3.90835785,,boost,-0.5,equal share
+GND (+3 nets),ground,J4_USB_5V (return),load,J4,SH,212.32,149,0.00377983008,0,3.77983008,,boost,-0.5,equal share
+GND (+3 nets),ground,J4_USB_5V (return),load,J4,SH,212.32,152.8,0.00379799321,0,3.79799321,,boost,-0.5,equal share
+GND (+3 nets),ground,J4_USB_5V (return),load,J4,A12,210.75,148.92,0.00390013147,0,3.90013147,,boost,-0.5,equal share
+GND (+3 nets),ground,J4_USB_5V (return),load,J4,B12,205.25,148.92,0.0039889085,0,3.9889085,,boost,-0.5,equal share
+GND (+3 nets),ground,PIN_3S_SAC (return),load,J6,2,197.8275,108.535,0.0839796424,0,83.9796424,,boost,-1.54,equal share
+GND (+3 nets),ground,LOGIC_3V3 (return),load,U3,7,222.675,86.475,0.000908147518,0,0.908147518,,boost,-0.0025,equal share
+GND (+3 nets),ground,LOGIC_3V3 (return),load,U3,8,223.945,86.475,0.000920599211,0,0.920599211,,boost,-0.0025,equal share
+GND (+3 nets),ground,LDO_3V3 (gnd),load,U2,2,207.5,83.3625,0.000328308739,0,0.328308739,,boost,-1e-06,equal share
+GND (+3 nets),ground,CN3703 (gnd),load,U4,2,221.6375,124.375,0.00143421425,0,1.43421425,,boost,0.108056979,equal share
+GND (+3 nets),ground,CN3703 (gnd),load,U4,3,221.6375,125.025,0.00146846569,0,1.46846569,,boost,0.108056979,equal share
+GND (+3 nets),ground,CN3703 (gnd),load,U4,7,221.6375,127.625,0.00238492634,0,2.38492634,,boost,0.108056979,equal share
+GND (+3 nets),ground,CN3703 (gnd),load,U4,10,227.3625,127.625,0.00233070903,0,2.33070903,,boost,0.108056979,equal share
+GND (+3 nets),ground,LM2596 (gnd),load,U5,3,229.225,135,0.00131909701,0,1.31909701,,boost,0.669015985,equal share
+GND (+3 nets),ground,LM2596 (gnd),load,U5,3,238.375,135,0.00197460329,0,1.97460329,,boost,0.669015985,equal share
+GND (+3 nets),ground,LM2596 (gnd),load,U5,5,229.225,138.4,0.00167271211,0,1.67271211,,boost,0.669015985,equal share
+GND (+3 nets),ground,R37_Rsense,DC connection,R37,1,211.5375,112.5,0.0794036347,0,79.4036347,,boost,1.54,equal share
+GND (+3 nets),ground,R37_Rsense,DC connection,R37,2,217.4625,112.5,0.0486036347,0,48.6036347,,boost,-1.54,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,1,225.475,105.595,0.0435362651,0,43.5362651,,boost,0.513333333,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,2,225.475,106.865,0.0435362651,0,43.5362651,,boost,0.513333333,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,3,225.475,108.135,0.0435362651,0,43.5362651,,boost,0.513333333,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,5,220.525,109.405,0.0250562651,0,25.0562651,,boost,-0.385,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,6,220.525,108.135,0.0250562651,0,25.0562651,,boost,-0.385,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,7,220.525,106.865,0.0250562651,0,25.0562651,,boost,-0.385,equal share
+GND (+3 nets),ground,Q7_DO,DC connection,Q7,8,220.525,105.595,0.0250562651,0,25.0562651,,boost,-0.385,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,5,217.975,105.595,0.0249431263,0,24.9431263,,boost,0.385,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,6,217.975,106.865,0.0249431263,0,24.9431263,,boost,0.385,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,7,217.975,108.135,0.0249431263,0,24.9431263,,boost,0.385,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,8,217.975,109.405,0.0249431263,0,24.9431263,,boost,0.385,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,1,213.025,109.405,0.00646312631,0,6.46312631,,boost,-0.513333333,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,2,213.025,108.135,0.00646312631,0,6.46312631,,boost,-0.513333333,equal share
+GND (+3 nets),ground,Q8_CO,DC connection,Q8,3,213.025,106.865,0.00646312631,0,6.46312631,,boost,-0.513333333,equal share

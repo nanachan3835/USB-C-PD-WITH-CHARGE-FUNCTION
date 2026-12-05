@@ -1,0 +1,3 @@
+vrm,type,group,v_set_V,load_line_mOhm,v_target_V,v_out_V,v_sense_V,v_ground_sense_V,v_ground_V,i_out_A,v_in_V,i_in_A,p_out_W,p_in_W,p_loss_W,i_limit_A,result
+PIN_3S,source,/P+ (+2 nets),11.1,0,11.1,11.1,,,0,1.67629762,,,18.6069036,,,,
+LM2596,smps,/+5V_OUT (+2 nets),5,0,5,5.23069109,5.08744028,,0.08744028,3,10.948851,1.67629762,15.4297524,18.206957,2.77720454,3.6,PASS

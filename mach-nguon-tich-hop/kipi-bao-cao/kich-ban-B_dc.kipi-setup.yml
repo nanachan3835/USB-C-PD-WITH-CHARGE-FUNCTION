@@ -1,0 +1,902 @@
+vrms:
+- name: USB_PD_20V
+  output:
+    ref: J1
+    net: +V_USB
+    pins:
+    - A4
+    - A9
+    - B4
+    - B9
+  voltage: 20.0
+  kind: source
+  efficiency: 0.9
+  quiescent_a: 0.0
+  input: null
+  sense: null
+  ground:
+    ref: J1
+    net: GND
+    pins:
+    - A1
+    - A12
+    - B1
+    - B12
+    - SH
+  input_ground: null
+  ground_sense: null
+  phases: []
+  current_limit_a: null
+  dropout_v: 0.0
+  vin_min: null
+  vin_max: null
+  vin_pct: false
+  vin_dv: false
+  acc_min: null
+  acc_max: null
+  acc_pct: true
+  acc_dv: false
+  load_line_mohm: 0.0
+  bandwidth_khz: 50.0
+  mesh_sense: false
+  sense_points: []
+- name: LDO_3V3
+  output:
+    ref: U2
+    net: +3V3
+    pins:
+    - '5'
+  voltage: 3.3
+  kind: ldo
+  efficiency: 0.9
+  quiescent_a: 1.0e-06
+  input:
+    ref: U2
+    net: +V_USB
+    pins:
+    - '1'
+  sense: null
+  ground:
+    ref: U2
+    net: GND
+    pins:
+    - '2'
+  input_ground: null
+  ground_sense: null
+  phases: []
+  current_limit_a: null
+  dropout_v: 0.0
+  vin_min: null
+  vin_max: null
+  vin_pct: false
+  vin_dv: false
+  acc_min: null
+  acc_max: null
+  acc_pct: true
+  acc_dv: false
+  load_line_mohm: 0.0
+  bandwidth_khz: 50.0
+  mesh_sense: false
+  sense_points: []
+- name: CN3703
+  output:
+    ref: D3
+    net: /CHG_SW
+    pins:
+    - '1'
+  voltage: 12.6
+  kind: smps
+  efficiency: 0.9
+  quiescent_a: 0.002
+  input:
+    ref: Q2
+    net: +V_USB
+    pins:
+    - '1'
+    - '2'
+    - '3'
+  sense:
+    ref: U4
+    net: /P+
+    pins:
+    - '14'
+  ground:
+    ref: U4
+    net: GND
+    pins:
+    - '2'
+    - '3'
+    - '7'
+    - '10'
+  input_ground: null
+  ground_sense: null
+  phases: []
+  current_limit_a: null
+  dropout_v: 0.0
+  vin_min: null
+  vin_max: null
+  vin_pct: false
+  vin_dv: false
+  acc_min: null
+  acc_max: null
+  acc_pct: true
+  acc_dv: false
+  load_line_mohm: 0.0
+  bandwidth_khz: 50.0
+  mesh_sense: false
+  sense_points: []
+- name: LM2596
+  output:
+    ref: U5
+    net: /BUCK_SW
+    pins:
+    - '2'
+  voltage: 5.0
+  kind: smps
+  efficiency: 0.8
+  quiescent_a: 0.005
+  input:
+    ref: U5
+    net: /VSYS
+    pins:
+    - '1'
+  sense:
+    ref: U5
+    net: +5V
+    pins:
+    - '4'
+  ground:
+    ref: U5
+    net: GND
+    pins:
+    - '3'
+    - '5'
+  input_ground: null
+  ground_sense: null
+  phases: []
+  current_limit_a: 3.6
+  dropout_v: 0.0
+  vin_min: null
+  vin_max: null
+  vin_pct: false
+  vin_dv: false
+  acc_min: null
+  acc_max: null
+  acc_pct: true
+  acc_dv: false
+  load_line_mohm: 0.0
+  bandwidth_khz: 50.0
+  mesh_sense: false
+  sense_points: []
+loads:
+- name: J4_USB_5V
+  supply:
+    ref: J4
+    net: /+5V_OUT
+    pins:
+    - A9
+    - B9
+  current: 3.0
+  ground:
+    ref: J4
+    net: GND
+    pins:
+    - A12
+    - B12
+    - SH
+  tol_min: -5.0
+  tol_max: 5.0
+  tol_pct: true
+  tol_dv: false
+  dc_tol_min: null
+  dc_tol_max: null
+  dc_tol_pct: true
+  dc_tol_dv: false
+  ac_tol_min: null
+  ac_tol_max: null
+  ac_tol_pct: true
+  ac_tol_dv: false
+  groups: []
+  sources: false
+- name: PIN_3S_SAC
+  supply:
+    ref: J6
+    net: /BAT+
+    pins:
+    - '1'
+  current: 1.54
+  ground:
+    ref: J6
+    net: /B-
+    pins:
+    - '2'
+  tol_min: -5.0
+  tol_max: 5.0
+  tol_pct: true
+  tol_dv: false
+  dc_tol_min: null
+  dc_tol_max: null
+  dc_tol_pct: true
+  dc_tol_dv: false
+  ac_tol_min: null
+  ac_tol_max: null
+  ac_tol_pct: true
+  ac_tol_dv: false
+  groups: []
+  sources: false
+- name: LOGIC_3V3
+  supply:
+    ref: U3
+    net: +3V3
+    pins:
+    - '16'
+  current: 0.005
+  ground:
+    ref: U3
+    net: GND
+    pins:
+    - '7'
+    - '8'
+  tol_min: -5.0
+  tol_max: 5.0
+  tol_pct: true
+  tol_dv: false
+  dc_tol_min: null
+  dc_tol_max: null
+  dc_tol_pct: true
+  dc_tol_dv: false
+  ac_tol_min: null
+  ac_tol_max: null
+  ac_tol_pct: true
+  ac_tol_dv: false
+  groups: []
+  sources: false
+links:
+- name: D5_SS34
+  side_a:
+    ref: D5
+    net: +V_USB
+    pins:
+    - '2'
+  side_b:
+    ref: D5
+    net: /VSYS
+    pins:
+    - '1'
+  resistance: 0.03258637199937022
+  esl_h: null
+  spice:
+    subckt: VF400MV
+    netlist: '.model VF400MV D(is=6.8634e-69 n=0.1 rs=0.03)
+
+      '
+    file: the older setup's constant 0.4 V drop
+    use: true
+    values:
+      resistance: 0.03258637199937022
+  more_sides: []
+- name: L1_33uH
+  side_a:
+    ref: L1
+    net: /CHG_SW
+    pins:
+    - '1'
+  side_b:
+    ref: L1
+    net: /CHG_CSP
+    pins:
+    - '2'
+  resistance: 0.06
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: R15_Rcs
+  side_a:
+    ref: R15
+    net: /CHG_CSP
+    pins:
+    - '1'
+  side_b:
+    ref: R15
+    net: /P+
+    pins:
+    - '2'
+  resistance: 0.13
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: F1_5A
+  side_a:
+    ref: F1
+    net: /P+
+    pins:
+    - '2'
+  side_b:
+    ref: F1
+    net: /BAT+
+    pins:
+    - '1'
+  resistance: 0.025
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: R37_Rsense
+  side_a:
+    ref: R37
+    net: /B-
+    pins:
+    - '1'
+  side_b:
+    ref: R37
+    net: /BMS_N
+    pins:
+    - '2'
+  resistance: 0.02
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: Q7_DO
+  side_a:
+    ref: Q7
+    net: /BMS_N
+    pins:
+    - '1'
+    - '2'
+    - '3'
+  side_b:
+    ref: Q7
+    net: /BMS_MID
+    pins:
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+  resistance: 0.012
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: Q8_CO
+  side_a:
+    ref: Q8
+    net: /BMS_MID
+    pins:
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+  side_b:
+    ref: Q8
+    net: GND
+    pins:
+    - '1'
+    - '2'
+    - '3'
+  resistance: 0.012
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: L2_47uH
+  side_a:
+    ref: L2
+    net: /BUCK_SW
+    pins:
+    - '1'
+  side_b:
+    ref: L2
+    net: +5V
+    pins:
+    - '2'
+  resistance: 0.045
+  esl_h: null
+  spice: null
+  more_sides: []
+- name: L3_2u2H
+  side_a:
+    ref: L3
+    net: +5V
+    pins:
+    - '1'
+  side_b:
+    ref: L3
+    net: /+5V_OUT
+    pins:
+    - '2'
+  resistance: 0.018
+  esl_h: 2.2e-06
+  spice: null
+  more_sides: []
+settings:
+  max_edge_mm: 0.5
+  min_angle_deg: 28.0
+  simplify_mm: 0.003
+  circle_quad_segs: 4
+  min_edge_mm: 0.02
+  grading: 0.2
+  via_rules:
+  - kind: micro
+    plating_mm: 0.012
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  - kind: buried
+    plating_mm: 0.013
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  - kind: blind
+    plating_mm: 0.02
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  - kind: blind_buried
+    plating_mm: 0.02
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  - kind: through
+    plating_mm: 0.02
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  - kind: pth
+    plating_mm: 0.02
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  - kind: any
+    plating_mm: 0.02
+    drill_min_mm: 0.0
+    drill_max_mm: null
+    fill: nonconductive
+    fill_rho_ohm_mm: null
+  rho_ohm_mm: 1.724e-05
+  tcr_per_c: 0.00393
+  rho_by_layer: {}
+  tcr_by_layer: {}
+  conductor_by_layer: {}
+  tol: 1.0e-10
+  max_iter: 2000
+  large_pads_as_copper: false
+  large_pad_mm2: 10.0
+  pad_contact_share: 0.25
+via_current_limit_a: 1.0
+thermal:
+  enabled: true
+  ambient_c: 25.0
+  iterations: 3
+  airflow_m_s: 0.0
+  grid_mm: 0.0
+  component_heat: false
+  max_temp_c: null
+  max_rise_c: 30.0
+  edges: []
+html_report: false
+report_format: html
+nets: null
+excluded_nets: []
+stackup: null
+caps:
+- name: C18 470uF/35V alu
+  capacitance_f: 0.00047
+  esl_h: 3.0e-09
+  esr_ohm: 0.08
+  refs:
+  - C18
+  rated_v: 35
+  kept_at_rated_pct: 100
+  dielectric: ''
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: C20 330uF/35V alu
+  capacitance_f: 0.00033
+  esl_h: 3.0e-09
+  esr_ohm: 0.1
+  refs:
+  - C20
+  rated_v: 35
+  kept_at_rated_pct: 100
+  dielectric: ''
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: C30 100uF/10V polymer
+  capacitance_f: 0.0001
+  esl_h: 1.5e-09
+  esr_ohm: 0.05
+  refs:
+  - C30
+  rated_v: 10
+  kept_at_rated_pct: 100
+  dielectric: ''
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: 22uF/10V X5R 0805
+  capacitance_f: 2.2e-05
+  esl_h: 6.0e-10
+  esr_ohm: 0.005
+  refs:
+  - C31
+  rated_v: 10
+  kept_at_rated_pct: 40
+  dielectric: X5R
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: 10uF/25V X5R 0805
+  capacitance_f: 1.0e-05
+  esl_h: 6.0e-10
+  esr_ohm: 0.005
+  refs:
+  - C13
+  - C14
+  rated_v: 25
+  kept_at_rated_pct: 40
+  dielectric: X5R
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: 10uF/50V X7R 1210
+  capacitance_f: 1.0e-05
+  esl_h: 8.0e-10
+  esr_ohm: 0.004
+  refs:
+  - C10
+  - C11
+  rated_v: 50
+  kept_at_rated_pct: 50
+  dielectric: X7R
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: 1uF/50V X7R 0805
+  capacitance_f: 1.0e-06
+  esl_h: 6.0e-10
+  esr_ohm: 0.01
+  refs:
+  - C19
+  - C3
+  - C6
+  rated_v: 50
+  kept_at_rated_pct: 60
+  dielectric: X7R
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+- name: 100nF X7R 0805
+  capacitance_f: 1.0e-07
+  esl_h: 6.0e-10
+  esr_ohm: 0.02
+  refs:
+  - C1
+  - C2
+  - C4
+  - C21
+  - C32
+  rated_v: 50
+  kept_at_rated_pct: 70
+  dielectric: X7R
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: null
+  spice: null
+probes:
+- name: J4_5V_OUT
+  rail:
+    ref: J4
+    net: /+5V_OUT
+    pins:
+    - A9
+    - B9
+  ground:
+    ref: J4
+    net: GND
+    pins:
+    - A12
+    - B12
+  target_ohm: 0.083
+  target_hz: 1000000.0
+  target_custom: false
+  target_points: []
+  step_a: 1.5
+  slew_a_per_us: 1.0
+  package: ''
+  die_port: 0
+- name: U5_VIN
+  rail:
+    ref: U5
+    net: /VSYS
+    pins:
+    - '1'
+  ground:
+    ref: U5
+    net: GND
+    pins:
+    - '3'
+    - '5'
+  target_ohm: 0.2
+  target_hz: 1000000.0
+  target_custom: false
+  target_points: []
+  step_a: null
+  slew_a_per_us: null
+  package: ''
+  die_port: 0
+- name: U4_VCC
+  rail:
+    ref: Q2
+    net: +V_USB
+    pins:
+    - '1'
+    - '2'
+    - '3'
+  ground:
+    ref: U4
+    net: GND
+    pins:
+    - '2'
+    - '3'
+    - '7'
+    - '10'
+  target_ohm: 0.5
+  target_hz: 1000000.0
+  target_custom: false
+  target_points: []
+  step_a: null
+  slew_a_per_us: null
+  package: ''
+  die_port: 0
+- name: U4_BAT
+  rail:
+    ref: U4
+    net: /P+
+    pins:
+    - '14'
+  ground:
+    ref: U4
+    net: GND
+    pins:
+    - '2'
+    - '3'
+    - '7'
+    - '10'
+  target_ohm: 0.2
+  target_hz: 1000000.0
+  target_custom: false
+  target_points: []
+  step_a: null
+  slew_a_per_us: null
+  package: ''
+  die_port: 0
+packages: []
+ac:
+  f_start_hz: 1000.0
+  f_stop_hz: 100000000.0
+  points_per_decade: 60
+  field_points_per_decade: 10
+  max_edge_mm: 1.0
+  grading: 0.3
+  min_edge_mm: 0.03
+  grade_near_rail_only: true
+  coarsen_far: true
+  far_max_edge_mm: 5.0
+  loss_tangent: 0.02
+  default_er: 4.3
+  rail: ''
+  ground: ''
+  html_report: false
+  report_format: html
+  dc_bias: true
+  mfg_tolerance: false
+  aging: false
+  aging_hours: 87600.0
+  temperature: none
+  temperature_c: 25.0
+aggressors:
+- name: LM2596_150k
+  vrm: LM2596
+  topology: buck
+  vin_v: null
+  fsw_hz: 150000.0
+  rise_s: 3.0e-08
+  fall_s: 3.0e-08
+  duty: null
+  load_a: 3.0
+  phases:
+  - inductor: L2
+    inductance_h: 4.7e-05
+    dcr_ohm: 0.045
+    switch_net: /BUCK_SW
+    high_side:
+      ref: U5
+      net: /VSYS
+      pins:
+      - '1'
+    low_side:
+      ref: D6
+      net: GND
+      pins:
+      - '2'
+    input_caps:
+    - C18
+    - C19
+    output_caps:
+    - C20
+    - C21
+    coss_f: 4.0e-10
+    qrr_c: 0.0
+    rds_on_hs_ohm: null
+    rds_on_ls_ohm: null
+    package_l_h: 0.0
+    inductor_axis: vertical
+    inductor_shielded: false
+  ripple_probes:
+  - J4_5V_OUT
+  min_ring_zeta: 0.05
+  soft_edge_zeta: 0.5
+- name: CN3703_300k
+  vrm: CN3703
+  topology: buck
+  vin_v: null
+  fsw_hz: 300000.0
+  rise_s: 2.0e-08
+  fall_s: 2.0e-08
+  duty: null
+  load_a: 1.54
+  phases:
+  - inductor: L1
+    inductance_h: 3.3e-05
+    dcr_ohm: 0.06
+    switch_net: /CHG_SW
+    high_side:
+      ref: Q2
+      net: +V_USB
+      pins:
+      - '1'
+      - '2'
+      - '3'
+    low_side:
+      ref: D4
+      net: GND
+      pins:
+      - '2'
+    input_caps:
+    - C10
+    - C11
+    output_caps:
+    - C13
+    - C14
+    coss_f: 3.0e-10
+    qrr_c: 0.0
+    rds_on_hs_ohm: 0.05
+    rds_on_ls_ohm: null
+    package_l_h: 0.0
+    inductor_axis: vertical
+    inductor_shielded: false
+  ripple_probes:
+  - U4_BAT
+  min_ring_zeta: 0.05
+  soft_edge_zeta: 0.5
+victims:
+- net: /CC1_OUT
+  name: /CC1_OUT
+  preset: open_drain
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 5.0
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /CC2_OUT
+  name: /CC2_OUT
+  preset: open_drain
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 5.0
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /BMS_VM
+  name: /BMS_VM
+  preset: analog
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 3.3
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /BMS_CO
+  name: /BMS_CO
+  preset: cmos
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 12.0
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /CHG_TEMP
+  name: /CHG_TEMP
+  preset: analog
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 3.3
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /CHG_COM1
+  name: /CHG_COM1
+  preset: analog
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 3.3
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /CC1
+  name: /CC1
+  preset: open_drain
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 3.3
+  noise_margin_v: null
+  driver_low_ohm: null
+- net: /PG
+  name: /PG
+  preset: open_drain
+  driver: null
+  receiver: null
+  driver_ohm: 33.0
+  receiver_ohm: 1000000.0
+  receiver_pf: 3.0
+  termination_ohm: null
+  logic_v: 3.3
+  noise_margin_v: null
+  driver_low_ohm: null
+noise:
+  aggressor: ''
+  f_max_hz: null
+  max_harmonics: 4000
+  periods_shown: 2
+  dead_time_ns: 20.0
+  segment_mm: 0.5
+  window_mm: 3.0
+  board_model: true
+  field_per_decade: 10
+  victims: all
+  scan: true
+  scan_radius_mm: 10.0
+  scan_top_n: 6
+  scan_preset: hiz
+  scan_driver_ohm: 33.0
+  scan_logic_v: 3.3
+  html_report: false
+  report_format: html
+format_version: 2
