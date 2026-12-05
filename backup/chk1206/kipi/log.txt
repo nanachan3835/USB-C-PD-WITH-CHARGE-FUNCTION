@@ -1,0 +1,276 @@
+﻿python.exe : Phase 1: C13: L1's pads or Q2's switch-node pads are not on the board: its loop is drawn straight between 
+the pads
+At line:2 char:310
++ ... ython.exe"; & $py -u "$w\kipi\noise_npz.py" "$w\mach-nguon-tich-hop.k ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Phase 1: C13: L...etween the pads:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Phase 1: C14: L1's pads or Q2's switch-node pads are not on the board: its loop is drawn straight between the pads
+Phase 1: L1: unshielded, winding axis vertical: its stray field is that of 61.6 turns round 4.6 mm at 1.5 mm above the 
+board
+R37_Rsense: its copper reaches the rest of the rail only through parts (tied weakly for the solve)
+Series link D5_SS34: diode small-signal model at 0.943 A, the DC loads beyond it, estimated
+Victim /CC1_OUT: its driver or receiver has no pad on GND: no shared-ground coupling
+Victim /CC2_OUT: its driver or receiver has no pad on GND: no shared-ground coupling
+Victim /BMS_VM: its driver or receiver has no pad on GND: no shared-ground coupling
+Victim /BMS_CO: its driver or receiver has no pad on GND: no shared-ground coupling
+R37_Rsense: its copper reaches the rest of the rail only through parts (tied weakly for the solve)
+Victim /CC1_OUT: Driver and receiver not both set: taken as J4[A5] and R40[2]
+Victim /CC2_OUT: Driver and receiver not both set: taken as R41[2] and J4[B5]
+Victim /BMS_VM: Driver and receiver not both set: taken as U6[10] and R33[1]
+Victim /BMS_VM: Crosses from no plane to GND (GND1) at (221.9, 96.6) mm on F.Cu: the return detours 1.09 mm, 0.313 nH 
+in series
+Victim /BMS_VM: Crosses from /B- (PWR) to no plane at (223.5, 93.0) mm on B.Cu: the return detours 0.606 mm, 0.104 nH 
+in series
+Victim /BMS_CO: Driver and receiver not both set: taken as U6[11] and Q8[4]
+Victim /BMS_CO: Crosses from no plane to GND (GND1) at (218.3, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in 
+series
+Victim /BMS_CO: Crosses from no plane to GND (GND1) at (218.8, 96.2) mm on F.Cu: the return detours 0.506 mm, 0.0685 
+nH in series
+Victim /BMS_CO: Crosses from no plane to GND (GND1) at (216.7, 104.6) mm on F.Cu: the return detours 0.506 mm, 0 nH in 
+series
+Victim /BMS_CO: Crosses from GND (GND1) to no plane at (218.0, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in 
+series
+Victim /BMS_CO: Crosses from /B- (PWR) to GND (GND1) at (218.5, 102.5) mm on B.Cu: the return detours 50 mm, 52 nH in 
+series (no capacitor joins /B- and GND; counted as 50 mm)
+Victim /BMS_CO: Crosses from GND (GND1) to no plane at (218.2, 102.8) mm on B.Cu: the return detours 0.506 mm, 0.0685 
+nH in series
+Victim /CHG_TEMP: Driver and receiver not both set: taken as U4[6] and RT1[1]
+Victim /CHG_TEMP: Crosses from no plane to GND (GND1) at (220.9, 127.0) mm on F.Cu: the return detours 0.506 mm, 
+0.0685 nH in series
+Victim /CHG_TEMP: Crosses from GND (GND1) to no plane at (219.7, 124.2) mm on F.Cu: the return detours 0.506 mm, 
+0.0685 nH in series
+Victim /CHG_TEMP: Crosses from /P+ (PWR) to GND (GND1) at (220.0, 126.5) mm on B.Cu: the return detours 16.5 mm, 14.2 
+nH in series (through C14, 16.5 mm away)
+Victim /CHG_COM1: Driver and receiver not both set: taken as U4[8] and C15[1]
+Victim /CC1: Driver and receiver not both set: taken as U1[7] and J1[A5]
+Victim /CC1: Crosses from no plane to GND (GND1) at (204.6, 77.2) mm on F.Cu: the return detours 1.01 mm, 0.32 nH in 
+series
+Victim /PG: Driver and receiver not both set: taken as U3[6] and Q1[1]
+Victim /PG: Crosses from GND (GND1) to no plane at (209.6, 76.0) mm on F.Cu: the return detours 0.505 mm, 0.0685 nH in 
+series
+Victim /PG: Crosses from GND (GND1) to no plane at (211.2, 84.1) mm on F.Cu: the return detours 0.506 mm, 0.0923 nH in 
+series
+Victim /PG: Crosses from GND (GND1) to no plane at (221.4, 85.1) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in 
+series
+Victim /PG: Crosses from no plane to GND (GND1) at (209.9, 76.9) mm on F.Cu: the return detours 0.505 mm, 0.0923 nH in 
+series
+Victim /PG: Crosses from no plane to +V_USB (PWR) at (209.1, 76.4) mm on B.Cu: the return detours 45.3 mm, 48.4 nH in 
+series
+===== CN3703_300k 229s
+   Topology: buck
+   Vin 20 V (target voltage of the VRM feeding +V_USB), Vout 12.6 V (CN3703)
+   Iout 1.54 A (entered)
+   Duty 0.6371
+   Inductor ripple 0.476 A p-p; harmonics to 601.5 MHz (2005)
+   Phase 1: hot loop 2 nH (package 0 nH, traced through the copper), switch node 314.6 pF to ground (Coss 300 pF + copper 14.6 pF), R 55.6 mΩ; rings at 200.4 MHz, ζ = 0.05 (least damping; the loop alone gives 0.011)
+   Phase 1: rising edge hard, ζ = 0.05; falling edge soft (the inductor's 1.78 A carries it, 20 ns, into a body diode's clamp), ζ = 0.5
+   Board model: 11 capacitor(s) on the rails, 493591 unknowns, 35 field solves, plane capacitance 0.407 nF
+   Ripple at probe U4_BAT: 47.86 mV p-p, 5.45 mV rms
+   Near field 5 mm over the board: strongest H 378 A/m at (237.1, 105.6) mm, at 0.3 MHz, from L1 field
+   Near field 5 mm over the board: strongest E 2.5e+03 V/m at (229.9, 106.7) mm, at 0.3 MHz, from /CHG_SW switch node
+   Radiated estimate at 3 m: 22.6 dBµV/m at 579 MHz (CISPR 32 class B limit 47), mostly C10 loop; the loops only, no cables or enclosure
+   Victim /CC1_OUT: 0.01433 mV peak at R40[2] (0.000956 % of its 1500 mV margin, PASS; capacitive 0, inductive 0.0143 mV); 0 fF to the switch node over 0 of 2.66 mm, 5.173 pH to the current loops
+   Victim /CC1_OUT held high (5 V, driver 33 Ω): 0.01433 mV toward its 3.5 V threshold, 0.000956 % of 1500 mV
+   Victim /CC1_OUT held low (0 V, driver 33 Ω): 0.0132 mV toward its 1.5 V threshold, 0.00088 % of 1500 mV
+   Victim /CC2_OUT: 0.006448 mV peak at J4[B5] (0.00043 % of its 1500 mV margin, PASS; capacitive 0, inductive 0.00645 mV); 0 fF to the switch node over 0 of 2.66 mm, 2.212 pH to the current loops
+   Victim /CC2_OUT held high (5 V, driver 33 Ω): 0.006448 mV toward its 3.5 V threshold, 0.00043 % of 1500 mV
+   Victim /CC2_OUT held low (0 V, driver 33 Ω): 0.005901 mV toward its 1.5 V threshold, 0.000393 % of 1500 mV
+   Victim /BMS_VM: 16.6 mV peak at R33[1] (166 % of its 10 mV margin, FAIL; capacitive 0, inductive 16.6 mV); 0 fF to the switch node over 0 of 7.5 mm, 77.22 pH to the current loops
+   Victim /BMS_VM crosses from no plane to GND (GND1) at (221.9, 96.6) mm on F.Cu: the return detours 1.09 mm, 0.313 nH in series
+   Victim /BMS_VM crosses from /B- (PWR) to no plane at (223.5, 93.0) mm on B.Cu: the return detours 0.606 mm, 0.104 nH in series
+   Victim /BMS_VM held high (3.3 V, driver 33 Ω): 14.25 mV toward its 3.29 V threshold, 142 % of 10 mV
+   Victim /BMS_VM held low (0 V, driver 33 Ω): 16.6 mV toward its 0.01 V threshold, 166 % of 10 mV
+   Victim /BMS_CO: 48.09 mV peak at Q8[4] (1.15 % of its 4200 mV margin, PASS; capacitive 0, inductive 48.1 mV); 0 fF to the switch node over 0 of 18.8 mm, 311 pH to the current loops
+   Victim /BMS_CO crosses from no plane to GND (GND1) at (218.3, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in series
+   Victim /BMS_CO crosses from no plane to GND (GND1) at (218.8, 96.2) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /BMS_CO crosses from no plane to GND (GND1) at (216.7, 104.6) mm on F.Cu: the return detours 0.506 mm, 0 nH in series
+   Victim /BMS_CO crosses from GND (GND1) to no plane at (218.0, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in series
+   Victim /BMS_CO crosses from /B- (PWR) to GND (GND1) at (218.5, 102.5) mm on B.Cu: the return detours 50 mm, 52 nH in series (no capacitor joins /B- and GND; counted as 50 mm)
+   Victim /BMS_CO crosses from GND (GND1) to no plane at (218.2, 102.8) mm on B.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /BMS_CO held high (12 V, driver 33 Ω): 48.09 mV toward its 7.8 V threshold, 1.15 % of 4200 mV
+   Victim /BMS_CO held low (0 V, driver 33 Ω): 40.81 mV toward its 4.2 V threshold, 0.972 % of 4200 mV
+   Victim /CHG_TEMP: 13.73 mV peak at RT1[1] (137 % of its 10 mV margin, FAIL; capacitive 0, inductive 12.9, common 1.14 mV); 0 fF to the switch node over 0 of 5.1 mm, 322.1 pH to the current loops
+   Victim /CHG_TEMP crosses from no plane to GND (GND1) at (220.9, 127.0) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /CHG_TEMP crosses from GND (GND1) to no plane at (219.7, 124.2) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /CHG_TEMP crosses from /P+ (PWR) to GND (GND1) at (220.0, 126.5) mm on B.Cu: the return detours 16.5 mm, 14.2 nH in series (through C14, 16.5 mm away)
+   Victim /CHG_TEMP held high (3.3 V, driver 33 Ω): 13.73 mV toward its 3.29 V threshold, 137 % of 10 mV
+   Victim /CHG_TEMP held low (0 V, driver 33 Ω): 11.93 mV toward its 0.01 V threshold, 119 % of 10 mV
+   Victim /CHG_COM1: 0.2602 mV peak at C15[1] (2.6 % of its 10 mV margin, PASS; capacitive 0, inductive 0.0883, common 0.182 mV); 0 fF to the switch node over 0 of 2.77 mm, 21.54 pH to the current loops
+   Victim /CHG_COM1 held high (3.3 V, driver 33 Ω): 0.2602 mV toward its 3.29 V threshold, 2.6 % of 10 mV
+   Victim /CHG_COM1 held low (0 V, driver 33 Ω): 0.2407 mV toward its 0.01 V threshold, 2.41 % of 10 mV
+   Victim /CC1: 0.7837 mV peak at J1[A5] (0.098 % of its 800 mV margin, PASS; capacitive 0, inductive 0.69, common 0.151 mV); 0 fF to the switch node over 0 of 8 mm, 81.05 pH to the current loops
+   Victim /CC1 crosses from no plane to GND (GND1) at (204.6, 77.2) mm on F.Cu: the return detours 1.01 mm, 0.32 nH in series
+   Victim /CC1 held high (3.3 V, driver 33 Ω): 0.638 mV toward its 2 V threshold, 0.0491 % of 1300 mV
+   Victim /CC1 held low (0 V, driver 33 Ω): 0.7837 mV toward its 0.8 V threshold, 0.098 % of 800 mV
+   Victim /PG: 12.21 mV peak at Q1[1] (1.53 % of its 800 mV margin, PASS; capacitive 0, inductive 12.6, common 2.18 mV); 0 fF to the switch node over 0 of 26.5 mm, 232.6 pH to the current loops
+   Victim /PG crosses from GND (GND1) to no plane at (209.6, 76.0) mm on F.Cu: the return detours 0.505 mm, 0.0685 nH in series
+   Victim /PG crosses from GND (GND1) to no plane at (211.2, 84.1) mm on F.Cu: the return detours 0.506 mm, 0.0923 nH in series
+   Victim /PG crosses from GND (GND1) to no plane at (221.4, 85.1) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /PG crosses from no plane to GND (GND1) at (209.9, 76.9) mm on F.Cu: the return detours 0.505 mm, 0.0923 nH in series
+   Victim /PG crosses from no plane to +V_USB (PWR) at (209.1, 76.4) mm on B.Cu: the return detours 45.3 mm, 48.4 nH in series
+   Victim /PG held high (3.3 V, driver 33 Ω): 12.21 mV toward its 2 V threshold, 0.94 % of 1300 mV
+   Victim /PG held low (0 V, driver 33 Ω): 10.93 mV toward its 0.8 V threshold, 1.37 % of 800 mV
+  victim attr: cm_f dict
+  victim attr: common_v float
+  victim attr: coupled_mm float
+  victim attr: dominant str
+  victim attr: driver str
+  victim attr: driver_v dict
+  victim attr: driver_xyz ndarray
+  victim attr: length_mm float
+  victim attr: m_h dict
+  victim attr: margin_text method
+  victim attr: margin_v float
+  victim attr: name str
+  victim attr: net str
+  victim attr: passed bool
+  victim attr: peak_by dict
+  victim attr: peak_t_s float
+  victim attr: peak_v float
+  victim attr: ratio float
+  victim attr: receiver str
+  victim attr: receiver_v dict
+  victim attr: scanned bool
+  victim attr: segment_v dict
+  victim attr: segments_xyz ndarray
+  victim attr: solves int
+  victim attr: splits list
+  victim attr: states list
+  victim attr: warnings list
+  victim attr: z0_ohm float
+saved ['receiver_v|/CC1_OUT', 'driver_v|/CC1_OUT', 'receiver_v|/CC2_OUT', 'driver_v|/CC2_OUT', 'receiver_v|/BMS_VM', 'driver_v|/BMS_VM', 'receiver_v|/BMS_CO', 'driver_v|/BMS_CO', 'receiver_v|/CHG_TEMP', 'driver_v|/CHG_TEMP', 'receiver_v|/CHG_COM1', 'driver_v|/CHG_COM1']
+Phase 1: L2: unshielded, winding axis vertical: its stray field is that of 73.6 turns round 4.6 mm at 1.5 mm above the 
+board
+R37_Rsense: its copper reaches the rest of the rail only through parts (tied weakly for the solve)
+R37_Rsense: its copper reaches the rest of the rail only through parts (tied weakly for the solve)
+Series link D5_SS34: diode small-signal model at 0.943 A, the DC loads beyond it, estimated
+Victim /CC1_OUT: its driver or receiver has no pad on GND: no shared-ground coupling
+Victim /CC2_OUT: its driver or receiver has no pad on GND: no shared-ground coupling
+Victim /BMS_VM: its driver or receiver has no pad on GND: no shared-ground coupling
+Victim /BMS_CO: its driver or receiver has no pad on GND: no shared-ground coupling
+R37_Rsense: its copper reaches the rest of the rail only through parts (tied weakly for the solve)
+R37_Rsense: its copper reaches the rest of the rail only through parts (tied weakly for the solve)
+Victim /CC1_OUT: Driver and receiver not both set: taken as J4[A5] and R40[2]
+Victim /CC2_OUT: Driver and receiver not both set: taken as R41[2] and J4[B5]
+Victim /BMS_VM: Driver and receiver not both set: taken as U6[10] and R33[1]
+Victim /BMS_VM: Crosses from no plane to GND (GND1) at (221.9, 96.6) mm on F.Cu: the return detours 1.09 mm, 0.313 nH 
+in series
+Victim /BMS_VM: Crosses from /B- (PWR) to no plane at (223.5, 93.0) mm on B.Cu: the return detours 0.606 mm, 0.104 nH 
+in series
+Victim /BMS_CO: Driver and receiver not both set: taken as U6[11] and Q8[4]
+Victim /BMS_CO: Crosses from no plane to GND (GND1) at (218.3, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in 
+series
+Victim /BMS_CO: Crosses from no plane to GND (GND1) at (218.8, 96.2) mm on F.Cu: the return detours 0.506 mm, 0.0685 
+nH in series
+Victim /BMS_CO: Crosses from no plane to GND (GND1) at (216.7, 104.6) mm on F.Cu: the return detours 0.506 mm, 0 nH in 
+series
+Victim /BMS_CO: Crosses from GND (GND1) to no plane at (218.0, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in 
+series
+Victim /BMS_CO: Crosses from /B- (PWR) to GND (GND1) at (218.5, 102.5) mm on B.Cu: the return detours 50 mm, 52 nH in 
+series (no capacitor joins /B- and GND; counted as 50 mm)
+Victim /BMS_CO: Crosses from GND (GND1) to no plane at (218.2, 102.8) mm on B.Cu: the return detours 0.506 mm, 0.0685 
+nH in series
+Victim /CHG_TEMP: Driver and receiver not both set: taken as U4[6] and RT1[1]
+Victim /CHG_TEMP: Crosses from no plane to GND (GND1) at (220.9, 127.0) mm on F.Cu: the return detours 0.506 mm, 
+0.0685 nH in series
+Victim /CHG_TEMP: Crosses from GND (GND1) to no plane at (219.7, 124.2) mm on F.Cu: the return detours 0.506 mm, 
+0.0685 nH in series
+Victim /CHG_COM1: Driver and receiver not both set: taken as U4[8] and C15[1]
+Victim /CC1: Driver and receiver not both set: taken as U1[7] and J1[A5]
+Victim /CC1: Crosses from no plane to GND (GND1) at (204.6, 77.2) mm on F.Cu: the return detours 1.01 mm, 0.32 nH in 
+series
+Victim /PG: Driver and receiver not both set: taken as U3[6] and Q1[1]
+Victim /PG: Crosses from GND (GND1) to no plane at (209.6, 76.0) mm on F.Cu: the return detours 0.505 mm, 0.0685 nH in 
+series
+Victim /PG: Crosses from GND (GND1) to no plane at (211.2, 84.1) mm on F.Cu: the return detours 0.506 mm, 0.0923 nH in 
+series
+Victim /PG: Crosses from GND (GND1) to no plane at (221.4, 85.1) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in 
+series
+Victim /PG: Crosses from no plane to GND (GND1) at (209.9, 76.9) mm on F.Cu: the return detours 0.505 mm, 0.0923 nH in 
+series
+Victim /PG: Crosses from no plane to +V_USB (PWR) at (209.1, 76.4) mm on B.Cu: the return detours 45.3 mm, 48.4 nH in 
+series
+===== LM2596_150k 381s
+   Topology: buck
+   Vin 20 V (target voltage of the VRM feeding /VSYS), Vout 5 V (LM2596)
+   Iout 3 A (entered)
+   Duty 0.2567
+   Inductor ripple 0.546 A p-p; harmonics to 503.1 MHz (3354)
+   Phase 1: hot loop 2.2 nH (package 0 nH, traced through the copper), switch node 410 pF to ground (Coss 400 pF + copper 9.99 pF), R 21.4 mΩ; rings at 167.7 MHz, ζ = 0.05 (least damping; the loop alone gives 0.00463)
+   Phase 1: rising edge hard, ζ = 0.05; falling edge soft (the inductor's 3.27 A carries it, 30 ns, into a body diode's clamp), ζ = 0.5
+   Board model: 14 capacitor(s) on the rails, 569449 unknowns, 37 field solves, plane capacitance 0.538 nF
+   Ripple at probe J4_5V_OUT: 1.429 mV p-p, 0.312 mV rms
+   Near field 5 mm over the board: strongest H 504 A/m at (222.2, 148.6) mm, at 0.15 MHz, from L2 field
+   Near field 5 mm over the board: strongest E 1.78e+03 V/m at (221.8, 142.4) mm, at 0.15 MHz, from /BUCK_SW switch node
+   Radiated estimate at 3 m: -0.1 dBµV/m at 179.1 MHz (CISPR 32 class B limit 40), mostly C18 loop; the loops only, no cables or enclosure
+   Victim /CC1_OUT: 0.2214 mV peak at R40[2] (0.0148 % of its 1500 mV margin, PASS; capacitive 0, inductive 0.221 mV); 0 fF to the switch node over 0 of 2.66 mm, 294.4 pH to the current loops
+   Victim /CC1_OUT held high (5 V, driver 33 Ω): 0.2214 mV toward its 3.5 V threshold, 0.0148 % of 1500 mV
+   Victim /CC1_OUT held low (0 V, driver 33 Ω): 0.1455 mV toward its 1.5 V threshold, 0.0097 % of 1500 mV
+   Victim /CC2_OUT: 0.2667 mV peak at J4[B5] (0.0178 % of its 1500 mV margin, PASS; capacitive 0, inductive 0.267 mV); 0 fF to the switch node over 0 of 2.66 mm, 374.7 pH to the current loops
+   Victim /CC2_OUT held high (5 V, driver 33 Ω): 0.1792 mV toward its 3.5 V threshold, 0.0119 % of 1500 mV
+   Victim /CC2_OUT held low (0 V, driver 33 Ω): 0.2667 mV toward its 1.5 V threshold, 0.0178 % of 1500 mV
+   Victim /BMS_VM: 2.877 mV peak at R33[1] (28.8 % of its 10 mV margin, PASS; capacitive 0, inductive 2.88 mV); 0 fF to the switch node over 0 of 7.5 mm, 56.62 pH to the current loops
+   Victim /BMS_VM crosses from no plane to GND (GND1) at (221.9, 96.6) mm on F.Cu: the return detours 1.09 mm, 0.313 nH in series
+   Victim /BMS_VM crosses from /B- (PWR) to no plane at (223.5, 93.0) mm on B.Cu: the return detours 0.606 mm, 0.104 nH in series
+   Victim /BMS_VM held high (3.3 V, driver 33 Ω): 2.324 mV toward its 3.29 V threshold, 23.2 % of 10 mV
+   Victim /BMS_VM held low (0 V, driver 33 Ω): 2.877 mV toward its 0.01 V threshold, 28.8 % of 10 mV
+   Victim /BMS_CO: 4.092 mV peak at Q8[4] (0.0974 % of its 4200 mV margin, PASS; capacitive 0, inductive 4.09 mV); 0 fF to the switch node over 0 of 18.8 mm, 118.3 pH to the current loops
+   Victim /BMS_CO crosses from no plane to GND (GND1) at (218.3, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in series
+   Victim /BMS_CO crosses from no plane to GND (GND1) at (218.8, 96.2) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /BMS_CO crosses from no plane to GND (GND1) at (216.7, 104.6) mm on F.Cu: the return detours 0.506 mm, 0 nH in series
+   Victim /BMS_CO crosses from GND (GND1) to no plane at (218.0, 103.3) mm on F.Cu: the return detours 0.506 mm, 0 nH in series
+   Victim /BMS_CO crosses from /B- (PWR) to GND (GND1) at (218.5, 102.5) mm on B.Cu: the return detours 50 mm, 52 nH in series (no capacitor joins /B- and GND; counted as 50 mm)
+   Victim /BMS_CO crosses from GND (GND1) to no plane at (218.2, 102.8) mm on B.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /BMS_CO held high (12 V, driver 33 Ω): 4.092 mV toward its 7.8 V threshold, 0.0974 % of 4200 mV
+   Victim /BMS_CO held low (0 V, driver 33 Ω): 3.49 mV toward its 4.2 V threshold, 0.0831 % of 4200 mV
+   Victim /CHG_TEMP: 3.72 mV peak at RT1[1] (37.2 % of its 10 mV margin, PASS; capacitive 0, inductive 3.92, common 2.26 mV); 0 fF to the switch node over 0 of 5.1 mm, 373.1 pH to the current loops
+   Victim /CHG_TEMP crosses from no plane to GND (GND1) at (220.9, 127.0) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /CHG_TEMP crosses from GND (GND1) to no plane at (219.7, 124.2) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /CHG_TEMP held high (3.3 V, driver 33 Ω): 3.145 mV toward its 3.29 V threshold, 31.4 % of 10 mV
+   Victim /CHG_TEMP held low (0 V, driver 33 Ω): 3.72 mV toward its 0.01 V threshold, 37.2 % of 10 mV
+   Victim /CHG_COM1: 1.002 mV peak at C15[1] (10 % of its 10 mV margin, PASS; capacitive 0, inductive 1.06, common 0.643 mV); 0 fF to the switch node over 0 of 2.77 mm, 164.8 pH to the current loops
+   Victim /CHG_COM1 held high (3.3 V, driver 33 Ω): 0.8296 mV toward its 3.29 V threshold, 8.3 % of 10 mV
+   Victim /CHG_COM1 held low (0 V, driver 33 Ω): 1.002 mV toward its 0.01 V threshold, 10 % of 10 mV
+   Victim /CC1: 0.9322 mV peak at J1[A5] (0.117 % of its 800 mV margin, PASS; capacitive 0, inductive 0.95, common 0.0663 mV); 0 fF to the switch node over 0 of 8 mm, 57.17 pH to the current loops
+   Victim /CC1 crosses from no plane to GND (GND1) at (204.6, 77.2) mm on F.Cu: the return detours 1.01 mm, 0.32 nH in series
+   Victim /CC1 held high (3.3 V, driver 33 Ω): 0.9322 mV toward its 2 V threshold, 0.0717 % of 1300 mV
+   Victim /CC1 held low (0 V, driver 33 Ω): 0.7776 mV toward its 0.8 V threshold, 0.0972 % of 800 mV
+   Victim /PG: 5.48 mV peak at Q1[1] (0.685 % of its 800 mV margin, PASS; capacitive 0, inductive 5.14, common 0.612 mV); 0 fF to the switch node over 0 of 26.5 mm, 122.7 pH to the current loops
+   Victim /PG crosses from GND (GND1) to no plane at (209.6, 76.0) mm on F.Cu: the return detours 0.505 mm, 0.0685 nH in series
+   Victim /PG crosses from GND (GND1) to no plane at (211.2, 84.1) mm on F.Cu: the return detours 0.506 mm, 0.0923 nH in series
+   Victim /PG crosses from GND (GND1) to no plane at (221.4, 85.1) mm on F.Cu: the return detours 0.506 mm, 0.0685 nH in series
+   Victim /PG crosses from no plane to GND (GND1) at (209.9, 76.9) mm on F.Cu: the return detours 0.505 mm, 0.0923 nH in series
+   Victim /PG crosses from no plane to +V_USB (PWR) at (209.1, 76.4) mm on B.Cu: the return detours 45.3 mm, 48.4 nH in series
+   Victim /PG held high (3.3 V, driver 33 Ω): 5.48 mV toward its 2 V threshold, 0.422 % of 1300 mV
+   Victim /PG held low (0 V, driver 33 Ω): 4.527 mV toward its 0.8 V threshold, 0.566 % of 800 mV
+  victim attr: cm_f dict
+  victim attr: common_v float
+  victim attr: coupled_mm float
+  victim attr: dominant str
+  victim attr: driver str
+  victim attr: driver_v dict
+  victim attr: driver_xyz ndarray
+  victim attr: length_mm float
+  victim attr: m_h dict
+  victim attr: margin_text method
+  victim attr: margin_v float
+  victim attr: name str
+  victim attr: net str
+  victim attr: passed bool
+  victim attr: peak_by dict
+  victim attr: peak_t_s float
+  victim attr: peak_v float
+  victim attr: ratio float
+  victim attr: receiver str
+  victim attr: receiver_v dict
+  victim attr: scanned bool
+  victim attr: segment_v dict
+  victim attr: segments_xyz ndarray
+  victim attr: solves int
+  victim attr: splits list
+  victim attr: states list
+  victim attr: warnings list
+  victim attr: z0_ohm float
+saved ['receiver_v|/CC1_OUT', 'driver_v|/CC1_OUT', 'receiver_v|/CC2_OUT', 'driver_v|/CC2_OUT', 'receiver_v|/BMS_VM', 'driver_v|/BMS_VM', 'receiver_v|/BMS_CO', 'driver_v|/BMS_CO', 'receiver_v|/CHG_TEMP', 'driver_v|/CHG_TEMP', 'receiver_v|/CHG_COM1', 'driver_v|/CHG_COM1']

@@ -22,3 +22,4 @@
 | [bao-cao-kiem-tra-day-sut-ap-gnd-fb.md](bao-cao-kiem-tra-day-sut-ap-gnd-fb.md) | Báo cáo lệnh + kết quả + đánh giá: DRC có/không đổ vùng, mảnh GND_FB tách tại Q8 (âm pin hở), độ dài dây, KiPI sụt áp/via | — |
 | [kiem-tra-dong-via-bang-plugin.md](kiem-tra-dong-via-bang-plugin.md) | Kiểm tra dây/via/đường dòng bằng DRC, pcb-heatmap, KiCadRoutingTools, KiPI (DC IR drop): sụt áp, via đơn quá tải, điểm nóng D6/U5, mặt tham chiếu | — |
 | [danh-gia-vong-nong-kipi.md](danh-gia-vong-nong-kipi.md) | Vòng nóng LM2596/CN3703 bằng KiPI (2,2/2,0 nH), nhiễu lên net nhạy, đường hồi, mức đạt chuẩn PCB | — |
+| [tu-loc-chan-do-ntc-vm.md](tu-loc-chan-do-ntc-vm.md) | Tụ lọc chân TEMP (CN3703) và VM (BM3451): vì sao không đổi RT1/R33, tính mức giảm nhiễu trên phổ KiPI, giá trị và vị trí tụ | — |
